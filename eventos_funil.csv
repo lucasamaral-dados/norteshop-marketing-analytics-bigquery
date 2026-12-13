@@ -1,0 +1,3651 @@
+data,canal,dispositivo,sessoes,visualizacoes_produto,adicoes_carrinho,inicio_checkout,compras
+2025-07-01,Google Ads,Mobile,32,20,5,2,1
+2025-07-01,Google Ads,Desktop,16,12,3,2,2
+2025-07-01,Meta Ads,Mobile,32,21,5,2,0
+2025-07-01,Meta Ads,Desktop,15,11,3,2,1
+2025-07-01,Organico,Mobile,28,16,4,2,1
+2025-07-01,Organico,Desktop,16,10,4,3,2
+2025-07-01,Email,Mobile,10,6,2,1,1
+2025-07-01,Email,Desktop,5,3,1,1,1
+2025-07-01,Afiliados,Mobile,12,7,2,1,0
+2025-07-01,Afiliados,Desktop,5,4,1,1,1
+2025-07-02,Google Ads,Mobile,34,20,6,3,1
+2025-07-02,Google Ads,Desktop,18,13,4,3,2
+2025-07-02,Meta Ads,Mobile,42,28,7,3,1
+2025-07-02,Meta Ads,Desktop,17,12,4,2,1
+2025-07-02,Organico,Mobile,24,14,4,2,1
+2025-07-02,Organico,Desktop,12,8,2,1,1
+2025-07-02,Email,Mobile,12,7,2,1,1
+2025-07-02,Email,Desktop,6,4,1,1,1
+2025-07-02,Afiliados,Mobile,10,6,2,1,0
+2025-07-02,Afiliados,Desktop,4,3,1,1,1
+2025-07-03,Google Ads,Mobile,26,16,4,2,1
+2025-07-03,Google Ads,Desktop,13,8,2,1,1
+2025-07-03,Meta Ads,Mobile,37,23,7,3,1
+2025-07-03,Meta Ads,Desktop,16,11,3,2,1
+2025-07-03,Organico,Mobile,32,19,5,2,1
+2025-07-03,Organico,Desktop,13,10,3,2,1
+2025-07-03,Email,Mobile,13,8,2,1,1
+2025-07-03,Email,Desktop,6,4,1,1,1
+2025-07-03,Afiliados,Mobile,9,6,2,1,0
+2025-07-03,Afiliados,Desktop,4,3,1,1,1
+2025-07-04,Google Ads,Mobile,33,20,6,3,1
+2025-07-04,Google Ads,Desktop,16,11,3,2,1
+2025-07-04,Meta Ads,Mobile,37,22,6,3,1
+2025-07-04,Meta Ads,Desktop,17,12,4,2,1
+2025-07-04,Organico,Mobile,26,15,4,2,1
+2025-07-04,Organico,Desktop,15,10,4,2,1
+2025-07-04,Email,Mobile,10,6,2,1,1
+2025-07-04,Email,Desktop,4,3,1,1,1
+2025-07-04,Afiliados,Mobile,12,8,2,1,0
+2025-07-04,Afiliados,Desktop,5,3,1,1,1
+2025-07-05,Google Ads,Mobile,27,16,5,2,1
+2025-07-05,Google Ads,Desktop,12,8,2,1,1
+2025-07-05,Meta Ads,Mobile,36,23,7,3,1
+2025-07-05,Meta Ads,Desktop,17,12,4,2,1
+2025-07-05,Organico,Mobile,22,15,4,2,1
+2025-07-05,Organico,Desktop,9,6,2,1,1
+2025-07-05,Email,Mobile,10,7,2,1,1
+2025-07-05,Email,Desktop,6,4,1,1,1
+2025-07-05,Afiliados,Mobile,8,5,1,0,0
+2025-07-05,Afiliados,Desktop,3,2,1,1,1
+2025-07-06,Google Ads,Mobile,24,14,4,2,1
+2025-07-06,Google Ads,Desktop,11,7,2,1,1
+2025-07-06,Meta Ads,Mobile,34,20,5,3,1
+2025-07-06,Meta Ads,Desktop,16,12,4,2,1
+2025-07-06,Organico,Mobile,22,13,3,1,0
+2025-07-06,Organico,Desktop,9,6,2,1,1
+2025-07-06,Email,Mobile,11,7,2,1,1
+2025-07-06,Email,Desktop,5,3,1,1,1
+2025-07-06,Afiliados,Mobile,8,5,1,0,0
+2025-07-06,Afiliados,Desktop,4,3,1,1,1
+2025-07-07,Google Ads,Mobile,37,24,7,3,1
+2025-07-07,Google Ads,Desktop,16,11,4,3,3
+2025-07-07,Meta Ads,Mobile,34,21,5,2,0
+2025-07-07,Meta Ads,Desktop,15,11,3,2,1
+2025-07-07,Organico,Mobile,26,15,4,2,1
+2025-07-07,Organico,Desktop,14,10,3,2,1
+2025-07-07,Email,Mobile,13,8,2,1,1
+2025-07-07,Email,Desktop,6,4,1,1,1
+2025-07-07,Afiliados,Mobile,11,6,2,1,0
+2025-07-07,Afiliados,Desktop,5,3,1,1,1
+2025-07-08,Google Ads,Mobile,36,22,6,3,1
+2025-07-08,Google Ads,Desktop,15,11,3,2,2
+2025-07-08,Meta Ads,Mobile,31,18,5,2,0
+2025-07-08,Meta Ads,Desktop,17,12,4,2,1
+2025-07-08,Organico,Mobile,27,17,5,2,1
+2025-07-08,Organico,Desktop,14,9,3,2,1
+2025-07-08,Email,Mobile,14,8,2,1,1
+2025-07-08,Email,Desktop,6,4,1,1,1
+2025-07-08,Afiliados,Mobile,10,6,2,1,0
+2025-07-08,Afiliados,Desktop,4,3,1,1,1
+2025-07-09,Google Ads,Mobile,37,25,7,3,1
+2025-07-09,Google Ads,Desktop,16,11,4,2,2
+2025-07-09,Meta Ads,Mobile,37,24,6,3,1
+2025-07-09,Meta Ads,Desktop,17,11,4,2,1
+2025-07-09,Organico,Mobile,30,18,5,2,1
+2025-07-09,Organico,Desktop,15,11,3,2,1
+2025-07-09,Email,Mobile,12,8,2,1,1
+2025-07-09,Email,Desktop,6,4,1,1,1
+2025-07-09,Afiliados,Mobile,10,6,2,1,0
+2025-07-09,Afiliados,Desktop,5,3,1,1,1
+2025-07-10,Google Ads,Mobile,36,22,6,3,1
+2025-07-10,Google Ads,Desktop,18,12,4,2,2
+2025-07-10,Meta Ads,Mobile,33,21,6,3,1
+2025-07-10,Meta Ads,Desktop,15,10,3,2,1
+2025-07-10,Organico,Mobile,25,16,4,2,1
+2025-07-10,Organico,Desktop,14,9,3,2,1
+2025-07-10,Email,Mobile,12,7,2,1,1
+2025-07-10,Email,Desktop,6,4,1,1,1
+2025-07-10,Afiliados,Mobile,8,5,1,0,0
+2025-07-10,Afiliados,Desktop,4,3,1,1,1
+2025-07-11,Google Ads,Mobile,31,19,6,3,1
+2025-07-11,Google Ads,Desktop,13,9,3,2,2
+2025-07-11,Meta Ads,Mobile,38,22,6,3,1
+2025-07-11,Meta Ads,Desktop,16,11,4,2,1
+2025-07-11,Organico,Mobile,30,20,5,3,1
+2025-07-11,Organico,Desktop,16,12,3,2,1
+2025-07-11,Email,Mobile,11,7,2,1,1
+2025-07-11,Email,Desktop,4,3,1,1,1
+2025-07-11,Afiliados,Mobile,11,7,2,1,0
+2025-07-11,Afiliados,Desktop,5,4,1,1,1
+2025-07-12,Google Ads,Mobile,29,17,5,2,1
+2025-07-12,Google Ads,Desktop,13,9,3,2,2
+2025-07-12,Meta Ads,Mobile,27,16,4,2,0
+2025-07-12,Meta Ads,Desktop,12,8,3,2,1
+2025-07-12,Organico,Mobile,27,17,4,2,1
+2025-07-12,Organico,Desktop,11,7,2,1,1
+2025-07-12,Email,Mobile,10,6,1,0,0
+2025-07-12,Email,Desktop,5,3,1,1,1
+2025-07-12,Afiliados,Mobile,8,5,1,0,0
+2025-07-12,Afiliados,Desktop,4,3,1,1,1
+2025-07-13,Google Ads,Mobile,29,19,5,2,1
+2025-07-13,Google Ads,Desktop,12,8,3,2,2
+2025-07-13,Meta Ads,Mobile,32,19,6,3,1
+2025-07-13,Meta Ads,Desktop,15,10,3,2,1
+2025-07-13,Organico,Mobile,22,14,4,2,1
+2025-07-13,Organico,Desktop,9,6,2,1,1
+2025-07-13,Email,Mobile,10,6,2,1,1
+2025-07-13,Email,Desktop,4,3,1,1,1
+2025-07-13,Afiliados,Mobile,10,6,2,1,0
+2025-07-13,Afiliados,Desktop,4,3,1,1,1
+2025-07-14,Google Ads,Mobile,27,17,5,2,1
+2025-07-14,Google Ads,Desktop,12,8,3,2,2
+2025-07-14,Meta Ads,Mobile,37,24,6,3,1
+2025-07-14,Meta Ads,Desktop,16,11,4,3,1
+2025-07-14,Organico,Mobile,31,20,6,3,1
+2025-07-14,Organico,Desktop,13,9,3,2,1
+2025-07-14,Email,Mobile,13,8,2,1,1
+2025-07-14,Email,Desktop,6,4,1,1,1
+2025-07-14,Afiliados,Mobile,10,6,2,1,0
+2025-07-14,Afiliados,Desktop,4,3,1,1,1
+2025-07-15,Google Ads,Mobile,28,17,4,2,1
+2025-07-15,Google Ads,Desktop,12,8,2,1,1
+2025-07-15,Meta Ads,Mobile,37,22,5,3,1
+2025-07-15,Meta Ads,Desktop,16,11,3,2,1
+2025-07-15,Organico,Mobile,25,16,5,2,1
+2025-07-15,Organico,Desktop,11,8,2,1,1
+2025-07-15,Email,Mobile,9,5,1,0,0
+2025-07-15,Email,Desktop,5,3,1,1,1
+2025-07-15,Afiliados,Mobile,8,5,1,0,0
+2025-07-15,Afiliados,Desktop,4,3,1,1,1
+2025-07-16,Google Ads,Mobile,31,18,5,2,1
+2025-07-16,Google Ads,Desktop,12,9,3,2,1
+2025-07-16,Meta Ads,Mobile,40,23,7,3,1
+2025-07-16,Meta Ads,Desktop,21,14,5,3,1
+2025-07-16,Organico,Mobile,31,18,5,2,1
+2025-07-16,Organico,Desktop,12,9,3,2,1
+2025-07-16,Email,Mobile,13,7,2,1,1
+2025-07-16,Email,Desktop,6,4,1,1,1
+2025-07-16,Afiliados,Mobile,12,7,2,1,0
+2025-07-16,Afiliados,Desktop,5,3,1,1,1
+2025-07-17,Google Ads,Mobile,29,19,5,2,1
+2025-07-17,Google Ads,Desktop,12,8,2,1,1
+2025-07-17,Meta Ads,Mobile,34,23,7,3,1
+2025-07-17,Meta Ads,Desktop,16,12,4,3,1
+2025-07-17,Organico,Mobile,28,17,4,2,1
+2025-07-17,Organico,Desktop,11,7,2,1,1
+2025-07-17,Email,Mobile,13,8,2,1,1
+2025-07-17,Email,Desktop,6,4,1,1,1
+2025-07-17,Afiliados,Mobile,10,6,2,1,0
+2025-07-17,Afiliados,Desktop,5,4,1,1,1
+2025-07-18,Google Ads,Mobile,31,19,6,3,1
+2025-07-18,Google Ads,Desktop,18,12,4,3,2
+2025-07-18,Meta Ads,Mobile,40,26,7,3,1
+2025-07-18,Meta Ads,Desktop,19,13,4,3,1
+2025-07-18,Organico,Mobile,23,13,4,2,1
+2025-07-18,Organico,Desktop,11,7,2,1,1
+2025-07-18,Email,Mobile,11,7,2,1,1
+2025-07-18,Email,Desktop,5,4,1,1,1
+2025-07-18,Afiliados,Mobile,9,6,2,1,0
+2025-07-18,Afiliados,Desktop,5,4,1,1,1
+2025-07-19,Google Ads,Mobile,22,14,4,2,1
+2025-07-19,Google Ads,Desktop,11,7,2,1,1
+2025-07-19,Meta Ads,Mobile,29,19,6,2,0
+2025-07-19,Meta Ads,Desktop,12,8,3,2,1
+2025-07-19,Organico,Mobile,23,14,4,2,1
+2025-07-19,Organico,Desktop,10,7,2,1,1
+2025-07-19,Email,Mobile,8,5,1,0,0
+2025-07-19,Email,Desktop,4,3,1,1,1
+2025-07-19,Afiliados,Mobile,9,6,2,1,0
+2025-07-19,Afiliados,Desktop,4,3,1,1,1
+2025-07-20,Google Ads,Mobile,29,18,5,2,1
+2025-07-20,Google Ads,Desktop,14,9,3,2,2
+2025-07-20,Meta Ads,Mobile,27,16,5,2,0
+2025-07-20,Meta Ads,Desktop,11,8,3,2,1
+2025-07-20,Organico,Mobile,25,16,4,2,1
+2025-07-20,Organico,Desktop,13,8,3,2,1
+2025-07-20,Email,Mobile,10,6,2,1,1
+2025-07-20,Email,Desktop,5,4,1,1,1
+2025-07-20,Afiliados,Mobile,10,6,2,1,0
+2025-07-20,Afiliados,Desktop,4,3,1,1,1
+2025-07-21,Google Ads,Mobile,27,17,5,3,1
+2025-07-21,Google Ads,Desktop,14,10,3,2,1
+2025-07-21,Meta Ads,Mobile,36,23,7,3,1
+2025-07-21,Meta Ads,Desktop,15,10,3,2,1
+2025-07-21,Organico,Mobile,26,15,4,2,1
+2025-07-21,Organico,Desktop,14,9,3,2,1
+2025-07-21,Email,Mobile,12,8,2,1,1
+2025-07-21,Email,Desktop,6,4,1,1,1
+2025-07-21,Afiliados,Mobile,10,6,2,1,0
+2025-07-21,Afiliados,Desktop,6,4,1,1,1
+2025-07-22,Google Ads,Mobile,28,17,5,2,1
+2025-07-22,Google Ads,Desktop,11,7,2,1,1
+2025-07-22,Meta Ads,Mobile,30,19,6,3,1
+2025-07-22,Meta Ads,Desktop,17,11,4,3,1
+2025-07-22,Organico,Mobile,31,21,6,3,1
+2025-07-22,Organico,Desktop,15,10,3,2,1
+2025-07-22,Email,Mobile,11,7,2,1,1
+2025-07-22,Email,Desktop,5,3,1,1,1
+2025-07-22,Afiliados,Mobile,12,7,2,1,0
+2025-07-22,Afiliados,Desktop,5,4,1,1,1
+2025-07-23,Google Ads,Mobile,29,18,5,2,1
+2025-07-23,Google Ads,Desktop,14,10,3,2,2
+2025-07-23,Meta Ads,Mobile,37,24,7,3,1
+2025-07-23,Meta Ads,Desktop,14,9,3,2,1
+2025-07-23,Organico,Mobile,21,13,3,1,0
+2025-07-23,Organico,Desktop,12,8,3,2,1
+2025-07-23,Email,Mobile,13,8,2,1,1
+2025-07-23,Email,Desktop,6,4,1,1,1
+2025-07-23,Afiliados,Mobile,9,6,2,1,0
+2025-07-23,Afiliados,Desktop,4,3,1,1,1
+2025-07-24,Google Ads,Mobile,34,22,7,3,1
+2025-07-24,Google Ads,Desktop,16,11,4,3,2
+2025-07-24,Meta Ads,Mobile,37,22,6,3,1
+2025-07-24,Meta Ads,Desktop,19,13,5,4,1
+2025-07-24,Organico,Mobile,30,18,5,2,1
+2025-07-24,Organico,Desktop,14,9,3,2,1
+2025-07-24,Email,Mobile,11,7,2,1,1
+2025-07-24,Email,Desktop,6,4,1,1,1
+2025-07-24,Afiliados,Mobile,10,6,2,1,0
+2025-07-24,Afiliados,Desktop,5,4,1,1,1
+2025-07-25,Google Ads,Mobile,33,20,6,3,1
+2025-07-25,Google Ads,Desktop,18,12,4,2,1
+2025-07-25,Meta Ads,Mobile,33,19,5,2,0
+2025-07-25,Meta Ads,Desktop,18,13,4,3,1
+2025-07-25,Organico,Mobile,28,18,5,2,1
+2025-07-25,Organico,Desktop,13,8,2,1,1
+2025-07-25,Email,Mobile,12,8,2,1,1
+2025-07-25,Email,Desktop,5,3,1,1,1
+2025-07-25,Afiliados,Mobile,12,8,3,1,0
+2025-07-25,Afiliados,Desktop,5,4,1,1,1
+2025-07-26,Google Ads,Mobile,24,15,4,2,1
+2025-07-26,Google Ads,Desktop,11,7,2,1,1
+2025-07-26,Meta Ads,Mobile,31,20,6,3,1
+2025-07-26,Meta Ads,Desktop,13,8,2,1,0
+2025-07-26,Organico,Mobile,24,14,4,2,1
+2025-07-26,Organico,Desktop,11,8,2,1,1
+2025-07-26,Email,Mobile,9,5,1,0,0
+2025-07-26,Email,Desktop,4,3,1,1,1
+2025-07-26,Afiliados,Mobile,7,4,1,0,0
+2025-07-26,Afiliados,Desktop,3,2,1,1,1
+2025-07-27,Google Ads,Mobile,24,15,4,2,1
+2025-07-27,Google Ads,Desktop,11,8,3,2,2
+2025-07-27,Meta Ads,Mobile,33,20,6,2,0
+2025-07-27,Meta Ads,Desktop,17,11,4,2,1
+2025-07-27,Organico,Mobile,19,11,3,1,0
+2025-07-27,Organico,Desktop,8,6,2,1,1
+2025-07-27,Email,Mobile,10,6,2,1,1
+2025-07-27,Email,Desktop,4,3,1,1,1
+2025-07-27,Afiliados,Mobile,7,4,1,0,0
+2025-07-27,Afiliados,Desktop,3,2,1,1,1
+2025-07-28,Google Ads,Mobile,32,20,5,2,1
+2025-07-28,Google Ads,Desktop,14,9,3,2,2
+2025-07-28,Meta Ads,Mobile,36,23,6,3,1
+2025-07-28,Meta Ads,Desktop,16,10,3,2,1
+2025-07-28,Organico,Mobile,27,16,5,2,1
+2025-07-28,Organico,Desktop,14,10,3,2,1
+2025-07-28,Email,Mobile,12,7,2,1,1
+2025-07-28,Email,Desktop,6,4,1,1,1
+2025-07-28,Afiliados,Mobile,11,6,2,1,0
+2025-07-28,Afiliados,Desktop,4,3,1,1,1
+2025-07-29,Google Ads,Mobile,29,17,4,2,1
+2025-07-29,Google Ads,Desktop,16,11,4,3,2
+2025-07-29,Meta Ads,Mobile,33,22,6,3,1
+2025-07-29,Meta Ads,Desktop,15,10,3,2,1
+2025-07-29,Organico,Mobile,30,18,5,2,1
+2025-07-29,Organico,Desktop,15,10,3,2,1
+2025-07-29,Email,Mobile,12,7,2,1,1
+2025-07-29,Email,Desktop,5,3,1,1,1
+2025-07-29,Afiliados,Mobile,11,7,2,1,0
+2025-07-29,Afiliados,Desktop,5,4,1,1,1
+2025-07-30,Google Ads,Mobile,27,17,5,2,1
+2025-07-30,Google Ads,Desktop,15,10,3,2,2
+2025-07-30,Meta Ads,Mobile,36,23,6,3,1
+2025-07-30,Meta Ads,Desktop,20,13,4,3,1
+2025-07-30,Organico,Mobile,27,16,5,2,1
+2025-07-30,Organico,Desktop,10,6,2,1,1
+2025-07-30,Email,Mobile,10,6,2,1,1
+2025-07-30,Email,Desktop,4,3,1,1,1
+2025-07-30,Afiliados,Mobile,12,7,2,1,0
+2025-07-30,Afiliados,Desktop,4,3,1,1,1
+2025-07-31,Google Ads,Mobile,35,23,6,3,1
+2025-07-31,Google Ads,Desktop,17,12,3,2,2
+2025-07-31,Meta Ads,Mobile,35,22,6,3,1
+2025-07-31,Meta Ads,Desktop,19,13,4,3,1
+2025-07-31,Organico,Mobile,25,15,4,2,1
+2025-07-31,Organico,Desktop,12,8,3,2,1
+2025-07-31,Email,Mobile,11,7,2,1,1
+2025-07-31,Email,Desktop,5,3,1,1,1
+2025-07-31,Afiliados,Mobile,11,7,2,1,0
+2025-07-31,Afiliados,Desktop,4,3,1,1,1
+2025-08-01,Google Ads,Mobile,35,22,6,2,1
+2025-08-01,Google Ads,Desktop,17,12,4,2,2
+2025-08-01,Meta Ads,Mobile,41,25,7,3,1
+2025-08-01,Meta Ads,Desktop,19,13,4,2,1
+2025-08-01,Organico,Mobile,32,21,6,3,1
+2025-08-01,Organico,Desktop,13,9,3,2,1
+2025-08-01,Email,Mobile,12,7,2,1,1
+2025-08-01,Email,Desktop,6,4,1,1,1
+2025-08-01,Afiliados,Mobile,9,5,1,0,0
+2025-08-01,Afiliados,Desktop,4,3,1,1,1
+2025-08-02,Google Ads,Mobile,27,16,4,2,1
+2025-08-02,Google Ads,Desktop,12,8,2,1,1
+2025-08-02,Meta Ads,Mobile,34,20,5,2,0
+2025-08-02,Meta Ads,Desktop,13,9,3,2,1
+2025-08-02,Organico,Mobile,20,13,3,1,0
+2025-08-02,Organico,Desktop,11,8,2,1,1
+2025-08-02,Email,Mobile,10,7,2,1,1
+2025-08-02,Email,Desktop,4,3,1,1,1
+2025-08-02,Afiliados,Mobile,9,6,2,1,0
+2025-08-02,Afiliados,Desktop,4,3,1,1,1
+2025-08-03,Google Ads,Mobile,27,17,5,2,1
+2025-08-03,Google Ads,Desktop,11,8,3,2,1
+2025-08-03,Meta Ads,Mobile,27,16,4,2,0
+2025-08-03,Meta Ads,Desktop,12,9,3,2,1
+2025-08-03,Organico,Mobile,22,13,3,1,0
+2025-08-03,Organico,Desktop,10,7,2,1,1
+2025-08-03,Email,Mobile,11,7,2,1,1
+2025-08-03,Email,Desktop,5,3,1,1,1
+2025-08-03,Afiliados,Mobile,10,6,2,1,0
+2025-08-03,Afiliados,Desktop,4,3,1,1,1
+2025-08-04,Google Ads,Mobile,35,22,6,3,1
+2025-08-04,Google Ads,Desktop,16,10,3,2,1
+2025-08-04,Meta Ads,Mobile,38,23,7,3,1
+2025-08-04,Meta Ads,Desktop,15,10,3,2,1
+2025-08-04,Organico,Mobile,25,15,4,2,1
+2025-08-04,Organico,Desktop,13,9,3,2,1
+2025-08-04,Email,Mobile,10,6,2,1,1
+2025-08-04,Email,Desktop,5,3,1,1,1
+2025-08-04,Afiliados,Mobile,8,5,1,0,0
+2025-08-04,Afiliados,Desktop,5,4,1,1,1
+2025-08-05,Google Ads,Mobile,27,18,5,2,1
+2025-08-05,Google Ads,Desktop,15,10,3,2,2
+2025-08-05,Meta Ads,Mobile,32,21,6,3,1
+2025-08-05,Meta Ads,Desktop,18,12,4,2,1
+2025-08-05,Organico,Mobile,25,15,4,2,1
+2025-08-05,Organico,Desktop,13,8,2,1,1
+2025-08-05,Email,Mobile,9,6,2,1,1
+2025-08-05,Email,Desktop,5,4,1,1,1
+2025-08-05,Afiliados,Mobile,11,7,2,1,0
+2025-08-05,Afiliados,Desktop,5,3,1,1,1
+2025-08-06,Google Ads,Mobile,28,16,5,2,1
+2025-08-06,Google Ads,Desktop,11,7,2,1,1
+2025-08-06,Meta Ads,Mobile,36,22,6,3,1
+2025-08-06,Meta Ads,Desktop,15,9,3,2,1
+2025-08-06,Organico,Mobile,24,16,4,2,1
+2025-08-06,Organico,Desktop,12,8,2,1,1
+2025-08-06,Email,Mobile,10,6,2,1,1
+2025-08-06,Email,Desktop,4,3,1,1,1
+2025-08-06,Afiliados,Mobile,10,7,2,1,0
+2025-08-06,Afiliados,Desktop,4,3,1,1,1
+2025-08-07,Google Ads,Mobile,30,18,5,2,1
+2025-08-07,Google Ads,Desktop,15,10,3,2,2
+2025-08-07,Meta Ads,Mobile,42,25,8,4,1
+2025-08-07,Meta Ads,Desktop,17,11,3,2,1
+2025-08-07,Organico,Mobile,30,19,5,2,1
+2025-08-07,Organico,Desktop,13,9,3,2,1
+2025-08-07,Email,Mobile,9,6,2,1,1
+2025-08-07,Email,Desktop,5,3,1,1,1
+2025-08-07,Afiliados,Mobile,9,5,1,0,0
+2025-08-07,Afiliados,Desktop,4,3,1,1,1
+2025-08-08,Google Ads,Mobile,37,23,6,3,1
+2025-08-08,Google Ads,Desktop,15,11,3,2,1
+2025-08-08,Meta Ads,Mobile,38,24,6,3,1
+2025-08-08,Meta Ads,Desktop,16,11,4,3,1
+2025-08-08,Organico,Mobile,29,18,5,2,1
+2025-08-08,Organico,Desktop,12,8,3,2,1
+2025-08-08,Email,Mobile,10,6,2,1,1
+2025-08-08,Email,Desktop,4,3,1,1,1
+2025-08-08,Afiliados,Mobile,11,7,2,1,0
+2025-08-08,Afiliados,Desktop,6,4,1,1,1
+2025-08-09,Google Ads,Mobile,25,15,4,2,1
+2025-08-09,Google Ads,Desktop,10,7,2,1,1
+2025-08-09,Meta Ads,Mobile,30,19,5,3,1
+2025-08-09,Meta Ads,Desktop,15,11,3,2,1
+2025-08-09,Organico,Mobile,24,15,4,2,1
+2025-08-09,Organico,Desktop,12,8,3,2,1
+2025-08-09,Email,Mobile,8,5,1,0,0
+2025-08-09,Email,Desktop,4,3,1,1,1
+2025-08-09,Afiliados,Mobile,9,5,1,1,0
+2025-08-09,Afiliados,Desktop,4,3,1,1,1
+2025-08-10,Google Ads,Mobile,31,19,6,3,1
+2025-08-10,Google Ads,Desktop,13,8,2,1,1
+2025-08-10,Meta Ads,Mobile,38,22,6,3,1
+2025-08-10,Meta Ads,Desktop,16,10,3,2,1
+2025-08-10,Organico,Mobile,21,12,3,1,0
+2025-08-10,Organico,Desktop,10,6,2,1,1
+2025-08-10,Email,Mobile,11,7,2,1,1
+2025-08-10,Email,Desktop,5,3,1,1,1
+2025-08-10,Afiliados,Mobile,7,4,1,0,0
+2025-08-10,Afiliados,Desktop,3,2,1,1,1
+2025-08-11,Google Ads,Mobile,27,17,5,3,1
+2025-08-11,Google Ads,Desktop,11,7,2,1,1
+2025-08-11,Meta Ads,Mobile,32,20,5,2,0
+2025-08-11,Meta Ads,Desktop,15,10,3,2,1
+2025-08-11,Organico,Mobile,25,16,4,2,1
+2025-08-11,Organico,Desktop,12,8,2,1,1
+2025-08-11,Email,Mobile,12,8,2,1,1
+2025-08-11,Email,Desktop,7,5,1,1,1
+2025-08-11,Afiliados,Mobile,11,7,2,1,0
+2025-08-11,Afiliados,Desktop,5,3,1,1,1
+2025-08-12,Google Ads,Mobile,27,18,5,2,1
+2025-08-12,Google Ads,Desktop,15,10,4,3,2
+2025-08-12,Meta Ads,Mobile,29,19,5,2,0
+2025-08-12,Meta Ads,Desktop,17,12,4,3,1
+2025-08-12,Organico,Mobile,28,17,4,2,1
+2025-08-12,Organico,Desktop,13,9,3,2,1
+2025-08-12,Email,Mobile,12,7,2,1,1
+2025-08-12,Email,Desktop,5,3,1,1,1
+2025-08-12,Afiliados,Mobile,11,6,2,1,0
+2025-08-12,Afiliados,Desktop,4,3,1,1,1
+2025-08-13,Google Ads,Mobile,32,18,5,2,1
+2025-08-13,Google Ads,Desktop,17,11,3,2,2
+2025-08-13,Meta Ads,Mobile,42,26,8,4,1
+2025-08-13,Meta Ads,Desktop,22,15,5,3,1
+2025-08-13,Organico,Mobile,26,16,4,2,1
+2025-08-13,Organico,Desktop,13,9,3,2,1
+2025-08-13,Email,Mobile,12,7,2,1,1
+2025-08-13,Email,Desktop,5,3,1,1,1
+2025-08-13,Afiliados,Mobile,9,6,2,1,0
+2025-08-13,Afiliados,Desktop,5,3,1,1,1
+2025-08-14,Google Ads,Mobile,35,23,6,3,1
+2025-08-14,Google Ads,Desktop,18,12,4,3,2
+2025-08-14,Meta Ads,Mobile,34,22,6,3,1
+2025-08-14,Meta Ads,Desktop,18,12,4,3,1
+2025-08-14,Organico,Mobile,22,13,4,2,1
+2025-08-14,Organico,Desktop,12,8,2,1,1
+2025-08-14,Email,Mobile,10,6,2,1,1
+2025-08-14,Email,Desktop,4,3,1,1,1
+2025-08-14,Afiliados,Mobile,9,5,1,0,0
+2025-08-14,Afiliados,Desktop,4,3,1,1,1
+2025-08-15,Google Ads,Mobile,34,21,6,3,1
+2025-08-15,Google Ads,Desktop,18,12,4,2,2
+2025-08-15,Meta Ads,Mobile,37,24,7,3,1
+2025-08-15,Meta Ads,Desktop,17,11,3,2,1
+2025-08-15,Organico,Mobile,28,17,5,3,1
+2025-08-15,Organico,Desktop,12,8,3,2,1
+2025-08-15,Email,Mobile,13,7,2,1,1
+2025-08-15,Email,Desktop,6,4,1,1,1
+2025-08-15,Afiliados,Mobile,12,7,2,1,0
+2025-08-15,Afiliados,Desktop,5,4,1,1,1
+2025-08-16,Google Ads,Mobile,24,15,5,2,1
+2025-08-16,Google Ads,Desktop,13,9,3,2,1
+2025-08-16,Meta Ads,Mobile,34,22,7,4,1
+2025-08-16,Meta Ads,Desktop,14,9,3,2,1
+2025-08-16,Organico,Mobile,19,12,4,2,1
+2025-08-16,Organico,Desktop,9,6,2,1,1
+2025-08-16,Email,Mobile,8,5,1,0,0
+2025-08-16,Email,Desktop,5,4,1,1,1
+2025-08-16,Afiliados,Mobile,9,5,2,1,0
+2025-08-16,Afiliados,Desktop,5,3,1,1,1
+2025-08-17,Google Ads,Mobile,24,16,4,2,1
+2025-08-17,Google Ads,Desktop,12,8,3,2,1
+2025-08-17,Meta Ads,Mobile,37,23,6,3,1
+2025-08-17,Meta Ads,Desktop,15,10,3,2,1
+2025-08-17,Organico,Mobile,19,12,4,2,1
+2025-08-17,Organico,Desktop,11,7,2,1,1
+2025-08-17,Email,Mobile,9,6,2,1,1
+2025-08-17,Email,Desktop,4,3,1,1,1
+2025-08-17,Afiliados,Mobile,10,6,2,1,0
+2025-08-17,Afiliados,Desktop,4,3,1,1,1
+2025-08-18,Google Ads,Mobile,34,20,6,3,1
+2025-08-18,Google Ads,Desktop,15,10,3,2,2
+2025-08-18,Meta Ads,Mobile,31,19,5,2,0
+2025-08-18,Meta Ads,Desktop,16,10,3,2,1
+2025-08-18,Organico,Mobile,25,16,5,2,1
+2025-08-18,Organico,Desktop,12,9,3,2,1
+2025-08-18,Email,Mobile,11,7,2,1,1
+2025-08-18,Email,Desktop,6,4,1,1,1
+2025-08-18,Afiliados,Mobile,8,5,1,0,0
+2025-08-18,Afiliados,Desktop,4,3,1,1,1
+2025-08-19,Google Ads,Mobile,28,18,5,2,1
+2025-08-19,Google Ads,Desktop,11,7,2,1,1
+2025-08-19,Meta Ads,Mobile,35,22,7,3,1
+2025-08-19,Meta Ads,Desktop,15,11,3,2,1
+2025-08-19,Organico,Mobile,23,14,3,1,0
+2025-08-19,Organico,Desktop,11,8,2,1,1
+2025-08-19,Email,Mobile,12,7,2,1,1
+2025-08-19,Email,Desktop,6,4,1,1,1
+2025-08-19,Afiliados,Mobile,11,7,2,1,0
+2025-08-19,Afiliados,Desktop,5,3,1,1,1
+2025-08-20,Google Ads,Mobile,36,23,6,3,1
+2025-08-20,Google Ads,Desktop,18,13,4,2,2
+2025-08-20,Meta Ads,Mobile,31,19,5,2,0
+2025-08-20,Meta Ads,Desktop,16,11,3,2,1
+2025-08-20,Organico,Mobile,26,16,4,2,1
+2025-08-20,Organico,Desktop,13,9,3,2,2
+2025-08-20,Email,Mobile,12,8,2,1,1
+2025-08-20,Email,Desktop,7,5,2,1,1
+2025-08-20,Afiliados,Mobile,10,6,2,1,0
+2025-08-20,Afiliados,Desktop,4,3,1,1,1
+2025-08-21,Google Ads,Mobile,38,23,7,3,1
+2025-08-21,Google Ads,Desktop,16,10,3,2,2
+2025-08-21,Meta Ads,Mobile,41,26,8,4,1
+2025-08-21,Meta Ads,Desktop,17,11,3,2,1
+2025-08-21,Organico,Mobile,28,16,5,2,1
+2025-08-21,Organico,Desktop,11,8,3,2,1
+2025-08-21,Email,Mobile,11,7,2,1,1
+2025-08-21,Email,Desktop,6,4,1,1,1
+2025-08-21,Afiliados,Mobile,12,7,2,1,0
+2025-08-21,Afiliados,Desktop,5,3,1,1,1
+2025-08-22,Google Ads,Mobile,34,22,7,3,1
+2025-08-22,Google Ads,Desktop,16,11,3,2,2
+2025-08-22,Meta Ads,Mobile,33,22,6,3,1
+2025-08-22,Meta Ads,Desktop,18,12,4,3,1
+2025-08-22,Organico,Mobile,25,16,5,2,1
+2025-08-22,Organico,Desktop,12,9,3,2,1
+2025-08-22,Email,Mobile,13,9,3,2,1
+2025-08-22,Email,Desktop,6,4,1,1,1
+2025-08-22,Afiliados,Mobile,11,7,2,1,0
+2025-08-22,Afiliados,Desktop,5,3,1,1,1
+2025-08-23,Google Ads,Mobile,26,17,5,2,1
+2025-08-23,Google Ads,Desktop,11,8,2,1,1
+2025-08-23,Meta Ads,Mobile,33,21,5,2,0
+2025-08-23,Meta Ads,Desktop,17,12,4,3,1
+2025-08-23,Organico,Mobile,22,13,4,2,1
+2025-08-23,Organico,Desktop,10,7,2,1,1
+2025-08-23,Email,Mobile,11,7,2,1,1
+2025-08-23,Email,Desktop,4,3,1,1,1
+2025-08-23,Afiliados,Mobile,8,5,1,0,0
+2025-08-23,Afiliados,Desktop,4,3,1,1,1
+2025-08-24,Google Ads,Mobile,25,15,5,3,1
+2025-08-24,Google Ads,Desktop,12,9,3,2,2
+2025-08-24,Meta Ads,Mobile,30,17,5,2,0
+2025-08-24,Meta Ads,Desktop,14,9,3,2,1
+2025-08-24,Organico,Mobile,27,18,5,2,1
+2025-08-24,Organico,Desktop,12,8,3,2,1
+2025-08-24,Email,Mobile,11,7,2,1,1
+2025-08-24,Email,Desktop,5,3,1,1,1
+2025-08-24,Afiliados,Mobile,8,5,1,0,0
+2025-08-24,Afiliados,Desktop,3,2,1,1,1
+2025-08-25,Google Ads,Mobile,35,23,7,3,1
+2025-08-25,Google Ads,Desktop,19,13,5,3,2
+2025-08-25,Meta Ads,Mobile,40,27,8,4,1
+2025-08-25,Meta Ads,Desktop,16,11,4,2,1
+2025-08-25,Organico,Mobile,32,21,5,2,1
+2025-08-25,Organico,Desktop,13,8,2,1,1
+2025-08-25,Email,Mobile,12,7,2,1,1
+2025-08-25,Email,Desktop,7,5,2,1,1
+2025-08-25,Afiliados,Mobile,9,5,2,1,0
+2025-08-25,Afiliados,Desktop,4,3,1,1,1
+2025-08-26,Google Ads,Mobile,33,20,6,3,1
+2025-08-26,Google Ads,Desktop,14,9,3,2,1
+2025-08-26,Meta Ads,Mobile,36,22,6,2,0
+2025-08-26,Meta Ads,Desktop,15,10,4,3,1
+2025-08-26,Organico,Mobile,28,17,5,2,1
+2025-08-26,Organico,Desktop,14,9,3,2,1
+2025-08-26,Email,Mobile,13,8,3,1,1
+2025-08-26,Email,Desktop,7,5,2,1,1
+2025-08-26,Afiliados,Mobile,10,6,2,1,0
+2025-08-26,Afiliados,Desktop,5,3,1,1,1
+2025-08-27,Google Ads,Mobile,39,24,7,3,1
+2025-08-27,Google Ads,Desktop,15,10,3,2,1
+2025-08-27,Meta Ads,Mobile,40,25,7,3,1
+2025-08-27,Meta Ads,Desktop,18,13,4,2,1
+2025-08-27,Organico,Mobile,30,20,5,2,1
+2025-08-27,Organico,Desktop,17,12,4,3,2
+2025-08-27,Email,Mobile,10,6,2,1,1
+2025-08-27,Email,Desktop,5,4,1,1,1
+2025-08-27,Afiliados,Mobile,9,5,1,0,0
+2025-08-27,Afiliados,Desktop,4,3,1,1,1
+2025-08-28,Google Ads,Mobile,34,20,6,2,1
+2025-08-28,Google Ads,Desktop,15,10,3,2,1
+2025-08-28,Meta Ads,Mobile,42,27,8,3,1
+2025-08-28,Meta Ads,Desktop,21,14,5,3,1
+2025-08-28,Organico,Mobile,26,17,5,2,1
+2025-08-28,Organico,Desktop,14,9,3,2,1
+2025-08-28,Email,Mobile,13,8,2,1,1
+2025-08-28,Email,Desktop,6,4,1,1,1
+2025-08-28,Afiliados,Mobile,8,5,1,0,0
+2025-08-28,Afiliados,Desktop,4,3,1,1,1
+2025-08-29,Google Ads,Mobile,36,23,7,3,1
+2025-08-29,Google Ads,Desktop,15,10,3,2,1
+2025-08-29,Meta Ads,Mobile,44,29,8,4,1
+2025-08-29,Meta Ads,Desktop,20,13,5,4,1
+2025-08-29,Organico,Mobile,24,15,4,2,1
+2025-08-29,Organico,Desktop,9,6,2,1,1
+2025-08-29,Email,Mobile,11,7,2,1,1
+2025-08-29,Email,Desktop,6,4,1,1,1
+2025-08-29,Afiliados,Mobile,12,7,2,1,0
+2025-08-29,Afiliados,Desktop,5,3,1,1,1
+2025-08-30,Google Ads,Mobile,26,16,4,2,1
+2025-08-30,Google Ads,Desktop,12,8,3,2,2
+2025-08-30,Meta Ads,Mobile,27,18,5,2,0
+2025-08-30,Meta Ads,Desktop,11,8,3,2,1
+2025-08-30,Organico,Mobile,20,13,4,2,1
+2025-08-30,Organico,Desktop,9,6,2,1,1
+2025-08-30,Email,Mobile,11,7,2,1,1
+2025-08-30,Email,Desktop,5,3,1,1,1
+2025-08-30,Afiliados,Mobile,8,5,2,1,0
+2025-08-30,Afiliados,Desktop,3,2,1,1,1
+2025-08-31,Google Ads,Mobile,25,15,4,2,1
+2025-08-31,Google Ads,Desktop,12,8,2,1,1
+2025-08-31,Meta Ads,Mobile,37,23,6,2,0
+2025-08-31,Meta Ads,Desktop,15,10,3,2,1
+2025-08-31,Organico,Mobile,21,14,4,2,1
+2025-08-31,Organico,Desktop,9,6,2,1,1
+2025-08-31,Email,Mobile,10,7,2,1,1
+2025-08-31,Email,Desktop,5,4,1,1,1
+2025-08-31,Afiliados,Mobile,8,5,1,0,0
+2025-08-31,Afiliados,Desktop,4,3,1,1,1
+2025-09-01,Google Ads,Mobile,29,18,5,2,1
+2025-09-01,Google Ads,Desktop,15,10,3,2,2
+2025-09-01,Meta Ads,Mobile,40,25,7,4,1
+2025-09-01,Meta Ads,Desktop,17,12,3,2,1
+2025-09-01,Organico,Mobile,30,18,5,2,1
+2025-09-01,Organico,Desktop,13,9,3,2,1
+2025-09-01,Email,Mobile,13,8,2,1,1
+2025-09-01,Email,Desktop,5,3,1,1,1
+2025-09-01,Afiliados,Mobile,11,7,2,1,0
+2025-09-01,Afiliados,Desktop,6,4,1,1,1
+2025-09-02,Google Ads,Mobile,29,19,5,2,1
+2025-09-02,Google Ads,Desktop,13,9,3,2,1
+2025-09-02,Meta Ads,Mobile,39,23,6,3,1
+2025-09-02,Meta Ads,Desktop,16,10,4,3,1
+2025-09-02,Organico,Mobile,24,15,4,2,1
+2025-09-02,Organico,Desktop,9,6,2,1,1
+2025-09-02,Email,Mobile,12,7,2,1,1
+2025-09-02,Email,Desktop,7,4,1,1,1
+2025-09-02,Afiliados,Mobile,9,5,1,0,0
+2025-09-02,Afiliados,Desktop,4,3,1,1,1
+2025-09-03,Google Ads,Mobile,28,18,5,2,1
+2025-09-03,Google Ads,Desktop,11,7,2,1,1
+2025-09-03,Meta Ads,Mobile,36,21,5,2,0
+2025-09-03,Meta Ads,Desktop,16,11,4,3,1
+2025-09-03,Organico,Mobile,30,20,5,2,1
+2025-09-03,Organico,Desktop,14,10,3,2,1
+2025-09-03,Email,Mobile,13,8,2,1,1
+2025-09-03,Email,Desktop,6,4,1,1,1
+2025-09-03,Afiliados,Mobile,9,6,2,1,0
+2025-09-03,Afiliados,Desktop,3,2,1,1,1
+2025-09-04,Google Ads,Mobile,33,19,6,3,1
+2025-09-04,Google Ads,Desktop,16,11,4,3,3
+2025-09-04,Meta Ads,Mobile,37,24,7,4,1
+2025-09-04,Meta Ads,Desktop,19,13,4,3,1
+2025-09-04,Organico,Mobile,29,18,5,2,1
+2025-09-04,Organico,Desktop,14,10,3,2,1
+2025-09-04,Email,Mobile,10,7,2,1,1
+2025-09-04,Email,Desktop,5,3,1,1,1
+2025-09-04,Afiliados,Mobile,11,7,2,1,0
+2025-09-04,Afiliados,Desktop,5,3,1,1,1
+2025-09-05,Google Ads,Mobile,36,23,6,3,1
+2025-09-05,Google Ads,Desktop,14,9,3,2,1
+2025-09-05,Meta Ads,Mobile,42,24,7,3,1
+2025-09-05,Meta Ads,Desktop,18,11,4,3,1
+2025-09-05,Organico,Mobile,31,20,6,3,1
+2025-09-05,Organico,Desktop,16,10,3,2,1
+2025-09-05,Email,Mobile,11,7,2,1,1
+2025-09-05,Email,Desktop,4,3,1,1,1
+2025-09-05,Afiliados,Mobile,9,5,1,0,0
+2025-09-05,Afiliados,Desktop,4,3,1,1,1
+2025-09-06,Google Ads,Mobile,26,17,5,2,1
+2025-09-06,Google Ads,Desktop,14,9,3,2,2
+2025-09-06,Meta Ads,Mobile,31,18,5,2,0
+2025-09-06,Meta Ads,Desktop,13,8,3,2,1
+2025-09-06,Organico,Mobile,19,12,3,1,0
+2025-09-06,Organico,Desktop,9,6,2,1,1
+2025-09-06,Email,Mobile,9,5,1,0,0
+2025-09-06,Email,Desktop,5,3,1,1,1
+2025-09-06,Afiliados,Mobile,8,5,1,0,0
+2025-09-06,Afiliados,Desktop,3,2,1,1,1
+2025-09-07,Google Ads,Mobile,26,15,4,2,1
+2025-09-07,Google Ads,Desktop,11,7,2,1,1
+2025-09-07,Meta Ads,Mobile,26,16,4,2,0
+2025-09-07,Meta Ads,Desktop,12,8,3,2,1
+2025-09-07,Organico,Mobile,20,12,3,1,0
+2025-09-07,Organico,Desktop,11,8,3,2,1
+2025-09-07,Email,Mobile,11,7,2,1,1
+2025-09-07,Email,Desktop,5,3,1,1,1
+2025-09-07,Afiliados,Mobile,8,5,1,1,0
+2025-09-07,Afiliados,Desktop,3,2,1,1,1
+2025-09-08,Google Ads,Mobile,33,20,5,2,1
+2025-09-08,Google Ads,Desktop,17,11,3,2,1
+2025-09-08,Meta Ads,Mobile,37,22,6,3,1
+2025-09-08,Meta Ads,Desktop,18,13,4,2,1
+2025-09-08,Organico,Mobile,23,15,5,2,1
+2025-09-08,Organico,Desktop,12,9,3,2,1
+2025-09-08,Email,Mobile,12,7,2,1,1
+2025-09-08,Email,Desktop,5,3,1,1,1
+2025-09-08,Afiliados,Mobile,12,7,2,1,0
+2025-09-08,Afiliados,Desktop,5,3,1,1,1
+2025-09-09,Google Ads,Mobile,35,23,6,3,1
+2025-09-09,Google Ads,Desktop,19,14,4,3,2
+2025-09-09,Meta Ads,Mobile,33,20,5,2,0
+2025-09-09,Meta Ads,Desktop,15,10,3,2,1
+2025-09-09,Organico,Mobile,24,14,4,2,1
+2025-09-09,Organico,Desktop,10,6,2,1,1
+2025-09-09,Email,Mobile,10,6,2,1,1
+2025-09-09,Email,Desktop,6,4,1,1,1
+2025-09-09,Afiliados,Mobile,9,6,2,1,0
+2025-09-09,Afiliados,Desktop,5,4,1,1,1
+2025-09-10,Google Ads,Mobile,33,19,5,2,1
+2025-09-10,Google Ads,Desktop,16,11,3,2,1
+2025-09-10,Meta Ads,Mobile,39,26,8,4,1
+2025-09-10,Meta Ads,Desktop,22,15,4,3,1
+2025-09-10,Organico,Mobile,24,14,4,2,1
+2025-09-10,Organico,Desktop,10,7,2,1,1
+2025-09-10,Email,Mobile,9,6,2,1,1
+2025-09-10,Email,Desktop,5,3,1,1,1
+2025-09-10,Afiliados,Mobile,9,6,2,1,0
+2025-09-10,Afiliados,Desktop,5,4,1,1,1
+2025-09-11,Google Ads,Mobile,29,18,6,2,1
+2025-09-11,Google Ads,Desktop,13,8,3,2,2
+2025-09-11,Meta Ads,Mobile,42,26,8,3,1
+2025-09-11,Meta Ads,Desktop,22,14,4,3,1
+2025-09-11,Organico,Mobile,27,16,4,2,1
+2025-09-11,Organico,Desktop,13,8,3,2,1
+2025-09-11,Email,Mobile,11,6,2,1,1
+2025-09-11,Email,Desktop,6,4,1,1,1
+2025-09-11,Afiliados,Mobile,8,5,1,0,0
+2025-09-11,Afiliados,Desktop,5,3,1,1,1
+2025-09-12,Google Ads,Mobile,35,21,7,4,2
+2025-09-12,Google Ads,Desktop,13,9,3,2,2
+2025-09-12,Meta Ads,Mobile,37,24,6,3,1
+2025-09-12,Meta Ads,Desktop,21,15,4,2,1
+2025-09-12,Organico,Mobile,31,20,5,2,1
+2025-09-12,Organico,Desktop,15,10,3,2,1
+2025-09-12,Email,Mobile,14,9,3,1,1
+2025-09-12,Email,Desktop,5,3,1,1,1
+2025-09-12,Afiliados,Mobile,10,6,2,1,0
+2025-09-12,Afiliados,Desktop,4,3,1,1,1
+2025-09-13,Google Ads,Mobile,24,14,4,2,1
+2025-09-13,Google Ads,Desktop,9,7,2,1,1
+2025-09-13,Meta Ads,Mobile,31,19,5,2,0
+2025-09-13,Meta Ads,Desktop,13,10,3,2,1
+2025-09-13,Organico,Mobile,24,16,4,2,1
+2025-09-13,Organico,Desktop,11,8,2,1,1
+2025-09-13,Email,Mobile,10,6,1,0,0
+2025-09-13,Email,Desktop,5,3,1,1,1
+2025-09-13,Afiliados,Mobile,7,4,1,0,0
+2025-09-13,Afiliados,Desktop,4,3,1,1,1
+2025-09-14,Google Ads,Mobile,24,16,5,2,1
+2025-09-14,Google Ads,Desktop,12,8,2,1,1
+2025-09-14,Meta Ads,Mobile,28,18,5,2,0
+2025-09-14,Meta Ads,Desktop,15,10,3,2,1
+2025-09-14,Organico,Mobile,24,15,5,2,1
+2025-09-14,Organico,Desktop,9,6,2,1,1
+2025-09-14,Email,Mobile,10,6,2,1,1
+2025-09-14,Email,Desktop,5,3,1,1,1
+2025-09-14,Afiliados,Mobile,9,6,2,1,0
+2025-09-14,Afiliados,Desktop,4,3,1,1,1
+2025-09-15,Google Ads,Mobile,35,21,6,3,1
+2025-09-15,Google Ads,Desktop,15,10,3,2,2
+2025-09-15,Meta Ads,Mobile,35,20,6,2,0
+2025-09-15,Meta Ads,Desktop,16,10,4,3,1
+2025-09-15,Organico,Mobile,28,18,5,2,1
+2025-09-15,Organico,Desktop,11,7,2,1,1
+2025-09-15,Email,Mobile,13,8,2,1,1
+2025-09-15,Email,Desktop,5,4,1,1,1
+2025-09-15,Afiliados,Mobile,8,5,1,0,0
+2025-09-15,Afiliados,Desktop,5,3,1,1,1
+2025-09-16,Google Ads,Mobile,34,22,6,3,1
+2025-09-16,Google Ads,Desktop,15,10,3,2,2
+2025-09-16,Meta Ads,Mobile,42,27,7,3,1
+2025-09-16,Meta Ads,Desktop,20,14,4,3,1
+2025-09-16,Organico,Mobile,24,14,4,2,1
+2025-09-16,Organico,Desktop,10,7,2,1,1
+2025-09-16,Email,Mobile,12,7,2,1,1
+2025-09-16,Email,Desktop,6,4,1,1,1
+2025-09-16,Afiliados,Mobile,9,6,1,0,0
+2025-09-16,Afiliados,Desktop,4,3,1,1,1
+2025-09-17,Google Ads,Mobile,33,21,6,3,1
+2025-09-17,Google Ads,Desktop,19,12,4,2,2
+2025-09-17,Meta Ads,Mobile,33,20,5,2,0
+2025-09-17,Meta Ads,Desktop,13,8,2,1,0
+2025-09-17,Organico,Mobile,29,17,5,2,1
+2025-09-17,Organico,Desktop,12,8,2,1,1
+2025-09-17,Email,Mobile,11,6,2,1,1
+2025-09-17,Email,Desktop,6,4,1,1,1
+2025-09-17,Afiliados,Mobile,9,6,2,1,0
+2025-09-17,Afiliados,Desktop,4,3,1,1,1
+2025-09-18,Google Ads,Mobile,31,20,6,3,1
+2025-09-18,Google Ads,Desktop,18,12,4,3,2
+2025-09-18,Meta Ads,Mobile,43,25,7,3,1
+2025-09-18,Meta Ads,Desktop,17,12,4,3,1
+2025-09-18,Organico,Mobile,22,13,3,1,0
+2025-09-18,Organico,Desktop,12,8,2,1,1
+2025-09-18,Email,Mobile,10,6,2,1,1
+2025-09-18,Email,Desktop,5,4,1,1,1
+2025-09-18,Afiliados,Mobile,12,8,2,1,0
+2025-09-18,Afiliados,Desktop,5,3,1,1,1
+2025-09-19,Google Ads,Mobile,35,22,6,3,1
+2025-09-19,Google Ads,Desktop,18,12,4,3,2
+2025-09-19,Meta Ads,Mobile,38,25,7,3,1
+2025-09-19,Meta Ads,Desktop,15,10,3,2,1
+2025-09-19,Organico,Mobile,29,18,5,2,1
+2025-09-19,Organico,Desktop,15,11,3,2,1
+2025-09-19,Email,Mobile,11,6,2,1,1
+2025-09-19,Email,Desktop,5,3,1,1,1
+2025-09-19,Afiliados,Mobile,12,8,2,1,0
+2025-09-19,Afiliados,Desktop,5,4,1,1,1
+2025-09-20,Google Ads,Mobile,28,19,5,2,1
+2025-09-20,Google Ads,Desktop,13,9,3,2,2
+2025-09-20,Meta Ads,Mobile,35,23,6,3,1
+2025-09-20,Meta Ads,Desktop,17,11,3,2,1
+2025-09-20,Organico,Mobile,27,16,4,2,1
+2025-09-20,Organico,Desktop,11,8,3,2,1
+2025-09-20,Email,Mobile,9,5,1,0,0
+2025-09-20,Email,Desktop,5,3,1,1,1
+2025-09-20,Afiliados,Mobile,9,5,1,0,0
+2025-09-20,Afiliados,Desktop,4,3,1,1,1
+2025-09-21,Google Ads,Mobile,28,16,4,2,1
+2025-09-21,Google Ads,Desktop,12,8,2,1,1
+2025-09-21,Meta Ads,Mobile,26,16,4,2,0
+2025-09-21,Meta Ads,Desktop,13,9,3,2,1
+2025-09-21,Organico,Mobile,22,14,4,2,1
+2025-09-21,Organico,Desktop,11,8,3,2,1
+2025-09-21,Email,Mobile,11,7,2,1,1
+2025-09-21,Email,Desktop,4,3,1,1,1
+2025-09-21,Afiliados,Mobile,7,4,1,0,0
+2025-09-21,Afiliados,Desktop,4,3,1,1,1
+2025-09-22,Google Ads,Mobile,34,20,6,3,1
+2025-09-22,Google Ads,Desktop,19,13,4,2,2
+2025-09-22,Meta Ads,Mobile,40,26,8,4,1
+2025-09-22,Meta Ads,Desktop,17,11,3,2,1
+2025-09-22,Organico,Mobile,28,16,4,2,1
+2025-09-22,Organico,Desktop,15,10,3,2,1
+2025-09-22,Email,Mobile,10,7,2,1,1
+2025-09-22,Email,Desktop,5,3,1,1,1
+2025-09-22,Afiliados,Mobile,12,7,2,1,0
+2025-09-22,Afiliados,Desktop,5,4,1,1,1
+2025-09-23,Google Ads,Mobile,28,19,6,3,1
+2025-09-23,Google Ads,Desktop,15,10,3,2,1
+2025-09-23,Meta Ads,Mobile,44,27,8,3,1
+2025-09-23,Meta Ads,Desktop,17,12,4,2,1
+2025-09-23,Organico,Mobile,26,16,5,2,1
+2025-09-23,Organico,Desktop,12,8,2,1,1
+2025-09-23,Email,Mobile,12,7,2,1,1
+2025-09-23,Email,Desktop,6,4,1,1,1
+2025-09-23,Afiliados,Mobile,11,7,2,1,0
+2025-09-23,Afiliados,Desktop,5,3,1,1,1
+2025-09-24,Google Ads,Mobile,37,22,6,3,1
+2025-09-24,Google Ads,Desktop,16,10,3,2,2
+2025-09-24,Meta Ads,Mobile,36,23,7,3,1
+2025-09-24,Meta Ads,Desktop,16,10,3,2,1
+2025-09-24,Organico,Mobile,28,18,5,2,1
+2025-09-24,Organico,Desktop,12,8,3,2,1
+2025-09-24,Email,Mobile,13,8,2,1,1
+2025-09-24,Email,Desktop,6,4,1,1,1
+2025-09-24,Afiliados,Mobile,11,7,2,1,0
+2025-09-24,Afiliados,Desktop,5,4,1,1,1
+2025-09-25,Google Ads,Mobile,35,21,6,3,1
+2025-09-25,Google Ads,Desktop,13,9,3,2,1
+2025-09-25,Meta Ads,Mobile,37,22,6,3,1
+2025-09-25,Meta Ads,Desktop,18,12,4,2,1
+2025-09-25,Organico,Mobile,26,15,5,2,1
+2025-09-25,Organico,Desktop,10,7,2,1,1
+2025-09-25,Email,Mobile,10,6,2,1,1
+2025-09-25,Email,Desktop,5,4,1,1,1
+2025-09-25,Afiliados,Mobile,8,5,1,0,0
+2025-09-25,Afiliados,Desktop,4,3,1,1,1
+2025-09-26,Google Ads,Mobile,32,21,6,3,1
+2025-09-26,Google Ads,Desktop,15,10,3,2,2
+2025-09-26,Meta Ads,Mobile,40,25,7,3,1
+2025-09-26,Meta Ads,Desktop,22,15,5,3,1
+2025-09-26,Organico,Mobile,29,18,5,2,1
+2025-09-26,Organico,Desktop,15,10,3,2,1
+2025-09-26,Email,Mobile,10,6,2,1,1
+2025-09-26,Email,Desktop,4,3,1,1,1
+2025-09-26,Afiliados,Mobile,8,5,2,1,0
+2025-09-26,Afiliados,Desktop,4,3,1,1,1
+2025-09-27,Google Ads,Mobile,24,14,4,2,1
+2025-09-27,Google Ads,Desktop,11,7,2,1,1
+2025-09-27,Meta Ads,Mobile,32,20,6,3,1
+2025-09-27,Meta Ads,Desktop,13,8,3,2,1
+2025-09-27,Organico,Mobile,25,17,4,2,1
+2025-09-27,Organico,Desktop,13,9,3,2,1
+2025-09-27,Email,Mobile,11,7,2,1,1
+2025-09-27,Email,Desktop,5,3,1,1,1
+2025-09-27,Afiliados,Mobile,8,5,1,0,0
+2025-09-27,Afiliados,Desktop,4,3,1,1,1
+2025-09-28,Google Ads,Mobile,28,18,5,2,1
+2025-09-28,Google Ads,Desktop,15,10,3,2,2
+2025-09-28,Meta Ads,Mobile,27,17,5,2,0
+2025-09-28,Meta Ads,Desktop,11,7,2,1,0
+2025-09-28,Organico,Mobile,23,15,4,2,1
+2025-09-28,Organico,Desktop,9,6,2,1,1
+2025-09-28,Email,Mobile,10,6,2,1,1
+2025-09-28,Email,Desktop,4,3,1,1,1
+2025-09-28,Afiliados,Mobile,9,6,2,1,0
+2025-09-28,Afiliados,Desktop,4,3,1,1,1
+2025-09-29,Google Ads,Mobile,29,17,5,2,1
+2025-09-29,Google Ads,Desktop,12,8,2,1,1
+2025-09-29,Meta Ads,Mobile,41,27,8,4,1
+2025-09-29,Meta Ads,Desktop,19,13,4,3,1
+2025-09-29,Organico,Mobile,33,20,6,3,1
+2025-09-29,Organico,Desktop,13,9,3,2,1
+2025-09-29,Email,Mobile,12,7,2,1,1
+2025-09-29,Email,Desktop,6,4,1,1,1
+2025-09-29,Afiliados,Mobile,10,7,2,1,0
+2025-09-29,Afiliados,Desktop,5,3,1,1,1
+2025-09-30,Google Ads,Mobile,33,21,6,2,1
+2025-09-30,Google Ads,Desktop,18,13,4,2,2
+2025-09-30,Meta Ads,Mobile,38,25,7,3,1
+2025-09-30,Meta Ads,Desktop,17,12,4,2,1
+2025-09-30,Organico,Mobile,24,15,4,2,1
+2025-09-30,Organico,Desktop,13,9,3,2,1
+2025-09-30,Email,Mobile,12,7,2,1,1
+2025-09-30,Email,Desktop,5,4,1,1,1
+2025-09-30,Afiliados,Mobile,12,8,2,1,0
+2025-09-30,Afiliados,Desktop,5,3,1,1,1
+2025-10-01,Google Ads,Mobile,34,22,5,3,1
+2025-10-01,Google Ads,Desktop,18,12,4,3,2
+2025-10-01,Meta Ads,Mobile,36,23,7,3,1
+2025-10-01,Meta Ads,Desktop,19,13,4,3,1
+2025-10-01,Organico,Mobile,26,17,5,2,1
+2025-10-01,Organico,Desktop,12,9,3,2,1
+2025-10-01,Email,Mobile,12,7,2,1,1
+2025-10-01,Email,Desktop,7,5,2,1,1
+2025-10-01,Afiliados,Mobile,10,7,2,1,0
+2025-10-01,Afiliados,Desktop,6,4,1,1,1
+2025-10-02,Google Ads,Mobile,35,23,7,3,1
+2025-10-02,Google Ads,Desktop,15,11,4,3,2
+2025-10-02,Meta Ads,Mobile,36,21,5,2,0
+2025-10-02,Meta Ads,Desktop,19,13,4,3,1
+2025-10-02,Organico,Mobile,27,18,5,2,1
+2025-10-02,Organico,Desktop,10,6,2,1,1
+2025-10-02,Email,Mobile,11,7,2,1,1
+2025-10-02,Email,Desktop,5,4,1,1,1
+2025-10-02,Afiliados,Mobile,11,6,2,1,0
+2025-10-02,Afiliados,Desktop,5,3,1,1,1
+2025-10-03,Google Ads,Mobile,37,24,7,3,1
+2025-10-03,Google Ads,Desktop,16,11,4,2,1
+2025-10-03,Meta Ads,Mobile,34,21,6,3,1
+2025-10-03,Meta Ads,Desktop,14,9,3,2,1
+2025-10-03,Organico,Mobile,32,19,5,2,1
+2025-10-03,Organico,Desktop,13,8,2,1,1
+2025-10-03,Email,Mobile,13,9,3,1,1
+2025-10-03,Email,Desktop,5,4,1,1,1
+2025-10-03,Afiliados,Mobile,9,6,2,1,0
+2025-10-03,Afiliados,Desktop,5,3,1,1,1
+2025-10-04,Google Ads,Mobile,22,14,4,2,1
+2025-10-04,Google Ads,Desktop,12,8,3,2,2
+2025-10-04,Meta Ads,Mobile,31,19,5,2,0
+2025-10-04,Meta Ads,Desktop,16,11,3,2,1
+2025-10-04,Organico,Mobile,24,15,4,2,1
+2025-10-04,Organico,Desktop,14,9,3,2,1
+2025-10-04,Email,Mobile,8,5,2,1,1
+2025-10-04,Email,Desktop,4,3,1,1,1
+2025-10-04,Afiliados,Mobile,8,5,1,0,0
+2025-10-04,Afiliados,Desktop,3,2,1,1,1
+2025-10-05,Google Ads,Mobile,32,18,5,2,1
+2025-10-05,Google Ads,Desktop,13,8,2,1,1
+2025-10-05,Meta Ads,Mobile,33,22,6,3,1
+2025-10-05,Meta Ads,Desktop,18,13,4,3,1
+2025-10-05,Organico,Mobile,23,14,4,2,1
+2025-10-05,Organico,Desktop,9,6,2,1,1
+2025-10-05,Email,Mobile,10,7,2,1,1
+2025-10-05,Email,Desktop,5,3,1,1,1
+2025-10-05,Afiliados,Mobile,9,6,1,0,0
+2025-10-05,Afiliados,Desktop,5,3,1,1,1
+2025-10-06,Google Ads,Mobile,27,16,4,2,1
+2025-10-06,Google Ads,Desktop,13,9,3,2,2
+2025-10-06,Meta Ads,Mobile,33,22,6,3,1
+2025-10-06,Meta Ads,Desktop,14,10,3,2,1
+2025-10-06,Organico,Mobile,26,16,4,2,1
+2025-10-06,Organico,Desktop,12,8,2,1,1
+2025-10-06,Email,Mobile,12,8,2,1,1
+2025-10-06,Email,Desktop,6,4,1,1,1
+2025-10-06,Afiliados,Mobile,9,5,1,0,0
+2025-10-06,Afiliados,Desktop,5,3,1,1,1
+2025-10-07,Google Ads,Mobile,30,19,6,3,1
+2025-10-07,Google Ads,Desktop,16,11,3,2,2
+2025-10-07,Meta Ads,Mobile,33,20,6,3,1
+2025-10-07,Meta Ads,Desktop,13,9,3,2,1
+2025-10-07,Organico,Mobile,31,21,6,2,1
+2025-10-07,Organico,Desktop,16,11,4,3,2
+2025-10-07,Email,Mobile,9,6,2,1,1
+2025-10-07,Email,Desktop,5,3,1,1,1
+2025-10-07,Afiliados,Mobile,8,5,1,0,0
+2025-10-07,Afiliados,Desktop,5,3,1,1,1
+2025-10-08,Google Ads,Mobile,37,21,6,3,1
+2025-10-08,Google Ads,Desktop,15,10,3,2,2
+2025-10-08,Meta Ads,Mobile,31,18,5,3,1
+2025-10-08,Meta Ads,Desktop,14,9,3,2,1
+2025-10-08,Organico,Mobile,24,14,4,2,1
+2025-10-08,Organico,Desktop,11,7,2,1,1
+2025-10-08,Email,Mobile,11,7,2,1,1
+2025-10-08,Email,Desktop,4,3,1,1,1
+2025-10-08,Afiliados,Mobile,9,6,2,1,0
+2025-10-08,Afiliados,Desktop,4,3,1,1,1
+2025-10-09,Google Ads,Mobile,25,16,4,2,1
+2025-10-09,Google Ads,Desktop,13,9,3,2,2
+2025-10-09,Meta Ads,Mobile,38,22,7,3,1
+2025-10-09,Meta Ads,Desktop,15,11,4,2,1
+2025-10-09,Organico,Mobile,29,18,5,2,1
+2025-10-09,Organico,Desktop,17,12,4,3,2
+2025-10-09,Email,Mobile,13,8,2,1,1
+2025-10-09,Email,Desktop,6,4,1,1,1
+2025-10-09,Afiliados,Mobile,8,5,2,1,0
+2025-10-09,Afiliados,Desktop,4,3,1,1,1
+2025-10-10,Google Ads,Mobile,29,19,5,2,1
+2025-10-10,Google Ads,Desktop,15,11,3,2,2
+2025-10-10,Meta Ads,Mobile,35,21,6,3,1
+2025-10-10,Meta Ads,Desktop,20,13,4,3,1
+2025-10-10,Organico,Mobile,31,19,6,3,1
+2025-10-10,Organico,Desktop,15,11,3,2,1
+2025-10-10,Email,Mobile,13,7,2,1,1
+2025-10-10,Email,Desktop,6,4,1,1,1
+2025-10-10,Afiliados,Mobile,10,7,2,1,0
+2025-10-10,Afiliados,Desktop,5,3,1,1,1
+2025-10-11,Google Ads,Mobile,27,17,5,2,1
+2025-10-11,Google Ads,Desktop,14,10,3,2,1
+2025-10-11,Meta Ads,Mobile,32,19,5,2,0
+2025-10-11,Meta Ads,Desktop,17,11,3,2,1
+2025-10-11,Organico,Mobile,22,14,4,2,1
+2025-10-11,Organico,Desktop,10,7,2,1,1
+2025-10-11,Email,Mobile,11,7,2,1,1
+2025-10-11,Email,Desktop,5,4,1,1,1
+2025-10-11,Afiliados,Mobile,8,5,1,1,0
+2025-10-11,Afiliados,Desktop,4,3,1,1,1
+2025-10-12,Google Ads,Mobile,29,19,6,3,1
+2025-10-12,Google Ads,Desktop,14,9,3,2,2
+2025-10-12,Meta Ads,Mobile,27,18,5,2,0
+2025-10-12,Meta Ads,Desktop,13,10,3,2,1
+2025-10-12,Organico,Mobile,23,13,3,1,0
+2025-10-12,Organico,Desktop,10,7,2,1,1
+2025-10-12,Email,Mobile,10,6,2,1,1
+2025-10-12,Email,Desktop,5,4,1,1,1
+2025-10-12,Afiliados,Mobile,9,5,1,0,0
+2025-10-12,Afiliados,Desktop,5,4,1,1,1
+2025-10-13,Google Ads,Mobile,37,24,7,3,1
+2025-10-13,Google Ads,Desktop,16,11,4,3,2
+2025-10-13,Meta Ads,Mobile,29,19,6,3,1
+2025-10-13,Meta Ads,Desktop,16,12,4,3,1
+2025-10-13,Organico,Mobile,33,22,7,4,1
+2025-10-13,Organico,Desktop,13,8,2,1,1
+2025-10-13,Email,Mobile,10,6,2,1,1
+2025-10-13,Email,Desktop,5,3,1,1,1
+2025-10-13,Afiliados,Mobile,9,5,1,0,0
+2025-10-13,Afiliados,Desktop,4,3,1,1,1
+2025-10-14,Google Ads,Mobile,33,20,6,3,1
+2025-10-14,Google Ads,Desktop,15,10,3,2,2
+2025-10-14,Meta Ads,Mobile,38,22,6,2,0
+2025-10-14,Meta Ads,Desktop,17,11,4,2,1
+2025-10-14,Organico,Mobile,24,14,4,2,1
+2025-10-14,Organico,Desktop,13,8,2,1,1
+2025-10-14,Email,Mobile,12,7,2,1,1
+2025-10-14,Email,Desktop,5,4,1,1,1
+2025-10-14,Afiliados,Mobile,12,7,2,1,0
+2025-10-14,Afiliados,Desktop,5,3,1,1,1
+2025-10-15,Google Ads,Mobile,28,18,5,2,1
+2025-10-15,Google Ads,Desktop,13,9,3,2,1
+2025-10-15,Meta Ads,Mobile,38,22,7,4,1
+2025-10-15,Meta Ads,Desktop,20,14,4,3,1
+2025-10-15,Organico,Mobile,28,17,5,2,1
+2025-10-15,Organico,Desktop,16,12,4,3,2
+2025-10-15,Email,Mobile,11,7,2,1,1
+2025-10-15,Email,Desktop,6,4,1,1,1
+2025-10-15,Afiliados,Mobile,9,6,2,1,0
+2025-10-15,Afiliados,Desktop,3,2,1,1,1
+2025-10-16,Google Ads,Mobile,36,23,7,3,1
+2025-10-16,Google Ads,Desktop,15,11,3,2,1
+2025-10-16,Meta Ads,Mobile,45,26,8,3,1
+2025-10-16,Meta Ads,Desktop,17,12,4,2,1
+2025-10-16,Organico,Mobile,31,20,5,2,1
+2025-10-16,Organico,Desktop,14,10,3,2,2
+2025-10-16,Email,Mobile,9,6,2,1,1
+2025-10-16,Email,Desktop,5,3,1,1,1
+2025-10-16,Afiliados,Mobile,9,5,1,0,0
+2025-10-16,Afiliados,Desktop,4,3,1,1,1
+2025-10-17,Google Ads,Mobile,36,21,6,3,1
+2025-10-17,Google Ads,Desktop,15,10,3,2,2
+2025-10-17,Meta Ads,Mobile,32,19,5,2,0
+2025-10-17,Meta Ads,Desktop,13,9,3,2,1
+2025-10-17,Organico,Mobile,22,15,5,2,1
+2025-10-17,Organico,Desktop,11,7,2,1,1
+2025-10-17,Email,Mobile,11,7,2,1,1
+2025-10-17,Email,Desktop,4,3,1,1,1
+2025-10-17,Afiliados,Mobile,9,5,1,1,0
+2025-10-17,Afiliados,Desktop,4,3,1,1,1
+2025-10-18,Google Ads,Mobile,28,18,5,2,1
+2025-10-18,Google Ads,Desktop,14,9,3,2,1
+2025-10-18,Meta Ads,Mobile,29,19,5,2,0
+2025-10-18,Meta Ads,Desktop,15,11,3,2,1
+2025-10-18,Organico,Mobile,22,14,4,2,1
+2025-10-18,Organico,Desktop,9,6,2,1,1
+2025-10-18,Email,Mobile,11,7,2,1,1
+2025-10-18,Email,Desktop,5,3,1,1,1
+2025-10-18,Afiliados,Mobile,8,5,1,0,0
+2025-10-18,Afiliados,Desktop,4,3,1,1,1
+2025-10-19,Google Ads,Mobile,31,18,5,2,1
+2025-10-19,Google Ads,Desktop,13,8,3,2,2
+2025-10-19,Meta Ads,Mobile,37,21,6,3,1
+2025-10-19,Meta Ads,Desktop,16,10,3,2,1
+2025-10-19,Organico,Mobile,25,16,5,2,1
+2025-10-19,Organico,Desktop,10,7,2,1,1
+2025-10-19,Email,Mobile,8,5,1,0,0
+2025-10-19,Email,Desktop,4,3,1,1,1
+2025-10-19,Afiliados,Mobile,7,4,1,1,0
+2025-10-19,Afiliados,Desktop,4,3,1,1,1
+2025-10-20,Google Ads,Mobile,36,21,5,2,1
+2025-10-20,Google Ads,Desktop,15,11,4,2,2
+2025-10-20,Meta Ads,Mobile,34,21,6,3,1
+2025-10-20,Meta Ads,Desktop,18,11,4,3,1
+2025-10-20,Organico,Mobile,24,14,4,2,1
+2025-10-20,Organico,Desktop,13,8,2,1,1
+2025-10-20,Email,Mobile,13,8,2,1,1
+2025-10-20,Email,Desktop,6,4,1,1,1
+2025-10-20,Afiliados,Mobile,11,7,2,1,0
+2025-10-20,Afiliados,Desktop,4,3,1,1,1
+2025-10-21,Google Ads,Mobile,31,18,5,2,1
+2025-10-21,Google Ads,Desktop,17,12,3,2,2
+2025-10-21,Meta Ads,Mobile,39,24,6,3,1
+2025-10-21,Meta Ads,Desktop,19,14,5,3,1
+2025-10-21,Organico,Mobile,26,16,4,2,1
+2025-10-21,Organico,Desktop,11,7,2,1,1
+2025-10-21,Email,Mobile,10,6,2,1,1
+2025-10-21,Email,Desktop,4,3,1,1,1
+2025-10-21,Afiliados,Mobile,11,7,2,1,0
+2025-10-21,Afiliados,Desktop,5,4,1,1,1
+2025-10-22,Google Ads,Mobile,27,17,4,2,1
+2025-10-22,Google Ads,Desktop,12,9,3,2,2
+2025-10-22,Meta Ads,Mobile,39,26,8,4,1
+2025-10-22,Meta Ads,Desktop,17,11,3,2,1
+2025-10-22,Organico,Mobile,25,17,5,2,1
+2025-10-22,Organico,Desktop,11,7,2,1,1
+2025-10-22,Email,Mobile,11,7,2,1,1
+2025-10-22,Email,Desktop,5,4,1,1,1
+2025-10-22,Afiliados,Mobile,11,6,2,1,0
+2025-10-22,Afiliados,Desktop,4,3,1,1,1
+2025-10-23,Google Ads,Mobile,30,19,5,3,1
+2025-10-23,Google Ads,Desktop,14,9,3,2,2
+2025-10-23,Meta Ads,Mobile,36,24,7,3,1
+2025-10-23,Meta Ads,Desktop,20,14,4,2,1
+2025-10-23,Organico,Mobile,26,16,5,2,1
+2025-10-23,Organico,Desktop,13,9,3,2,1
+2025-10-23,Email,Mobile,13,8,2,1,1
+2025-10-23,Email,Desktop,5,3,1,1,1
+2025-10-23,Afiliados,Mobile,10,6,2,1,0
+2025-10-23,Afiliados,Desktop,4,3,1,1,1
+2025-10-24,Google Ads,Mobile,28,18,5,2,1
+2025-10-24,Google Ads,Desktop,12,8,2,1,1
+2025-10-24,Meta Ads,Mobile,35,21,5,2,0
+2025-10-24,Meta Ads,Desktop,15,10,3,2,1
+2025-10-24,Organico,Mobile,25,16,5,3,1
+2025-10-24,Organico,Desktop,11,8,3,2,1
+2025-10-24,Email,Mobile,12,8,2,1,1
+2025-10-24,Email,Desktop,5,4,1,1,1
+2025-10-24,Afiliados,Mobile,10,7,2,1,0
+2025-10-24,Afiliados,Desktop,4,3,1,1,1
+2025-10-25,Google Ads,Mobile,24,15,4,2,1
+2025-10-25,Google Ads,Desktop,11,8,3,2,1
+2025-10-25,Meta Ads,Mobile,36,21,5,3,1
+2025-10-25,Meta Ads,Desktop,15,10,3,2,1
+2025-10-25,Organico,Mobile,23,15,4,2,1
+2025-10-25,Organico,Desktop,9,6,2,1,1
+2025-10-25,Email,Mobile,11,7,2,1,1
+2025-10-25,Email,Desktop,5,4,1,1,1
+2025-10-25,Afiliados,Mobile,9,6,2,1,0
+2025-10-25,Afiliados,Desktop,5,3,1,1,1
+2025-10-26,Google Ads,Mobile,32,19,6,3,1
+2025-10-26,Google Ads,Desktop,13,9,3,2,2
+2025-10-26,Meta Ads,Mobile,37,24,7,3,1
+2025-10-26,Meta Ads,Desktop,14,10,3,2,1
+2025-10-26,Organico,Mobile,24,15,4,2,1
+2025-10-26,Organico,Desktop,14,10,3,2,1
+2025-10-26,Email,Mobile,9,5,2,1,1
+2025-10-26,Email,Desktop,4,3,1,1,1
+2025-10-26,Afiliados,Mobile,8,5,1,0,0
+2025-10-26,Afiliados,Desktop,4,3,1,1,1
+2025-10-27,Google Ads,Mobile,31,20,6,3,1
+2025-10-27,Google Ads,Desktop,14,10,3,2,2
+2025-10-27,Meta Ads,Mobile,35,22,7,3,1
+2025-10-27,Meta Ads,Desktop,18,12,4,2,1
+2025-10-27,Organico,Mobile,26,15,4,2,1
+2025-10-27,Organico,Desktop,13,9,3,2,1
+2025-10-27,Email,Mobile,11,7,2,1,1
+2025-10-27,Email,Desktop,5,3,1,1,1
+2025-10-27,Afiliados,Mobile,8,5,1,0,0
+2025-10-27,Afiliados,Desktop,4,3,1,1,1
+2025-10-28,Google Ads,Mobile,37,23,6,2,1
+2025-10-28,Google Ads,Desktop,16,10,3,2,2
+2025-10-28,Meta Ads,Mobile,35,22,7,3,1
+2025-10-28,Meta Ads,Desktop,16,10,4,3,1
+2025-10-28,Organico,Mobile,28,18,5,2,1
+2025-10-28,Organico,Desktop,14,9,3,2,1
+2025-10-28,Email,Mobile,9,5,2,1,1
+2025-10-28,Email,Desktop,5,4,1,1,1
+2025-10-28,Afiliados,Mobile,8,5,1,0,0
+2025-10-28,Afiliados,Desktop,5,3,1,1,1
+2025-10-29,Google Ads,Mobile,32,20,5,2,1
+2025-10-29,Google Ads,Desktop,14,10,3,2,2
+2025-10-29,Meta Ads,Mobile,41,27,8,4,1
+2025-10-29,Meta Ads,Desktop,18,11,4,3,1
+2025-10-29,Organico,Mobile,26,17,4,2,1
+2025-10-29,Organico,Desktop,13,9,3,2,1
+2025-10-29,Email,Mobile,11,7,2,1,1
+2025-10-29,Email,Desktop,4,3,1,1,1
+2025-10-29,Afiliados,Mobile,10,6,2,1,0
+2025-10-29,Afiliados,Desktop,5,3,1,1,1
+2025-10-30,Google Ads,Mobile,29,19,6,3,1
+2025-10-30,Google Ads,Desktop,14,9,3,2,1
+2025-10-30,Meta Ads,Mobile,38,24,6,2,0
+2025-10-30,Meta Ads,Desktop,15,10,3,2,1
+2025-10-30,Organico,Mobile,23,13,3,1,0
+2025-10-30,Organico,Desktop,10,7,2,1,1
+2025-10-30,Email,Mobile,9,5,1,0,0
+2025-10-30,Email,Desktop,5,4,1,1,1
+2025-10-30,Afiliados,Mobile,10,6,2,1,0
+2025-10-30,Afiliados,Desktop,5,4,1,1,1
+2025-10-31,Google Ads,Mobile,33,21,6,3,1
+2025-10-31,Google Ads,Desktop,15,10,3,2,2
+2025-10-31,Meta Ads,Mobile,44,27,8,3,1
+2025-10-31,Meta Ads,Desktop,20,14,4,3,1
+2025-10-31,Organico,Mobile,29,18,4,2,1
+2025-10-31,Organico,Desktop,15,10,3,2,1
+2025-10-31,Email,Mobile,12,7,2,1,1
+2025-10-31,Email,Desktop,6,4,1,1,1
+2025-10-31,Afiliados,Mobile,12,8,2,1,0
+2025-10-31,Afiliados,Desktop,5,4,1,1,1
+2025-11-01,Google Ads,Mobile,41,27,7,4,2
+2025-11-01,Google Ads,Desktop,20,14,4,2,1
+2025-11-01,Meta Ads,Mobile,48,29,8,4,1
+2025-11-01,Meta Ads,Desktop,26,19,6,4,2
+2025-11-01,Organico,Mobile,30,18,5,2,1
+2025-11-01,Organico,Desktop,13,9,3,2,2
+2025-11-01,Email,Mobile,13,8,2,1,1
+2025-11-01,Email,Desktop,8,6,2,1,1
+2025-11-01,Afiliados,Mobile,14,8,2,1,0
+2025-11-01,Afiliados,Desktop,6,4,1,1,1
+2025-11-02,Google Ads,Mobile,37,23,6,3,1
+2025-11-02,Google Ads,Desktop,18,12,4,3,3
+2025-11-02,Meta Ads,Mobile,46,26,7,3,1
+2025-11-02,Meta Ads,Desktop,24,16,6,4,1
+2025-11-02,Organico,Mobile,30,19,6,3,1
+2025-11-02,Organico,Desktop,13,9,3,2,1
+2025-11-02,Email,Mobile,12,7,2,1,1
+2025-11-02,Email,Desktop,7,5,1,1,1
+2025-11-02,Afiliados,Mobile,15,9,3,1,0
+2025-11-02,Afiliados,Desktop,6,4,1,1,1
+2025-11-03,Google Ads,Mobile,41,24,7,3,1
+2025-11-03,Google Ads,Desktop,19,13,4,3,2
+2025-11-03,Meta Ads,Mobile,63,40,11,5,1
+2025-11-03,Meta Ads,Desktop,27,17,6,3,1
+2025-11-03,Organico,Mobile,43,25,7,3,1
+2025-11-03,Organico,Desktop,21,14,5,3,2
+2025-11-03,Email,Mobile,18,11,3,1,1
+2025-11-03,Email,Desktop,8,6,2,1,1
+2025-11-03,Afiliados,Mobile,18,10,3,1,0
+2025-11-03,Afiliados,Desktop,7,5,2,1,1
+2025-11-04,Google Ads,Mobile,50,32,10,5,2
+2025-11-04,Google Ads,Desktop,23,15,4,3,3
+2025-11-04,Meta Ads,Mobile,46,30,9,4,1
+2025-11-04,Meta Ads,Desktop,21,14,4,3,1
+2025-11-04,Organico,Mobile,42,24,7,3,1
+2025-11-04,Organico,Desktop,19,13,4,3,2
+2025-11-04,Email,Mobile,18,12,3,1,1
+2025-11-04,Email,Desktop,9,7,2,1,1
+2025-11-04,Afiliados,Mobile,17,10,3,1,0
+2025-11-04,Afiliados,Desktop,8,5,2,1,1
+2025-11-05,Google Ads,Mobile,44,28,8,4,2
+2025-11-05,Google Ads,Desktop,24,15,5,3,2
+2025-11-05,Meta Ads,Mobile,56,34,9,4,1
+2025-11-05,Meta Ads,Desktop,23,17,5,3,1
+2025-11-05,Organico,Mobile,45,26,7,3,1
+2025-11-05,Organico,Desktop,21,14,4,2,1
+2025-11-05,Email,Mobile,15,10,3,1,1
+2025-11-05,Email,Desktop,7,4,1,1,1
+2025-11-05,Afiliados,Mobile,16,11,3,1,0
+2025-11-05,Afiliados,Desktop,8,5,2,1,1
+2025-11-06,Google Ads,Mobile,46,28,7,3,1
+2025-11-06,Google Ads,Desktop,20,14,4,2,2
+2025-11-06,Meta Ads,Mobile,45,29,8,4,1
+2025-11-06,Meta Ads,Desktop,23,15,5,3,1
+2025-11-06,Organico,Mobile,40,24,7,3,1
+2025-11-06,Organico,Desktop,21,14,4,3,2
+2025-11-06,Email,Mobile,17,10,3,2,1
+2025-11-06,Email,Desktop,7,5,2,1,1
+2025-11-06,Afiliados,Mobile,12,8,2,1,0
+2025-11-06,Afiliados,Desktop,6,4,1,1,1
+2025-11-07,Google Ads,Mobile,53,33,8,4,2
+2025-11-07,Google Ads,Desktop,22,16,5,3,2
+2025-11-07,Meta Ads,Mobile,58,37,11,5,1
+2025-11-07,Meta Ads,Desktop,24,16,5,3,1
+2025-11-07,Organico,Mobile,35,23,6,3,1
+2025-11-07,Organico,Desktop,17,12,4,3,2
+2025-11-07,Email,Mobile,15,10,3,1,1
+2025-11-07,Email,Desktop,7,5,2,1,1
+2025-11-07,Afiliados,Mobile,13,8,2,1,0
+2025-11-07,Afiliados,Desktop,6,4,1,1,1
+2025-11-08,Google Ads,Mobile,44,28,8,4,2
+2025-11-08,Google Ads,Desktop,18,11,4,2,2
+2025-11-08,Meta Ads,Mobile,41,24,7,3,1
+2025-11-08,Meta Ads,Desktop,19,14,5,3,1
+2025-11-08,Organico,Mobile,27,18,4,2,1
+2025-11-08,Organico,Desktop,14,9,3,2,1
+2025-11-08,Email,Mobile,13,8,2,1,1
+2025-11-08,Email,Desktop,7,5,1,1,1
+2025-11-08,Afiliados,Mobile,13,7,2,1,0
+2025-11-08,Afiliados,Desktop,6,4,1,1,1
+2025-11-09,Google Ads,Mobile,39,23,7,3,1
+2025-11-09,Google Ads,Desktop,19,13,5,3,2
+2025-11-09,Meta Ads,Mobile,43,29,8,3,1
+2025-11-09,Meta Ads,Desktop,23,15,5,3,1
+2025-11-09,Organico,Mobile,31,20,5,2,1
+2025-11-09,Organico,Desktop,14,10,3,2,1
+2025-11-09,Email,Mobile,16,10,3,1,1
+2025-11-09,Email,Desktop,8,5,2,1,1
+2025-11-09,Afiliados,Mobile,10,6,2,1,0
+2025-11-09,Afiliados,Desktop,6,4,1,1,1
+2025-11-10,Google Ads,Mobile,51,34,9,5,2
+2025-11-10,Google Ads,Desktop,28,20,7,5,4
+2025-11-10,Meta Ads,Mobile,68,45,13,6,1
+2025-11-10,Meta Ads,Desktop,27,19,6,4,2
+2025-11-10,Organico,Mobile,48,28,8,4,1
+2025-11-10,Organico,Desktop,20,14,5,3,2
+2025-11-10,Email,Mobile,15,10,3,1,1
+2025-11-10,Email,Desktop,6,4,1,1,1
+2025-11-10,Afiliados,Mobile,13,8,2,1,0
+2025-11-10,Afiliados,Desktop,7,5,2,1,1
+2025-11-11,Google Ads,Mobile,49,28,8,3,1
+2025-11-11,Google Ads,Desktop,20,13,4,2,2
+2025-11-11,Meta Ads,Mobile,49,31,8,4,1
+2025-11-11,Meta Ads,Desktop,27,17,5,3,1
+2025-11-11,Organico,Mobile,39,23,6,3,1
+2025-11-11,Organico,Desktop,18,12,4,2,2
+2025-11-11,Email,Mobile,16,10,3,1,1
+2025-11-11,Email,Desktop,7,5,2,1,1
+2025-11-11,Afiliados,Mobile,14,8,2,1,0
+2025-11-11,Afiliados,Desktop,7,4,1,1,1
+2025-11-12,Google Ads,Mobile,54,33,10,5,2
+2025-11-12,Google Ads,Desktop,26,18,6,4,3
+2025-11-12,Meta Ads,Mobile,67,42,12,5,1
+2025-11-12,Meta Ads,Desktop,27,19,7,4,1
+2025-11-12,Organico,Mobile,36,21,6,3,1
+2025-11-12,Organico,Desktop,14,9,3,2,1
+2025-11-12,Email,Mobile,15,9,2,1,1
+2025-11-12,Email,Desktop,7,5,2,1,1
+2025-11-12,Afiliados,Mobile,16,10,3,1,0
+2025-11-12,Afiliados,Desktop,7,5,1,1,1
+2025-11-13,Google Ads,Mobile,41,24,7,3,1
+2025-11-13,Google Ads,Desktop,20,14,5,4,3
+2025-11-13,Meta Ads,Mobile,52,30,9,4,1
+2025-11-13,Meta Ads,Desktop,26,19,6,4,1
+2025-11-13,Organico,Mobile,39,24,7,3,1
+2025-11-13,Organico,Desktop,15,11,4,3,2
+2025-11-13,Email,Mobile,19,12,3,1,1
+2025-11-13,Email,Desktop,8,6,2,1,1
+2025-11-13,Afiliados,Mobile,15,9,3,1,0
+2025-11-13,Afiliados,Desktop,6,4,1,1,1
+2025-11-14,Google Ads,Mobile,54,31,9,4,2
+2025-11-14,Google Ads,Desktop,27,18,6,4,3
+2025-11-14,Meta Ads,Mobile,63,41,11,5,1
+2025-11-14,Meta Ads,Desktop,32,21,6,3,1
+2025-11-14,Organico,Mobile,48,28,8,4,1
+2025-11-14,Organico,Desktop,20,14,4,3,2
+2025-11-14,Email,Mobile,14,9,3,1,1
+2025-11-14,Email,Desktop,8,6,2,1,1
+2025-11-14,Afiliados,Mobile,15,10,3,1,0
+2025-11-14,Afiliados,Desktop,7,5,2,1,1
+2025-11-15,Google Ads,Mobile,44,28,8,4,2
+2025-11-15,Google Ads,Desktop,19,12,4,3,2
+2025-11-15,Meta Ads,Mobile,54,32,9,4,1
+2025-11-15,Meta Ads,Desktop,23,15,4,3,1
+2025-11-15,Organico,Mobile,37,22,6,3,1
+2025-11-15,Organico,Desktop,19,13,4,3,2
+2025-11-15,Email,Mobile,15,9,3,2,1
+2025-11-15,Email,Desktop,8,6,2,1,1
+2025-11-15,Afiliados,Mobile,13,8,2,1,0
+2025-11-15,Afiliados,Desktop,5,3,1,1,1
+2025-11-16,Google Ads,Mobile,38,24,7,3,1
+2025-11-16,Google Ads,Desktop,17,12,4,2,1
+2025-11-16,Meta Ads,Mobile,42,27,8,3,1
+2025-11-16,Meta Ads,Desktop,19,13,4,3,1
+2025-11-16,Organico,Mobile,31,21,6,3,1
+2025-11-16,Organico,Desktop,15,10,3,2,1
+2025-11-16,Email,Mobile,12,8,2,1,1
+2025-11-16,Email,Desktop,6,4,1,1,1
+2025-11-16,Afiliados,Mobile,12,7,2,1,0
+2025-11-16,Afiliados,Desktop,5,4,1,1,1
+2025-11-17,Google Ads,Mobile,51,32,10,4,2
+2025-11-17,Google Ads,Desktop,20,13,4,2,1
+2025-11-17,Meta Ads,Mobile,48,29,8,4,1
+2025-11-17,Meta Ads,Desktop,24,17,6,4,1
+2025-11-17,Organico,Mobile,36,21,5,2,1
+2025-11-17,Organico,Desktop,15,11,3,2,1
+2025-11-17,Email,Mobile,16,10,3,1,1
+2025-11-17,Email,Desktop,7,5,2,1,1
+2025-11-17,Afiliados,Mobile,18,11,3,1,0
+2025-11-17,Afiliados,Desktop,7,5,1,1,1
+2025-11-18,Google Ads,Mobile,41,23,7,3,1
+2025-11-18,Google Ads,Desktop,19,13,4,2,2
+2025-11-18,Meta Ads,Mobile,44,27,8,4,1
+2025-11-18,Meta Ads,Desktop,23,16,5,3,1
+2025-11-18,Organico,Mobile,41,26,7,3,1
+2025-11-18,Organico,Desktop,19,14,5,3,2
+2025-11-18,Email,Mobile,20,13,4,2,1
+2025-11-18,Email,Desktop,8,6,2,1,1
+2025-11-18,Afiliados,Mobile,15,10,3,1,0
+2025-11-18,Afiliados,Desktop,8,5,2,1,1
+2025-11-19,Google Ads,Mobile,43,26,8,4,2
+2025-11-19,Google Ads,Desktop,19,13,5,3,2
+2025-11-19,Meta Ads,Mobile,52,32,10,5,1
+2025-11-19,Meta Ads,Desktop,25,17,5,3,1
+2025-11-19,Organico,Mobile,37,24,6,2,1
+2025-11-19,Organico,Desktop,18,13,4,2,1
+2025-11-19,Email,Mobile,17,11,3,1,1
+2025-11-19,Email,Desktop,8,5,2,1,1
+2025-11-19,Afiliados,Mobile,18,11,3,1,0
+2025-11-19,Afiliados,Desktop,7,5,2,1,1
+2025-11-20,Google Ads,Mobile,46,27,8,3,1
+2025-11-20,Google Ads,Desktop,25,17,6,4,3
+2025-11-20,Meta Ads,Mobile,56,36,10,4,1
+2025-11-20,Meta Ads,Desktop,25,18,5,3,1
+2025-11-20,Organico,Mobile,42,27,7,3,1
+2025-11-20,Organico,Desktop,23,17,5,3,2
+2025-11-20,Email,Mobile,17,11,3,1,1
+2025-11-20,Email,Desktop,8,5,2,1,1
+2025-11-20,Afiliados,Mobile,16,10,3,1,0
+2025-11-20,Afiliados,Desktop,8,5,2,1,1
+2025-11-21,Google Ads,Mobile,53,35,11,5,2
+2025-11-21,Google Ads,Desktop,23,15,5,3,2
+2025-11-21,Meta Ads,Mobile,50,29,8,4,1
+2025-11-21,Meta Ads,Desktop,26,18,6,4,1
+2025-11-21,Organico,Mobile,41,25,6,3,1
+2025-11-21,Organico,Desktop,22,14,5,3,2
+2025-11-21,Email,Mobile,17,10,3,2,1
+2025-11-21,Email,Desktop,9,6,2,1,1
+2025-11-21,Afiliados,Mobile,12,8,2,1,0
+2025-11-21,Afiliados,Desktop,7,5,2,1,1
+2025-11-22,Google Ads,Mobile,34,20,5,2,1
+2025-11-22,Google Ads,Desktop,15,10,3,2,1
+2025-11-22,Meta Ads,Mobile,45,26,6,3,1
+2025-11-22,Meta Ads,Desktop,24,16,5,3,1
+2025-11-22,Organico,Mobile,40,26,8,4,1
+2025-11-22,Organico,Desktop,17,11,3,2,1
+2025-11-22,Email,Mobile,12,8,2,1,1
+2025-11-22,Email,Desktop,5,3,1,1,1
+2025-11-22,Afiliados,Mobile,12,8,2,1,0
+2025-11-22,Afiliados,Desktop,7,5,1,1,1
+2025-11-23,Google Ads,Mobile,33,20,6,3,1
+2025-11-23,Google Ads,Desktop,14,9,3,2,2
+2025-11-23,Meta Ads,Mobile,42,27,8,3,1
+2025-11-23,Meta Ads,Desktop,20,14,4,2,1
+2025-11-23,Organico,Mobile,38,23,6,3,1
+2025-11-23,Organico,Desktop,15,11,4,3,2
+2025-11-23,Email,Mobile,13,9,2,1,1
+2025-11-23,Email,Desktop,6,4,1,1,1
+2025-11-23,Afiliados,Mobile,12,8,2,1,0
+2025-11-23,Afiliados,Desktop,6,4,1,1,1
+2025-11-24,Google Ads,Mobile,57,34,8,4,1
+2025-11-24,Google Ads,Desktop,23,16,6,4,3
+2025-11-24,Meta Ads,Mobile,53,32,9,4,1
+2025-11-24,Meta Ads,Desktop,24,18,6,4,1
+2025-11-24,Organico,Mobile,36,21,6,3,1
+2025-11-24,Organico,Desktop,18,12,3,2,1
+2025-11-24,Email,Mobile,17,10,3,1,1
+2025-11-24,Email,Desktop,8,6,2,1,1
+2025-11-24,Afiliados,Mobile,16,10,2,1,0
+2025-11-24,Afiliados,Desktop,8,6,2,1,1
+2025-11-25,Google Ads,Mobile,41,26,8,4,2
+2025-11-25,Google Ads,Desktop,21,13,4,3,2
+2025-11-25,Meta Ads,Mobile,62,40,11,5,1
+2025-11-25,Meta Ads,Desktop,31,21,7,5,2
+2025-11-25,Organico,Mobile,35,21,6,3,1
+2025-11-25,Organico,Desktop,14,9,3,2,2
+2025-11-25,Email,Mobile,15,9,3,1,1
+2025-11-25,Email,Desktop,7,5,1,1,1
+2025-11-25,Afiliados,Mobile,13,8,2,1,0
+2025-11-25,Afiliados,Desktop,6,4,1,1,1
+2025-11-26,Google Ads,Mobile,40,23,6,3,1
+2025-11-26,Google Ads,Desktop,20,13,5,3,3
+2025-11-26,Meta Ads,Mobile,47,28,8,4,1
+2025-11-26,Meta Ads,Desktop,22,14,4,3,1
+2025-11-26,Organico,Mobile,37,23,6,3,1
+2025-11-26,Organico,Desktop,21,15,4,2,1
+2025-11-26,Email,Mobile,16,10,3,1,1
+2025-11-26,Email,Desktop,8,5,1,1,1
+2025-11-26,Afiliados,Mobile,17,11,3,2,1
+2025-11-26,Afiliados,Desktop,8,5,2,1,1
+2025-11-27,Google Ads,Mobile,52,30,8,4,2
+2025-11-27,Google Ads,Desktop,27,19,6,4,3
+2025-11-27,Meta Ads,Mobile,53,33,10,4,1
+2025-11-27,Meta Ads,Desktop,21,14,4,3,1
+2025-11-27,Organico,Mobile,40,26,8,3,1
+2025-11-27,Organico,Desktop,22,14,4,3,2
+2025-11-27,Email,Mobile,14,8,2,1,1
+2025-11-27,Email,Desktop,7,4,1,1,1
+2025-11-27,Afiliados,Mobile,17,11,3,1,0
+2025-11-27,Afiliados,Desktop,8,5,2,1,1
+2025-11-28,Google Ads,Mobile,51,30,8,4,2
+2025-11-28,Google Ads,Desktop,26,18,6,4,3
+2025-11-28,Meta Ads,Mobile,60,38,11,5,1
+2025-11-28,Meta Ads,Desktop,33,22,7,4,2
+2025-11-28,Organico,Mobile,45,28,9,4,1
+2025-11-28,Organico,Desktop,20,14,4,3,2
+2025-11-28,Email,Mobile,19,12,4,2,1
+2025-11-28,Email,Desktop,9,6,2,1,1
+2025-11-28,Afiliados,Mobile,17,10,3,1,0
+2025-11-28,Afiliados,Desktop,7,5,2,1,1
+2025-11-29,Google Ads,Mobile,41,24,7,3,1
+2025-11-29,Google Ads,Desktop,16,12,4,3,3
+2025-11-29,Meta Ads,Mobile,53,31,9,4,1
+2025-11-29,Meta Ads,Desktop,21,14,5,3,1
+2025-11-29,Organico,Mobile,31,20,5,2,1
+2025-11-29,Organico,Desktop,13,9,3,2,1
+2025-11-29,Email,Mobile,12,7,2,1,1
+2025-11-29,Email,Desktop,6,4,1,1,1
+2025-11-29,Afiliados,Mobile,12,7,2,1,0
+2025-11-29,Afiliados,Desktop,6,4,1,1,1
+2025-11-30,Google Ads,Mobile,39,22,7,3,1
+2025-11-30,Google Ads,Desktop,17,11,3,2,2
+2025-11-30,Meta Ads,Mobile,44,26,7,4,1
+2025-11-30,Meta Ads,Desktop,17,12,4,3,1
+2025-11-30,Organico,Mobile,37,23,7,4,2
+2025-11-30,Organico,Desktop,17,12,4,3,2
+2025-11-30,Email,Mobile,14,9,3,1,1
+2025-11-30,Email,Desktop,6,4,1,1,1
+2025-11-30,Afiliados,Mobile,11,7,2,1,0
+2025-11-30,Afiliados,Desktop,5,3,1,1,1
+2025-12-01,Google Ads,Mobile,42,25,7,3,1
+2025-12-01,Google Ads,Desktop,23,16,5,3,3
+2025-12-01,Meta Ads,Mobile,47,30,9,5,1
+2025-12-01,Meta Ads,Desktop,22,15,5,3,1
+2025-12-01,Organico,Mobile,34,20,5,2,1
+2025-12-01,Organico,Desktop,15,10,3,2,1
+2025-12-01,Email,Mobile,12,7,2,1,1
+2025-12-01,Email,Desktop,7,5,2,1,1
+2025-12-01,Afiliados,Mobile,11,7,2,1,0
+2025-12-01,Afiliados,Desktop,6,4,1,1,1
+2025-12-02,Google Ads,Mobile,36,21,6,3,1
+2025-12-02,Google Ads,Desktop,18,12,3,2,2
+2025-12-02,Meta Ads,Mobile,55,36,11,5,1
+2025-12-02,Meta Ads,Desktop,26,19,6,4,2
+2025-12-02,Organico,Mobile,40,26,8,3,1
+2025-12-02,Organico,Desktop,21,14,4,3,2
+2025-12-02,Email,Mobile,14,9,2,1,1
+2025-12-02,Email,Desktop,7,5,2,1,1
+2025-12-02,Afiliados,Mobile,15,9,3,2,1
+2025-12-02,Afiliados,Desktop,7,4,1,1,1
+2025-12-03,Google Ads,Mobile,38,24,7,3,1
+2025-12-03,Google Ads,Desktop,19,12,4,3,3
+2025-12-03,Meta Ads,Mobile,50,30,8,4,1
+2025-12-03,Meta Ads,Desktop,20,13,4,3,1
+2025-12-03,Organico,Mobile,38,25,7,3,1
+2025-12-03,Organico,Desktop,20,14,4,3,2
+2025-12-03,Email,Mobile,14,9,3,2,1
+2025-12-03,Email,Desktop,7,5,2,1,1
+2025-12-03,Afiliados,Mobile,14,8,2,1,0
+2025-12-03,Afiliados,Desktop,8,5,1,1,1
+2025-12-04,Google Ads,Mobile,47,28,7,4,1
+2025-12-04,Google Ads,Desktop,19,13,5,4,3
+2025-12-04,Meta Ads,Mobile,41,24,6,3,1
+2025-12-04,Meta Ads,Desktop,22,16,5,3,1
+2025-12-04,Organico,Mobile,36,24,6,3,1
+2025-12-04,Organico,Desktop,15,10,3,2,1
+2025-12-04,Email,Mobile,13,8,2,1,1
+2025-12-04,Email,Desktop,6,4,1,1,1
+2025-12-04,Afiliados,Mobile,11,7,2,1,0
+2025-12-04,Afiliados,Desktop,6,4,1,1,1
+2025-12-05,Google Ads,Mobile,43,27,8,4,2
+2025-12-05,Google Ads,Desktop,21,15,5,4,3
+2025-12-05,Meta Ads,Mobile,55,35,10,4,1
+2025-12-05,Meta Ads,Desktop,23,16,5,3,1
+2025-12-05,Organico,Mobile,30,20,6,3,1
+2025-12-05,Organico,Desktop,14,10,3,2,1
+2025-12-05,Email,Mobile,17,10,3,2,1
+2025-12-05,Email,Desktop,7,5,2,1,1
+2025-12-05,Afiliados,Mobile,14,9,3,1,0
+2025-12-05,Afiliados,Desktop,7,5,2,1,1
+2025-12-06,Google Ads,Mobile,36,24,6,3,1
+2025-12-06,Google Ads,Desktop,16,11,4,2,1
+2025-12-06,Meta Ads,Mobile,43,28,7,3,1
+2025-12-06,Meta Ads,Desktop,23,16,5,4,1
+2025-12-06,Organico,Mobile,26,16,4,2,1
+2025-12-06,Organico,Desktop,12,8,3,2,1
+2025-12-06,Email,Mobile,11,6,2,1,1
+2025-12-06,Email,Desktop,5,3,1,1,1
+2025-12-06,Afiliados,Mobile,9,5,1,0,0
+2025-12-06,Afiliados,Desktop,5,3,1,1,1
+2025-12-07,Google Ads,Mobile,28,17,5,2,1
+2025-12-07,Google Ads,Desktop,16,11,4,2,2
+2025-12-07,Meta Ads,Mobile,36,24,6,3,1
+2025-12-07,Meta Ads,Desktop,17,12,4,2,1
+2025-12-07,Organico,Mobile,31,19,5,3,1
+2025-12-07,Organico,Desktop,16,11,4,3,2
+2025-12-07,Email,Mobile,11,7,2,1,1
+2025-12-07,Email,Desktop,6,4,1,1,1
+2025-12-07,Afiliados,Mobile,11,7,2,1,0
+2025-12-07,Afiliados,Desktop,4,3,1,1,1
+2025-12-08,Google Ads,Mobile,47,30,9,4,2
+2025-12-08,Google Ads,Desktop,21,15,5,3,2
+2025-12-08,Meta Ads,Mobile,44,28,7,3,1
+2025-12-08,Meta Ads,Desktop,19,13,5,4,1
+2025-12-08,Organico,Mobile,29,18,5,2,1
+2025-12-08,Organico,Desktop,16,10,3,2,1
+2025-12-08,Email,Mobile,14,9,3,1,1
+2025-12-08,Email,Desktop,6,4,1,1,1
+2025-12-08,Afiliados,Mobile,16,10,3,1,0
+2025-12-08,Afiliados,Desktop,7,5,2,1,1
+2025-12-09,Google Ads,Mobile,40,23,7,3,1
+2025-12-09,Google Ads,Desktop,18,12,4,3,3
+2025-12-09,Meta Ads,Mobile,47,31,9,4,1
+2025-12-09,Meta Ads,Desktop,26,16,6,3,1
+2025-12-09,Organico,Mobile,42,25,8,4,2
+2025-12-09,Organico,Desktop,20,14,4,3,2
+2025-12-09,Email,Mobile,17,11,3,1,1
+2025-12-09,Email,Desktop,7,5,2,1,1
+2025-12-09,Afiliados,Mobile,15,9,2,1,0
+2025-12-09,Afiliados,Desktop,6,4,1,1,1
+2025-12-10,Google Ads,Mobile,45,26,7,3,1
+2025-12-10,Google Ads,Desktop,20,14,5,3,3
+2025-12-10,Meta Ads,Mobile,50,33,8,3,1
+2025-12-10,Meta Ads,Desktop,25,17,5,3,1
+2025-12-10,Organico,Mobile,37,23,7,4,1
+2025-12-10,Organico,Desktop,15,9,3,2,1
+2025-12-10,Email,Mobile,15,9,2,1,1
+2025-12-10,Email,Desktop,7,5,1,1,1
+2025-12-10,Afiliados,Mobile,12,7,2,1,0
+2025-12-10,Afiliados,Desktop,7,5,2,1,1
+2025-12-11,Google Ads,Mobile,38,22,7,3,1
+2025-12-11,Google Ads,Desktop,16,10,3,2,2
+2025-12-11,Meta Ads,Mobile,41,25,7,3,1
+2025-12-11,Meta Ads,Desktop,19,13,4,2,1
+2025-12-11,Organico,Mobile,34,22,6,3,1
+2025-12-11,Organico,Desktop,15,10,3,2,1
+2025-12-11,Email,Mobile,15,9,3,1,1
+2025-12-11,Email,Desktop,6,4,1,1,1
+2025-12-11,Afiliados,Mobile,15,9,3,1,0
+2025-12-11,Afiliados,Desktop,6,4,1,1,1
+2025-12-12,Google Ads,Mobile,38,23,6,3,1
+2025-12-12,Google Ads,Desktop,16,12,4,3,3
+2025-12-12,Meta Ads,Mobile,44,28,8,3,1
+2025-12-12,Meta Ads,Desktop,18,12,3,2,1
+2025-12-12,Organico,Mobile,33,20,6,3,1
+2025-12-12,Organico,Desktop,18,12,4,3,2
+2025-12-12,Email,Mobile,16,11,3,2,1
+2025-12-12,Email,Desktop,8,6,2,1,1
+2025-12-12,Afiliados,Mobile,13,7,2,1,0
+2025-12-12,Afiliados,Desktop,5,3,1,1,1
+2025-12-13,Google Ads,Mobile,33,21,5,2,1
+2025-12-13,Google Ads,Desktop,16,10,4,3,2
+2025-12-13,Meta Ads,Mobile,33,21,6,2,0
+2025-12-13,Meta Ads,Desktop,17,12,4,3,1
+2025-12-13,Organico,Mobile,28,17,4,2,1
+2025-12-13,Organico,Desktop,12,8,3,2,1
+2025-12-13,Email,Mobile,11,7,2,1,1
+2025-12-13,Email,Desktop,5,3,1,1,1
+2025-12-13,Afiliados,Mobile,13,8,2,1,0
+2025-12-13,Afiliados,Desktop,5,3,1,1,1
+2025-12-14,Google Ads,Mobile,34,22,6,3,1
+2025-12-14,Google Ads,Desktop,14,9,3,2,2
+2025-12-14,Meta Ads,Mobile,42,27,8,3,1
+2025-12-14,Meta Ads,Desktop,19,13,4,3,1
+2025-12-14,Organico,Mobile,32,20,6,3,1
+2025-12-14,Organico,Desktop,16,11,4,2,1
+2025-12-14,Email,Mobile,12,8,2,1,1
+2025-12-14,Email,Desktop,6,4,1,1,1
+2025-12-14,Afiliados,Mobile,10,6,2,1,0
+2025-12-14,Afiliados,Desktop,4,3,1,1,1
+2025-12-15,Google Ads,Mobile,49,32,9,4,2
+2025-12-15,Google Ads,Desktop,20,15,5,3,2
+2025-12-15,Meta Ads,Mobile,58,34,10,5,1
+2025-12-15,Meta Ads,Desktop,24,17,6,4,1
+2025-12-15,Organico,Mobile,30,18,5,2,1
+2025-12-15,Organico,Desktop,16,11,3,2,1
+2025-12-15,Email,Mobile,17,10,3,1,1
+2025-12-15,Email,Desktop,9,6,2,1,1
+2025-12-15,Afiliados,Mobile,14,8,2,1,0
+2025-12-15,Afiliados,Desktop,7,5,2,1,1
+2025-12-16,Google Ads,Mobile,42,25,6,2,1
+2025-12-16,Google Ads,Desktop,19,14,4,2,2
+2025-12-16,Meta Ads,Mobile,41,26,8,3,1
+2025-12-16,Meta Ads,Desktop,18,13,4,2,1
+2025-12-16,Organico,Mobile,38,23,7,3,1
+2025-12-16,Organico,Desktop,20,13,4,3,2
+2025-12-16,Email,Mobile,15,9,2,1,1
+2025-12-16,Email,Desktop,6,4,1,1,1
+2025-12-16,Afiliados,Mobile,15,10,3,1,0
+2025-12-16,Afiliados,Desktop,7,5,2,1,1
+2025-12-17,Google Ads,Mobile,37,23,6,2,1
+2025-12-17,Google Ads,Desktop,20,13,4,2,2
+2025-12-17,Meta Ads,Mobile,56,36,10,5,1
+2025-12-17,Meta Ads,Desktop,24,16,5,3,1
+2025-12-17,Organico,Mobile,41,27,8,4,1
+2025-12-17,Organico,Desktop,16,11,3,2,1
+2025-12-17,Email,Mobile,16,9,3,1,1
+2025-12-17,Email,Desktop,6,4,1,1,1
+2025-12-17,Afiliados,Mobile,12,8,2,1,0
+2025-12-17,Afiliados,Desktop,5,3,1,1,1
+2025-12-18,Google Ads,Mobile,37,21,6,3,1
+2025-12-18,Google Ads,Desktop,20,14,4,3,2
+2025-12-18,Meta Ads,Mobile,50,32,9,4,1
+2025-12-18,Meta Ads,Desktop,24,16,5,3,1
+2025-12-18,Organico,Mobile,30,18,5,2,1
+2025-12-18,Organico,Desktop,16,10,3,2,1
+2025-12-18,Email,Mobile,18,11,3,1,1
+2025-12-18,Email,Desktop,7,5,2,1,1
+2025-12-18,Afiliados,Mobile,11,7,2,1,0
+2025-12-18,Afiliados,Desktop,5,3,1,1,1
+2025-12-19,Google Ads,Mobile,41,27,7,3,1
+2025-12-19,Google Ads,Desktop,17,11,4,2,2
+2025-12-19,Meta Ads,Mobile,51,30,8,4,1
+2025-12-19,Meta Ads,Desktop,20,13,4,3,1
+2025-12-19,Organico,Mobile,33,19,5,2,1
+2025-12-19,Organico,Desktop,16,10,3,2,1
+2025-12-19,Email,Mobile,16,10,3,1,1
+2025-12-19,Email,Desktop,7,5,2,1,1
+2025-12-19,Afiliados,Mobile,12,7,2,1,0
+2025-12-19,Afiliados,Desktop,5,3,1,1,1
+2025-12-20,Google Ads,Mobile,36,24,6,3,1
+2025-12-20,Google Ads,Desktop,16,10,3,2,2
+2025-12-20,Meta Ads,Mobile,41,27,8,3,1
+2025-12-20,Meta Ads,Desktop,21,15,4,3,1
+2025-12-20,Organico,Mobile,27,17,5,2,1
+2025-12-20,Organico,Desktop,13,9,3,2,1
+2025-12-20,Email,Mobile,12,7,2,1,1
+2025-12-20,Email,Desktop,6,4,1,1,1
+2025-12-20,Afiliados,Mobile,11,7,2,1,0
+2025-12-20,Afiliados,Desktop,6,4,1,1,1
+2025-12-21,Google Ads,Mobile,30,19,5,2,1
+2025-12-21,Google Ads,Desktop,13,8,2,1,1
+2025-12-21,Meta Ads,Mobile,42,28,9,4,1
+2025-12-21,Meta Ads,Desktop,19,13,4,2,1
+2025-12-21,Organico,Mobile,33,21,6,3,1
+2025-12-21,Organico,Desktop,15,11,3,2,1
+2025-12-21,Email,Mobile,11,6,2,1,1
+2025-12-21,Email,Desktop,6,4,1,1,1
+2025-12-21,Afiliados,Mobile,11,7,2,1,0
+2025-12-21,Afiliados,Desktop,4,3,1,1,1
+2025-12-22,Google Ads,Mobile,37,23,6,3,1
+2025-12-22,Google Ads,Desktop,20,13,5,3,2
+2025-12-22,Meta Ads,Mobile,52,34,9,4,1
+2025-12-22,Meta Ads,Desktop,23,15,4,2,1
+2025-12-22,Organico,Mobile,29,18,5,2,1
+2025-12-22,Organico,Desktop,15,10,4,2,1
+2025-12-22,Email,Mobile,13,8,2,1,1
+2025-12-22,Email,Desktop,6,4,1,1,1
+2025-12-22,Afiliados,Mobile,15,9,3,1,0
+2025-12-22,Afiliados,Desktop,7,5,2,1,1
+2025-12-23,Google Ads,Mobile,48,30,9,5,2
+2025-12-23,Google Ads,Desktop,20,15,5,3,3
+2025-12-23,Meta Ads,Mobile,48,28,7,4,1
+2025-12-23,Meta Ads,Desktop,22,15,4,3,1
+2025-12-23,Organico,Mobile,38,23,7,3,1
+2025-12-23,Organico,Desktop,18,12,4,3,2
+2025-12-23,Email,Mobile,18,11,3,1,1
+2025-12-23,Email,Desktop,7,5,2,1,1
+2025-12-23,Afiliados,Mobile,16,9,2,1,0
+2025-12-23,Afiliados,Desktop,6,4,1,1,1
+2025-12-24,Google Ads,Mobile,40,25,6,3,1
+2025-12-24,Google Ads,Desktop,21,14,4,2,2
+2025-12-24,Meta Ads,Mobile,50,33,10,5,1
+2025-12-24,Meta Ads,Desktop,26,17,5,3,1
+2025-12-24,Organico,Mobile,33,20,5,2,1
+2025-12-24,Organico,Desktop,15,9,3,2,1
+2025-12-24,Email,Mobile,14,8,2,1,1
+2025-12-24,Email,Desktop,7,4,1,1,1
+2025-12-24,Afiliados,Mobile,13,7,2,1,0
+2025-12-24,Afiliados,Desktop,7,5,2,1,1
+2025-12-25,Google Ads,Mobile,41,24,7,3,1
+2025-12-25,Google Ads,Desktop,23,17,5,3,2
+2025-12-25,Meta Ads,Mobile,47,31,8,3,1
+2025-12-25,Meta Ads,Desktop,23,16,6,3,1
+2025-12-25,Organico,Mobile,35,21,6,3,1
+2025-12-25,Organico,Desktop,17,11,3,2,1
+2025-12-25,Email,Mobile,16,10,3,1,1
+2025-12-25,Email,Desktop,8,5,2,1,1
+2025-12-25,Afiliados,Mobile,12,8,2,1,0
+2025-12-25,Afiliados,Desktop,5,3,1,1,1
+2025-12-26,Google Ads,Mobile,48,31,8,4,2
+2025-12-26,Google Ads,Desktop,22,16,5,3,2
+2025-12-26,Meta Ads,Mobile,54,32,8,3,1
+2025-12-26,Meta Ads,Desktop,28,19,6,4,1
+2025-12-26,Organico,Mobile,36,23,7,3,1
+2025-12-26,Organico,Desktop,19,13,4,2,1
+2025-12-26,Email,Mobile,15,9,3,1,1
+2025-12-26,Email,Desktop,7,5,1,1,1
+2025-12-26,Afiliados,Mobile,11,7,2,1,0
+2025-12-26,Afiliados,Desktop,5,4,1,1,1
+2025-12-27,Google Ads,Mobile,29,17,5,3,1
+2025-12-27,Google Ads,Desktop,15,10,4,2,1
+2025-12-27,Meta Ads,Mobile,46,28,9,4,1
+2025-12-27,Meta Ads,Desktop,22,15,5,3,1
+2025-12-27,Organico,Mobile,35,23,6,2,1
+2025-12-27,Organico,Desktop,15,10,3,2,1
+2025-12-27,Email,Mobile,13,8,2,1,1
+2025-12-27,Email,Desktop,7,5,1,1,1
+2025-12-27,Afiliados,Mobile,13,8,2,1,0
+2025-12-27,Afiliados,Desktop,6,4,1,1,1
+2025-12-28,Google Ads,Mobile,35,21,6,3,1
+2025-12-28,Google Ads,Desktop,16,12,4,2,1
+2025-12-28,Meta Ads,Mobile,36,22,6,3,1
+2025-12-28,Meta Ads,Desktop,19,12,4,3,1
+2025-12-28,Organico,Mobile,26,15,4,2,1
+2025-12-28,Organico,Desktop,14,10,3,2,1
+2025-12-28,Email,Mobile,13,7,2,1,1
+2025-12-28,Email,Desktop,5,3,1,1,1
+2025-12-28,Afiliados,Mobile,11,7,2,1,0
+2025-12-28,Afiliados,Desktop,5,3,1,1,1
+2025-12-29,Google Ads,Mobile,46,27,8,4,2
+2025-12-29,Google Ads,Desktop,19,12,4,2,1
+2025-12-29,Meta Ads,Mobile,53,34,9,4,1
+2025-12-29,Meta Ads,Desktop,27,19,6,4,1
+2025-12-29,Organico,Mobile,35,21,5,2,1
+2025-12-29,Organico,Desktop,17,11,4,2,1
+2025-12-29,Email,Mobile,13,8,2,1,1
+2025-12-29,Email,Desktop,7,5,1,1,1
+2025-12-29,Afiliados,Mobile,16,10,3,1,0
+2025-12-29,Afiliados,Desktop,6,4,1,1,1
+2025-12-30,Google Ads,Mobile,46,27,7,3,1
+2025-12-30,Google Ads,Desktop,25,18,6,4,3
+2025-12-30,Meta Ads,Mobile,47,29,8,4,1
+2025-12-30,Meta Ads,Desktop,24,17,5,3,1
+2025-12-30,Organico,Mobile,37,22,7,3,1
+2025-12-30,Organico,Desktop,17,12,4,2,2
+2025-12-30,Email,Mobile,14,9,3,1,1
+2025-12-30,Email,Desktop,6,4,1,1,1
+2025-12-30,Afiliados,Mobile,12,8,2,1,0
+2025-12-30,Afiliados,Desktop,6,4,1,1,1
+2025-12-31,Google Ads,Mobile,51,31,8,4,2
+2025-12-31,Google Ads,Desktop,20,14,5,3,2
+2025-12-31,Meta Ads,Mobile,50,32,9,4,1
+2025-12-31,Meta Ads,Desktop,26,18,6,4,2
+2025-12-31,Organico,Mobile,42,26,8,4,2
+2025-12-31,Organico,Desktop,17,12,4,3,2
+2025-12-31,Email,Mobile,17,11,3,1,1
+2025-12-31,Email,Desktop,8,5,2,1,1
+2025-12-31,Afiliados,Mobile,15,9,3,1,0
+2025-12-31,Afiliados,Desktop,6,4,1,1,1
+2026-01-01,Google Ads,Mobile,31,18,5,2,1
+2026-01-01,Google Ads,Desktop,13,9,3,2,2
+2026-01-01,Meta Ads,Mobile,37,22,6,3,1
+2026-01-01,Meta Ads,Desktop,16,11,4,3,1
+2026-01-01,Organico,Mobile,26,16,5,2,1
+2026-01-01,Organico,Desktop,13,8,2,1,1
+2026-01-01,Email,Mobile,9,5,2,1,1
+2026-01-01,Email,Desktop,5,3,1,1,1
+2026-01-01,Afiliados,Mobile,10,6,2,1,0
+2026-01-01,Afiliados,Desktop,5,3,1,1,1
+2026-01-02,Google Ads,Mobile,27,16,4,2,1
+2026-01-02,Google Ads,Desktop,14,9,3,2,2
+2026-01-02,Meta Ads,Mobile,41,24,7,3,1
+2026-01-02,Meta Ads,Desktop,18,13,4,3,1
+2026-01-02,Organico,Mobile,28,17,5,2,1
+2026-01-02,Organico,Desktop,14,9,3,2,1
+2026-01-02,Email,Mobile,12,7,2,1,1
+2026-01-02,Email,Desktop,6,4,1,1,1
+2026-01-02,Afiliados,Mobile,9,5,1,0,0
+2026-01-02,Afiliados,Desktop,4,3,1,1,1
+2026-01-03,Google Ads,Mobile,30,17,5,2,1
+2026-01-03,Google Ads,Desktop,15,11,3,2,1
+2026-01-03,Meta Ads,Mobile,30,20,6,3,1
+2026-01-03,Meta Ads,Desktop,16,10,3,2,1
+2026-01-03,Organico,Mobile,23,14,4,2,1
+2026-01-03,Organico,Desktop,13,9,3,2,1
+2026-01-03,Email,Mobile,8,5,1,0,0
+2026-01-03,Email,Desktop,4,3,1,1,1
+2026-01-03,Afiliados,Mobile,7,5,1,0,0
+2026-01-03,Afiliados,Desktop,3,2,1,1,1
+2026-01-04,Google Ads,Mobile,27,18,6,3,1
+2026-01-04,Google Ads,Desktop,13,9,3,2,1
+2026-01-04,Meta Ads,Mobile,30,19,5,2,0
+2026-01-04,Meta Ads,Desktop,14,10,4,3,1
+2026-01-04,Organico,Mobile,25,14,4,2,1
+2026-01-04,Organico,Desktop,13,9,3,2,1
+2026-01-04,Email,Mobile,10,6,2,1,1
+2026-01-04,Email,Desktop,4,3,1,1,1
+2026-01-04,Afiliados,Mobile,7,4,1,1,0
+2026-01-04,Afiliados,Desktop,4,3,1,1,1
+2026-01-05,Google Ads,Mobile,28,18,4,2,1
+2026-01-05,Google Ads,Desktop,15,10,4,2,2
+2026-01-05,Meta Ads,Mobile,42,28,7,3,1
+2026-01-05,Meta Ads,Desktop,21,14,4,2,1
+2026-01-05,Organico,Mobile,29,17,5,2,1
+2026-01-05,Organico,Desktop,13,9,3,2,1
+2026-01-05,Email,Mobile,13,8,2,1,1
+2026-01-05,Email,Desktop,6,4,1,1,1
+2026-01-05,Afiliados,Mobile,12,7,2,1,0
+2026-01-05,Afiliados,Desktop,5,3,1,1,1
+2026-01-06,Google Ads,Mobile,36,23,6,3,1
+2026-01-06,Google Ads,Desktop,14,10,3,2,2
+2026-01-06,Meta Ads,Mobile,41,26,7,3,1
+2026-01-06,Meta Ads,Desktop,20,14,4,3,1
+2026-01-06,Organico,Mobile,28,18,5,3,1
+2026-01-06,Organico,Desktop,12,8,2,1,1
+2026-01-06,Email,Mobile,11,7,2,1,1
+2026-01-06,Email,Desktop,4,3,1,1,1
+2026-01-06,Afiliados,Mobile,10,7,2,1,0
+2026-01-06,Afiliados,Desktop,5,4,1,1,1
+2026-01-07,Google Ads,Mobile,36,22,7,4,2
+2026-01-07,Google Ads,Desktop,15,11,4,3,2
+2026-01-07,Meta Ads,Mobile,40,25,8,4,1
+2026-01-07,Meta Ads,Desktop,21,15,4,3,1
+2026-01-07,Organico,Mobile,25,16,4,2,1
+2026-01-07,Organico,Desktop,10,7,2,1,1
+2026-01-07,Email,Mobile,13,8,2,1,1
+2026-01-07,Email,Desktop,5,4,1,1,1
+2026-01-07,Afiliados,Mobile,9,6,2,1,0
+2026-01-07,Afiliados,Desktop,5,3,1,1,1
+2026-01-08,Google Ads,Mobile,30,20,5,2,1
+2026-01-08,Google Ads,Desktop,16,10,3,2,1
+2026-01-08,Meta Ads,Mobile,32,21,6,3,1
+2026-01-08,Meta Ads,Desktop,18,11,4,2,1
+2026-01-08,Organico,Mobile,25,16,4,2,1
+2026-01-08,Organico,Desktop,13,9,3,2,1
+2026-01-08,Email,Mobile,11,7,2,1,1
+2026-01-08,Email,Desktop,5,3,1,1,1
+2026-01-08,Afiliados,Mobile,10,6,2,1,0
+2026-01-08,Afiliados,Desktop,6,4,1,1,1
+2026-01-09,Google Ads,Mobile,33,22,7,3,1
+2026-01-09,Google Ads,Desktop,16,11,4,3,2
+2026-01-09,Meta Ads,Mobile,39,23,6,3,1
+2026-01-09,Meta Ads,Desktop,18,12,4,2,1
+2026-01-09,Organico,Mobile,27,16,4,2,1
+2026-01-09,Organico,Desktop,14,9,3,2,1
+2026-01-09,Email,Mobile,11,7,2,1,1
+2026-01-09,Email,Desktop,5,4,1,1,1
+2026-01-09,Afiliados,Mobile,9,5,1,0,0
+2026-01-09,Afiliados,Desktop,5,3,1,1,1
+2026-01-10,Google Ads,Mobile,22,14,4,2,1
+2026-01-10,Google Ads,Desktop,10,6,2,1,1
+2026-01-10,Meta Ads,Mobile,31,19,5,2,0
+2026-01-10,Meta Ads,Desktop,17,12,4,3,1
+2026-01-10,Organico,Mobile,21,12,3,1,0
+2026-01-10,Organico,Desktop,10,6,2,1,1
+2026-01-10,Email,Mobile,8,5,1,0,0
+2026-01-10,Email,Desktop,4,3,1,1,1
+2026-01-10,Afiliados,Mobile,7,4,1,0,0
+2026-01-10,Afiliados,Desktop,3,2,1,1,1
+2026-01-11,Google Ads,Mobile,23,14,4,2,1
+2026-01-11,Google Ads,Desktop,10,7,2,1,1
+2026-01-11,Meta Ads,Mobile,28,18,5,3,1
+2026-01-11,Meta Ads,Desktop,13,9,3,2,1
+2026-01-11,Organico,Mobile,21,13,3,1,0
+2026-01-11,Organico,Desktop,9,6,2,1,1
+2026-01-11,Email,Mobile,9,5,1,0,0
+2026-01-11,Email,Desktop,4,3,1,1,1
+2026-01-11,Afiliados,Mobile,7,4,1,1,0
+2026-01-11,Afiliados,Desktop,4,3,1,1,1
+2026-01-12,Google Ads,Mobile,37,22,5,2,1
+2026-01-12,Google Ads,Desktop,17,11,4,2,1
+2026-01-12,Meta Ads,Mobile,45,29,8,4,1
+2026-01-12,Meta Ads,Desktop,18,13,5,3,1
+2026-01-12,Organico,Mobile,27,16,4,2,1
+2026-01-12,Organico,Desktop,11,8,2,1,1
+2026-01-12,Email,Mobile,12,8,2,1,1
+2026-01-12,Email,Desktop,6,4,1,1,1
+2026-01-12,Afiliados,Mobile,10,6,2,1,0
+2026-01-12,Afiliados,Desktop,4,3,1,1,1
+2026-01-13,Google Ads,Mobile,27,17,5,2,1
+2026-01-13,Google Ads,Desktop,13,9,3,2,2
+2026-01-13,Meta Ads,Mobile,37,25,6,2,0
+2026-01-13,Meta Ads,Desktop,15,10,4,2,1
+2026-01-13,Organico,Mobile,30,19,5,2,1
+2026-01-13,Organico,Desktop,16,11,4,3,2
+2026-01-13,Email,Mobile,11,7,2,1,1
+2026-01-13,Email,Desktop,5,4,1,1,1
+2026-01-13,Afiliados,Mobile,10,6,2,1,0
+2026-01-13,Afiliados,Desktop,5,3,1,1,1
+2026-01-14,Google Ads,Mobile,37,25,7,4,2
+2026-01-14,Google Ads,Desktop,16,10,3,2,1
+2026-01-14,Meta Ads,Mobile,39,26,7,3,1
+2026-01-14,Meta Ads,Desktop,17,12,4,2,1
+2026-01-14,Organico,Mobile,29,18,5,3,1
+2026-01-14,Organico,Desktop,14,10,3,2,1
+2026-01-14,Email,Mobile,10,6,2,1,1
+2026-01-14,Email,Desktop,5,3,1,1,1
+2026-01-14,Afiliados,Mobile,9,6,2,1,0
+2026-01-14,Afiliados,Desktop,5,4,1,1,1
+2026-01-15,Google Ads,Mobile,32,19,6,3,1
+2026-01-15,Google Ads,Desktop,17,12,4,2,1
+2026-01-15,Meta Ads,Mobile,40,25,7,3,1
+2026-01-15,Meta Ads,Desktop,22,14,5,3,1
+2026-01-15,Organico,Mobile,28,17,5,2,1
+2026-01-15,Organico,Desktop,13,8,2,1,1
+2026-01-15,Email,Mobile,10,7,2,1,1
+2026-01-15,Email,Desktop,4,3,1,1,1
+2026-01-15,Afiliados,Mobile,9,5,1,0,0
+2026-01-15,Afiliados,Desktop,4,3,1,1,1
+2026-01-16,Google Ads,Mobile,37,24,7,3,1
+2026-01-16,Google Ads,Desktop,15,10,3,2,2
+2026-01-16,Meta Ads,Mobile,40,23,6,3,1
+2026-01-16,Meta Ads,Desktop,21,14,5,3,1
+2026-01-16,Organico,Mobile,22,13,3,1,0
+2026-01-16,Organico,Desktop,12,9,3,2,1
+2026-01-16,Email,Mobile,9,6,2,1,1
+2026-01-16,Email,Desktop,5,3,1,1,1
+2026-01-16,Afiliados,Mobile,10,6,2,1,0
+2026-01-16,Afiliados,Desktop,5,3,1,1,1
+2026-01-17,Google Ads,Mobile,25,16,4,2,1
+2026-01-17,Google Ads,Desktop,11,8,3,2,2
+2026-01-17,Meta Ads,Mobile,27,18,5,2,0
+2026-01-17,Meta Ads,Desktop,12,8,2,1,0
+2026-01-17,Organico,Mobile,25,14,4,2,1
+2026-01-17,Organico,Desktop,13,9,3,2,1
+2026-01-17,Email,Mobile,10,6,2,1,1
+2026-01-17,Email,Desktop,5,4,1,1,1
+2026-01-17,Afiliados,Mobile,7,4,1,0,0
+2026-01-17,Afiliados,Desktop,3,2,1,1,1
+2026-01-18,Google Ads,Mobile,29,17,4,2,1
+2026-01-18,Google Ads,Desktop,14,10,3,2,1
+2026-01-18,Meta Ads,Mobile,27,17,5,2,0
+2026-01-18,Meta Ads,Desktop,13,9,3,2,1
+2026-01-18,Organico,Mobile,21,13,4,2,1
+2026-01-18,Organico,Desktop,12,9,3,2,1
+2026-01-18,Email,Mobile,9,6,2,1,1
+2026-01-18,Email,Desktop,5,3,1,1,1
+2026-01-18,Afiliados,Mobile,8,5,1,0,0
+2026-01-18,Afiliados,Desktop,4,3,1,1,1
+2026-01-19,Google Ads,Mobile,31,19,5,2,1
+2026-01-19,Google Ads,Desktop,14,10,3,2,1
+2026-01-19,Meta Ads,Mobile,39,24,7,3,1
+2026-01-19,Meta Ads,Desktop,17,12,4,2,1
+2026-01-19,Organico,Mobile,30,20,6,3,1
+2026-01-19,Organico,Desktop,16,12,4,2,1
+2026-01-19,Email,Mobile,13,8,2,1,1
+2026-01-19,Email,Desktop,7,5,2,1,1
+2026-01-19,Afiliados,Mobile,11,7,2,1,0
+2026-01-19,Afiliados,Desktop,5,3,1,1,1
+2026-01-20,Google Ads,Mobile,30,17,4,2,1
+2026-01-20,Google Ads,Desktop,15,10,4,3,2
+2026-01-20,Meta Ads,Mobile,33,21,6,2,0
+2026-01-20,Meta Ads,Desktop,17,12,4,2,1
+2026-01-20,Organico,Mobile,25,15,4,2,1
+2026-01-20,Organico,Desktop,11,8,3,2,1
+2026-01-20,Email,Mobile,14,9,3,1,1
+2026-01-20,Email,Desktop,5,3,1,1,1
+2026-01-20,Afiliados,Mobile,10,6,2,1,0
+2026-01-20,Afiliados,Desktop,4,3,1,1,1
+2026-01-21,Google Ads,Mobile,28,16,5,2,1
+2026-01-21,Google Ads,Desktop,12,8,2,1,1
+2026-01-21,Meta Ads,Mobile,40,26,8,4,1
+2026-01-21,Meta Ads,Desktop,23,16,5,3,1
+2026-01-21,Organico,Mobile,25,16,5,2,1
+2026-01-21,Organico,Desktop,11,7,2,1,1
+2026-01-21,Email,Mobile,11,7,2,1,1
+2026-01-21,Email,Desktop,5,3,1,1,1
+2026-01-21,Afiliados,Mobile,11,7,2,1,0
+2026-01-21,Afiliados,Desktop,5,3,1,1,1
+2026-01-22,Google Ads,Mobile,28,17,5,2,1
+2026-01-22,Google Ads,Desktop,16,11,3,2,1
+2026-01-22,Meta Ads,Mobile,32,18,5,2,0
+2026-01-22,Meta Ads,Desktop,16,10,3,2,1
+2026-01-22,Organico,Mobile,28,17,4,2,1
+2026-01-22,Organico,Desktop,14,10,3,2,1
+2026-01-22,Email,Mobile,12,7,2,1,1
+2026-01-22,Email,Desktop,6,4,1,1,1
+2026-01-22,Afiliados,Mobile,11,7,2,1,0
+2026-01-22,Afiliados,Desktop,5,3,1,1,1
+2026-01-23,Google Ads,Mobile,31,20,5,2,1
+2026-01-23,Google Ads,Desktop,14,10,3,2,1
+2026-01-23,Meta Ads,Mobile,36,22,6,3,1
+2026-01-23,Meta Ads,Desktop,17,12,4,2,1
+2026-01-23,Organico,Mobile,23,15,4,2,1
+2026-01-23,Organico,Desktop,13,8,2,1,1
+2026-01-23,Email,Mobile,10,7,2,1,1
+2026-01-23,Email,Desktop,6,4,1,1,1
+2026-01-23,Afiliados,Mobile,11,7,2,1,0
+2026-01-23,Afiliados,Desktop,5,3,1,1,1
+2026-01-24,Google Ads,Mobile,29,18,5,2,1
+2026-01-24,Google Ads,Desktop,13,8,3,2,1
+2026-01-24,Meta Ads,Mobile,28,19,6,3,1
+2026-01-24,Meta Ads,Desktop,12,8,3,2,1
+2026-01-24,Organico,Mobile,26,17,5,2,1
+2026-01-24,Organico,Desktop,12,8,2,1,1
+2026-01-24,Email,Mobile,11,6,2,1,1
+2026-01-24,Email,Desktop,5,4,1,1,1
+2026-01-24,Afiliados,Mobile,9,5,1,0,0
+2026-01-24,Afiliados,Desktop,4,3,1,1,1
+2026-01-25,Google Ads,Mobile,24,15,4,2,1
+2026-01-25,Google Ads,Desktop,10,6,2,1,1
+2026-01-25,Meta Ads,Mobile,33,21,5,2,0
+2026-01-25,Meta Ads,Desktop,17,12,4,3,1
+2026-01-25,Organico,Mobile,21,14,4,2,1
+2026-01-25,Organico,Desktop,10,7,2,1,1
+2026-01-25,Email,Mobile,10,6,2,1,1
+2026-01-25,Email,Desktop,4,3,1,1,1
+2026-01-25,Afiliados,Mobile,10,7,2,1,0
+2026-01-25,Afiliados,Desktop,4,3,1,1,1
+2026-01-26,Google Ads,Mobile,34,20,6,3,1
+2026-01-26,Google Ads,Desktop,13,9,3,2,1
+2026-01-26,Meta Ads,Mobile,41,26,7,3,1
+2026-01-26,Meta Ads,Desktop,20,14,4,3,1
+2026-01-26,Organico,Mobile,25,15,4,2,1
+2026-01-26,Organico,Desktop,13,8,2,1,1
+2026-01-26,Email,Mobile,10,6,2,1,1
+2026-01-26,Email,Desktop,5,3,1,1,1
+2026-01-26,Afiliados,Mobile,12,7,2,1,0
+2026-01-26,Afiliados,Desktop,5,3,1,1,1
+2026-01-27,Google Ads,Mobile,31,19,5,2,1
+2026-01-27,Google Ads,Desktop,16,10,3,2,1
+2026-01-27,Meta Ads,Mobile,37,23,6,3,1
+2026-01-27,Meta Ads,Desktop,19,14,5,3,1
+2026-01-27,Organico,Mobile,32,21,5,2,1
+2026-01-27,Organico,Desktop,15,11,4,3,2
+2026-01-27,Email,Mobile,11,7,2,1,1
+2026-01-27,Email,Desktop,5,3,1,1,1
+2026-01-27,Afiliados,Mobile,10,7,2,1,0
+2026-01-27,Afiliados,Desktop,5,4,1,1,1
+2026-01-28,Google Ads,Mobile,31,18,5,2,1
+2026-01-28,Google Ads,Desktop,12,8,3,2,1
+2026-01-28,Meta Ads,Mobile,38,24,7,3,1
+2026-01-28,Meta Ads,Desktop,19,13,4,2,1
+2026-01-28,Organico,Mobile,26,17,5,2,1
+2026-01-28,Organico,Desktop,14,9,3,2,1
+2026-01-28,Email,Mobile,11,7,2,1,1
+2026-01-28,Email,Desktop,6,4,1,1,1
+2026-01-28,Afiliados,Mobile,10,6,2,1,0
+2026-01-28,Afiliados,Desktop,6,4,1,1,1
+2026-01-29,Google Ads,Mobile,36,23,6,3,1
+2026-01-29,Google Ads,Desktop,18,12,4,2,1
+2026-01-29,Meta Ads,Mobile,43,26,7,3,1
+2026-01-29,Meta Ads,Desktop,17,12,4,3,1
+2026-01-29,Organico,Mobile,31,20,6,3,1
+2026-01-29,Organico,Desktop,15,10,3,2,1
+2026-01-29,Email,Mobile,13,8,2,1,1
+2026-01-29,Email,Desktop,6,4,1,1,1
+2026-01-29,Afiliados,Mobile,10,7,2,1,0
+2026-01-29,Afiliados,Desktop,5,3,1,1,1
+2026-01-30,Google Ads,Mobile,37,25,7,3,1
+2026-01-30,Google Ads,Desktop,17,11,4,3,2
+2026-01-30,Meta Ads,Mobile,35,21,6,3,1
+2026-01-30,Meta Ads,Desktop,17,11,4,3,1
+2026-01-30,Organico,Mobile,30,18,5,2,1
+2026-01-30,Organico,Desktop,12,8,3,2,1
+2026-01-30,Email,Mobile,12,7,2,1,1
+2026-01-30,Email,Desktop,5,3,1,1,1
+2026-01-30,Afiliados,Mobile,11,6,2,1,0
+2026-01-30,Afiliados,Desktop,5,3,1,1,1
+2026-01-31,Google Ads,Mobile,27,16,5,2,1
+2026-01-31,Google Ads,Desktop,12,8,3,2,2
+2026-01-31,Meta Ads,Mobile,30,18,5,2,0
+2026-01-31,Meta Ads,Desktop,13,9,3,2,1
+2026-01-31,Organico,Mobile,25,16,5,2,1
+2026-01-31,Organico,Desktop,14,10,4,3,2
+2026-01-31,Email,Mobile,10,7,2,1,1
+2026-01-31,Email,Desktop,5,3,1,1,1
+2026-01-31,Afiliados,Mobile,10,6,2,1,0
+2026-01-31,Afiliados,Desktop,4,3,1,1,1
+2026-02-01,Google Ads,Mobile,24,15,4,2,1
+2026-02-01,Google Ads,Desktop,11,7,2,1,1
+2026-02-01,Meta Ads,Mobile,24,14,4,2,0
+2026-02-01,Meta Ads,Desktop,11,8,3,2,1
+2026-02-01,Organico,Mobile,20,12,4,2,1
+2026-02-01,Organico,Desktop,12,9,3,2,1
+2026-02-01,Email,Mobile,8,5,1,0,0
+2026-02-01,Email,Desktop,4,3,1,1,1
+2026-02-01,Afiliados,Mobile,7,5,1,0,0
+2026-02-01,Afiliados,Desktop,3,2,1,1,1
+2026-02-02,Google Ads,Mobile,29,17,5,2,1
+2026-02-02,Google Ads,Desktop,12,9,3,2,2
+2026-02-02,Meta Ads,Mobile,27,17,5,2,0
+2026-02-02,Meta Ads,Desktop,11,7,2,1,0
+2026-02-02,Organico,Mobile,22,14,4,2,1
+2026-02-02,Organico,Desktop,10,7,2,1,1
+2026-02-02,Email,Mobile,11,6,2,1,1
+2026-02-02,Email,Desktop,4,3,1,1,1
+2026-02-02,Afiliados,Mobile,7,5,1,0,0
+2026-02-02,Afiliados,Desktop,3,2,1,1,1
+2026-02-03,Google Ads,Mobile,25,16,5,3,1
+2026-02-03,Google Ads,Desktop,14,9,3,2,2
+2026-02-03,Meta Ads,Mobile,26,16,5,2,0
+2026-02-03,Meta Ads,Desktop,13,8,3,2,1
+2026-02-03,Organico,Mobile,26,15,4,2,1
+2026-02-03,Organico,Desktop,11,7,2,1,1
+2026-02-03,Email,Mobile,11,7,2,1,1
+2026-02-03,Email,Desktop,5,3,1,1,1
+2026-02-03,Afiliados,Mobile,7,5,1,0,0
+2026-02-03,Afiliados,Desktop,4,3,1,1,1
+2026-02-04,Google Ads,Mobile,22,13,4,2,1
+2026-02-04,Google Ads,Desktop,11,8,3,2,2
+2026-02-04,Meta Ads,Mobile,30,19,5,3,1
+2026-02-04,Meta Ads,Desktop,16,11,4,3,1
+2026-02-04,Organico,Mobile,24,15,4,2,1
+2026-02-04,Organico,Desktop,12,8,2,1,1
+2026-02-04,Email,Mobile,10,6,2,1,1
+2026-02-04,Email,Desktop,4,3,1,1,1
+2026-02-04,Afiliados,Mobile,9,6,2,1,0
+2026-02-04,Afiliados,Desktop,4,3,1,1,1
+2026-02-05,Google Ads,Mobile,24,15,5,2,1
+2026-02-05,Google Ads,Desktop,13,9,3,2,1
+2026-02-05,Meta Ads,Mobile,34,21,6,3,1
+2026-02-05,Meta Ads,Desktop,17,11,4,3,1
+2026-02-05,Organico,Mobile,23,14,4,2,1
+2026-02-05,Organico,Desktop,12,8,3,2,1
+2026-02-05,Email,Mobile,8,5,2,1,1
+2026-02-05,Email,Desktop,5,3,1,1,1
+2026-02-05,Afiliados,Mobile,10,6,2,1,0
+2026-02-05,Afiliados,Desktop,4,3,1,1,1
+2026-02-06,Google Ads,Mobile,24,14,4,2,1
+2026-02-06,Google Ads,Desktop,12,9,3,2,1
+2026-02-06,Meta Ads,Mobile,29,19,6,3,1
+2026-02-06,Meta Ads,Desktop,16,10,3,2,1
+2026-02-06,Organico,Mobile,21,12,3,1,0
+2026-02-06,Organico,Desktop,11,7,2,1,1
+2026-02-06,Email,Mobile,9,5,1,0,0
+2026-02-06,Email,Desktop,4,3,1,1,1
+2026-02-06,Afiliados,Mobile,9,6,2,1,0
+2026-02-06,Afiliados,Desktop,3,2,1,1,1
+2026-02-07,Google Ads,Mobile,26,16,4,2,1
+2026-02-07,Google Ads,Desktop,12,9,3,2,1
+2026-02-07,Meta Ads,Mobile,30,18,5,2,0
+2026-02-07,Meta Ads,Desktop,15,10,3,2,1
+2026-02-07,Organico,Mobile,17,11,3,2,1
+2026-02-07,Organico,Desktop,8,5,2,1,1
+2026-02-07,Email,Mobile,9,6,2,1,1
+2026-02-07,Email,Desktop,4,3,1,1,1
+2026-02-07,Afiliados,Mobile,8,5,1,0,0
+2026-02-07,Afiliados,Desktop,4,3,1,1,1
+2026-02-08,Google Ads,Mobile,26,17,5,2,1
+2026-02-08,Google Ads,Desktop,12,9,3,2,2
+2026-02-08,Meta Ads,Mobile,29,17,4,2,0
+2026-02-08,Meta Ads,Desktop,12,9,3,2,1
+2026-02-08,Organico,Mobile,20,13,4,2,1
+2026-02-08,Organico,Desktop,11,7,2,1,1
+2026-02-08,Email,Mobile,9,5,1,0,0
+2026-02-08,Email,Desktop,3,2,1,1,1
+2026-02-08,Afiliados,Mobile,6,4,1,0,0
+2026-02-08,Afiliados,Desktop,3,2,1,1,1
+2026-02-09,Google Ads,Mobile,23,15,4,2,1
+2026-02-09,Google Ads,Desktop,11,8,3,2,1
+2026-02-09,Meta Ads,Mobile,34,22,7,3,1
+2026-02-09,Meta Ads,Desktop,15,10,3,2,1
+2026-02-09,Organico,Mobile,24,14,4,2,1
+2026-02-09,Organico,Desktop,11,7,2,1,1
+2026-02-09,Email,Mobile,8,5,1,0,0
+2026-02-09,Email,Desktop,4,3,1,1,1
+2026-02-09,Afiliados,Mobile,7,4,1,0,0
+2026-02-09,Afiliados,Desktop,4,3,1,1,1
+2026-02-10,Google Ads,Mobile,29,18,6,3,1
+2026-02-10,Google Ads,Desktop,13,9,3,2,2
+2026-02-10,Meta Ads,Mobile,31,21,6,3,1
+2026-02-10,Meta Ads,Desktop,13,9,3,2,1
+2026-02-10,Organico,Mobile,22,14,4,2,1
+2026-02-10,Organico,Desktop,11,7,2,1,1
+2026-02-10,Email,Mobile,10,6,2,1,1
+2026-02-10,Email,Desktop,6,4,1,1,1
+2026-02-10,Afiliados,Mobile,9,6,2,1,0
+2026-02-10,Afiliados,Desktop,4,3,1,1,1
+2026-02-11,Google Ads,Mobile,30,18,5,2,1
+2026-02-11,Google Ads,Desktop,16,11,3,2,2
+2026-02-11,Meta Ads,Mobile,32,20,6,3,1
+2026-02-11,Meta Ads,Desktop,18,13,4,2,1
+2026-02-11,Organico,Mobile,24,16,5,2,1
+2026-02-11,Organico,Desktop,11,7,2,1,1
+2026-02-11,Email,Mobile,9,6,2,1,1
+2026-02-11,Email,Desktop,4,3,1,1,1
+2026-02-11,Afiliados,Mobile,9,6,2,1,0
+2026-02-11,Afiliados,Desktop,3,2,1,1,1
+2026-02-12,Google Ads,Mobile,27,18,5,2,1
+2026-02-12,Google Ads,Desktop,14,9,3,2,2
+2026-02-12,Meta Ads,Mobile,30,18,5,2,0
+2026-02-12,Meta Ads,Desktop,15,10,3,2,1
+2026-02-12,Organico,Mobile,19,11,3,1,0
+2026-02-12,Organico,Desktop,10,7,2,1,1
+2026-02-12,Email,Mobile,11,6,2,1,1
+2026-02-12,Email,Desktop,5,4,1,1,1
+2026-02-12,Afiliados,Mobile,7,4,1,0,0
+2026-02-12,Afiliados,Desktop,4,3,1,1,1
+2026-02-13,Google Ads,Mobile,24,14,4,2,1
+2026-02-13,Google Ads,Desktop,13,9,3,2,2
+2026-02-13,Meta Ads,Mobile,37,23,6,3,1
+2026-02-13,Meta Ads,Desktop,15,9,3,2,1
+2026-02-13,Organico,Mobile,20,13,3,1,0
+2026-02-13,Organico,Desktop,12,8,3,2,1
+2026-02-13,Email,Mobile,11,6,2,1,1
+2026-02-13,Email,Desktop,4,3,1,1,1
+2026-02-13,Afiliados,Mobile,8,5,2,1,0
+2026-02-13,Afiliados,Desktop,4,3,1,1,1
+2026-02-14,Google Ads,Mobile,27,17,4,2,1
+2026-02-14,Google Ads,Desktop,11,7,2,1,1
+2026-02-14,Meta Ads,Mobile,31,20,5,2,0
+2026-02-14,Meta Ads,Desktop,13,9,3,2,1
+2026-02-14,Organico,Mobile,20,12,3,2,1
+2026-02-14,Organico,Desktop,8,5,2,1,1
+2026-02-14,Email,Mobile,9,6,2,1,1
+2026-02-14,Email,Desktop,4,3,1,1,1
+2026-02-14,Afiliados,Mobile,7,4,1,0,0
+2026-02-14,Afiliados,Desktop,4,3,1,1,1
+2026-02-15,Google Ads,Mobile,23,14,4,2,1
+2026-02-15,Google Ads,Desktop,10,7,2,1,1
+2026-02-15,Meta Ads,Mobile,23,15,5,3,1
+2026-02-15,Meta Ads,Desktop,13,9,3,2,1
+2026-02-15,Organico,Mobile,21,14,4,2,1
+2026-02-15,Organico,Desktop,10,7,2,1,1
+2026-02-15,Email,Mobile,8,5,1,1,1
+2026-02-15,Email,Desktop,3,2,1,1,1
+2026-02-15,Afiliados,Mobile,7,5,1,1,0
+2026-02-15,Afiliados,Desktop,4,3,1,1,1
+2026-02-16,Google Ads,Mobile,29,17,4,2,1
+2026-02-16,Google Ads,Desktop,16,10,3,2,2
+2026-02-16,Meta Ads,Mobile,30,20,5,2,0
+2026-02-16,Meta Ads,Desktop,17,12,4,2,1
+2026-02-16,Organico,Mobile,23,15,4,2,1
+2026-02-16,Organico,Desktop,10,7,2,1,1
+2026-02-16,Email,Mobile,9,5,1,0,0
+2026-02-16,Email,Desktop,5,3,1,1,1
+2026-02-16,Afiliados,Mobile,7,5,1,1,0
+2026-02-16,Afiliados,Desktop,4,3,1,1,1
+2026-02-17,Google Ads,Mobile,25,15,4,2,1
+2026-02-17,Google Ads,Desktop,10,7,2,1,1
+2026-02-17,Meta Ads,Mobile,33,21,5,3,1
+2026-02-17,Meta Ads,Desktop,15,9,3,2,1
+2026-02-17,Organico,Mobile,18,12,3,1,0
+2026-02-17,Organico,Desktop,10,6,2,1,1
+2026-02-17,Email,Mobile,10,6,2,1,1
+2026-02-17,Email,Desktop,4,3,1,1,1
+2026-02-17,Afiliados,Mobile,8,5,1,0,0
+2026-02-17,Afiliados,Desktop,3,2,1,1,1
+2026-02-18,Google Ads,Mobile,23,15,4,2,1
+2026-02-18,Google Ads,Desktop,10,6,2,1,1
+2026-02-18,Meta Ads,Mobile,33,20,6,3,1
+2026-02-18,Meta Ads,Desktop,19,13,5,3,1
+2026-02-18,Organico,Mobile,21,13,4,2,1
+2026-02-18,Organico,Desktop,10,7,2,1,1
+2026-02-18,Email,Mobile,8,5,1,0,0
+2026-02-18,Email,Desktop,4,3,1,1,1
+2026-02-18,Afiliados,Mobile,9,5,1,0,0
+2026-02-18,Afiliados,Desktop,4,3,1,1,1
+2026-02-19,Google Ads,Mobile,29,18,5,2,1
+2026-02-19,Google Ads,Desktop,14,9,3,2,1
+2026-02-19,Meta Ads,Mobile,34,22,6,3,1
+2026-02-19,Meta Ads,Desktop,15,11,4,3,1
+2026-02-19,Organico,Mobile,25,15,4,2,1
+2026-02-19,Organico,Desktop,11,7,2,1,1
+2026-02-19,Email,Mobile,9,6,2,1,1
+2026-02-19,Email,Desktop,5,3,1,1,1
+2026-02-19,Afiliados,Mobile,8,5,1,0,0
+2026-02-19,Afiliados,Desktop,4,3,1,1,1
+2026-02-20,Google Ads,Mobile,21,12,3,1,0
+2026-02-20,Google Ads,Desktop,12,8,2,1,1
+2026-02-20,Meta Ads,Mobile,37,25,7,3,1
+2026-02-20,Meta Ads,Desktop,17,12,4,2,1
+2026-02-20,Organico,Mobile,20,13,4,2,1
+2026-02-20,Organico,Desktop,11,7,2,1,1
+2026-02-20,Email,Mobile,10,6,2,1,1
+2026-02-20,Email,Desktop,4,3,1,1,1
+2026-02-20,Afiliados,Mobile,7,4,1,0,0
+2026-02-20,Afiliados,Desktop,3,2,1,1,1
+2026-02-21,Google Ads,Mobile,18,12,3,2,1
+2026-02-21,Google Ads,Desktop,9,6,2,1,1
+2026-02-21,Meta Ads,Mobile,26,17,5,2,0
+2026-02-21,Meta Ads,Desktop,12,8,3,2,1
+2026-02-21,Organico,Mobile,17,11,3,1,0
+2026-02-21,Organico,Desktop,9,6,2,1,1
+2026-02-21,Email,Mobile,8,5,1,0,0
+2026-02-21,Email,Desktop,4,3,1,1,1
+2026-02-21,Afiliados,Mobile,7,4,1,0,0
+2026-02-21,Afiliados,Desktop,4,3,1,1,1
+2026-02-22,Google Ads,Mobile,23,14,4,2,1
+2026-02-22,Google Ads,Desktop,10,7,2,1,1
+2026-02-22,Meta Ads,Mobile,24,14,4,2,0
+2026-02-22,Meta Ads,Desktop,12,8,2,1,0
+2026-02-22,Organico,Mobile,17,11,3,1,0
+2026-02-22,Organico,Desktop,7,5,2,1,1
+2026-02-22,Email,Mobile,8,5,1,0,0
+2026-02-22,Email,Desktop,4,3,1,1,1
+2026-02-22,Afiliados,Mobile,7,4,1,0,0
+2026-02-22,Afiliados,Desktop,4,3,1,1,1
+2026-02-23,Google Ads,Mobile,25,15,4,2,1
+2026-02-23,Google Ads,Desktop,13,9,3,2,2
+2026-02-23,Meta Ads,Mobile,27,17,5,2,0
+2026-02-23,Meta Ads,Desktop,12,8,3,2,1
+2026-02-23,Organico,Mobile,21,13,4,2,1
+2026-02-23,Organico,Desktop,11,7,2,1,1
+2026-02-23,Email,Mobile,10,6,2,1,1
+2026-02-23,Email,Desktop,5,3,1,1,1
+2026-02-23,Afiliados,Mobile,8,5,2,1,0
+2026-02-23,Afiliados,Desktop,4,3,1,1,1
+2026-02-24,Google Ads,Mobile,30,19,6,2,1
+2026-02-24,Google Ads,Desktop,12,8,3,2,2
+2026-02-24,Meta Ads,Mobile,28,18,5,2,0
+2026-02-24,Meta Ads,Desktop,13,9,3,2,1
+2026-02-24,Organico,Mobile,21,13,4,2,1
+2026-02-24,Organico,Desktop,11,8,3,2,1
+2026-02-24,Email,Mobile,10,6,2,1,1
+2026-02-24,Email,Desktop,4,3,1,1,1
+2026-02-24,Afiliados,Mobile,8,5,1,0,0
+2026-02-24,Afiliados,Desktop,4,3,1,1,1
+2026-02-25,Google Ads,Mobile,24,15,4,2,1
+2026-02-25,Google Ads,Desktop,11,7,2,1,1
+2026-02-25,Meta Ads,Mobile,31,21,7,3,1
+2026-02-25,Meta Ads,Desktop,14,10,3,2,1
+2026-02-25,Organico,Mobile,25,16,4,2,1
+2026-02-25,Organico,Desktop,11,8,2,1,1
+2026-02-25,Email,Mobile,8,5,1,1,1
+2026-02-25,Email,Desktop,4,3,1,1,1
+2026-02-25,Afiliados,Mobile,8,5,1,1,0
+2026-02-25,Afiliados,Desktop,3,2,1,1,1
+2026-02-26,Google Ads,Mobile,28,17,4,2,1
+2026-02-26,Google Ads,Desktop,13,9,3,2,2
+2026-02-26,Meta Ads,Mobile,35,20,5,2,0
+2026-02-26,Meta Ads,Desktop,18,12,4,3,1
+2026-02-26,Organico,Mobile,22,13,4,2,1
+2026-02-26,Organico,Desktop,11,8,3,2,1
+2026-02-26,Email,Mobile,11,7,2,1,1
+2026-02-26,Email,Desktop,6,4,1,1,1
+2026-02-26,Afiliados,Mobile,10,6,2,1,0
+2026-02-26,Afiliados,Desktop,4,3,1,1,1
+2026-02-27,Google Ads,Mobile,29,18,5,2,1
+2026-02-27,Google Ads,Desktop,16,11,4,2,2
+2026-02-27,Meta Ads,Mobile,27,18,5,2,0
+2026-02-27,Meta Ads,Desktop,15,11,3,2,1
+2026-02-27,Organico,Mobile,24,16,5,3,1
+2026-02-27,Organico,Desktop,11,8,2,1,1
+2026-02-27,Email,Mobile,9,5,1,0,0
+2026-02-27,Email,Desktop,3,2,1,1,1
+2026-02-27,Afiliados,Mobile,10,6,2,1,0
+2026-02-27,Afiliados,Desktop,4,3,1,1,1
+2026-02-28,Google Ads,Mobile,18,11,3,1,0
+2026-02-28,Google Ads,Desktop,10,6,2,1,1
+2026-02-28,Meta Ads,Mobile,22,13,4,2,0
+2026-02-28,Meta Ads,Desktop,12,8,2,1,0
+2026-02-28,Organico,Mobile,19,11,3,1,0
+2026-02-28,Organico,Desktop,9,6,2,1,1
+2026-02-28,Email,Mobile,7,4,1,0,0
+2026-02-28,Email,Desktop,4,3,1,1,1
+2026-02-28,Afiliados,Mobile,8,5,1,0,0
+2026-02-28,Afiliados,Desktop,4,3,1,1,1
+2026-03-01,Google Ads,Mobile,29,18,5,2,1
+2026-03-01,Google Ads,Desktop,13,9,3,2,2
+2026-03-01,Meta Ads,Mobile,37,23,7,4,1
+2026-03-01,Meta Ads,Desktop,16,11,4,2,1
+2026-03-01,Organico,Mobile,24,14,4,2,1
+2026-03-01,Organico,Desktop,11,7,2,1,1
+2026-03-01,Email,Mobile,9,6,2,1,1
+2026-03-01,Email,Desktop,4,3,1,1,1
+2026-03-01,Afiliados,Mobile,9,5,1,1,0
+2026-03-01,Afiliados,Desktop,4,3,1,1,1
+2026-03-02,Google Ads,Mobile,31,18,5,2,1
+2026-03-02,Google Ads,Desktop,13,9,3,2,2
+2026-03-02,Meta Ads,Mobile,44,28,8,4,1
+2026-03-02,Meta Ads,Desktop,20,13,4,3,1
+2026-03-02,Organico,Mobile,23,15,4,2,1
+2026-03-02,Organico,Desktop,11,8,3,2,1
+2026-03-02,Email,Mobile,11,7,2,1,1
+2026-03-02,Email,Desktop,6,4,1,1,1
+2026-03-02,Afiliados,Mobile,11,7,2,1,0
+2026-03-02,Afiliados,Desktop,6,4,1,1,1
+2026-03-03,Google Ads,Mobile,32,20,6,2,1
+2026-03-03,Google Ads,Desktop,12,8,2,1,1
+2026-03-03,Meta Ads,Mobile,34,20,5,2,0
+2026-03-03,Meta Ads,Desktop,18,13,4,2,1
+2026-03-03,Organico,Mobile,29,19,5,2,1
+2026-03-03,Organico,Desktop,12,8,3,2,1
+2026-03-03,Email,Mobile,14,9,2,1,1
+2026-03-03,Email,Desktop,5,3,1,1,1
+2026-03-03,Afiliados,Mobile,12,7,2,1,0
+2026-03-03,Afiliados,Desktop,5,3,1,1,1
+2026-03-04,Google Ads,Mobile,29,19,5,2,1
+2026-03-04,Google Ads,Desktop,13,9,3,2,1
+2026-03-04,Meta Ads,Mobile,34,20,5,2,0
+2026-03-04,Meta Ads,Desktop,14,9,3,2,1
+2026-03-04,Organico,Mobile,26,17,4,2,1
+2026-03-04,Organico,Desktop,13,9,3,2,1
+2026-03-04,Email,Mobile,10,6,2,1,1
+2026-03-04,Email,Desktop,6,4,1,1,1
+2026-03-04,Afiliados,Mobile,9,6,2,1,0
+2026-03-04,Afiliados,Desktop,5,3,1,1,1
+2026-03-05,Google Ads,Mobile,30,18,5,2,1
+2026-03-05,Google Ads,Desktop,13,9,3,2,1
+2026-03-05,Meta Ads,Mobile,36,24,6,2,0
+2026-03-05,Meta Ads,Desktop,20,13,4,2,1
+2026-03-05,Organico,Mobile,33,20,6,3,1
+2026-03-05,Organico,Desktop,14,10,3,2,1
+2026-03-05,Email,Mobile,10,6,2,1,1
+2026-03-05,Email,Desktop,4,3,1,1,1
+2026-03-05,Afiliados,Mobile,10,7,2,1,0
+2026-03-05,Afiliados,Desktop,5,3,1,1,1
+2026-03-06,Google Ads,Mobile,28,19,6,3,1
+2026-03-06,Google Ads,Desktop,12,8,3,2,2
+2026-03-06,Meta Ads,Mobile,33,22,6,2,0
+2026-03-06,Meta Ads,Desktop,18,12,4,3,1
+2026-03-06,Organico,Mobile,30,19,5,2,1
+2026-03-06,Organico,Desktop,14,10,3,2,1
+2026-03-06,Email,Mobile,12,8,2,1,1
+2026-03-06,Email,Desktop,6,4,1,1,1
+2026-03-06,Afiliados,Mobile,9,6,2,1,0
+2026-03-06,Afiliados,Desktop,4,3,1,1,1
+2026-03-07,Google Ads,Mobile,27,17,4,2,1
+2026-03-07,Google Ads,Desktop,11,7,2,1,1
+2026-03-07,Meta Ads,Mobile,36,21,6,3,1
+2026-03-07,Meta Ads,Desktop,17,11,3,2,1
+2026-03-07,Organico,Mobile,25,16,5,2,1
+2026-03-07,Organico,Desktop,12,8,3,2,2
+2026-03-07,Email,Mobile,8,5,1,0,0
+2026-03-07,Email,Desktop,4,3,1,1,1
+2026-03-07,Afiliados,Mobile,8,5,1,0,0
+2026-03-07,Afiliados,Desktop,4,3,1,1,1
+2026-03-08,Google Ads,Mobile,24,14,3,2,1
+2026-03-08,Google Ads,Desktop,13,9,3,2,1
+2026-03-08,Meta Ads,Mobile,25,15,4,2,0
+2026-03-08,Meta Ads,Desktop,14,9,3,2,1
+2026-03-08,Organico,Mobile,20,13,3,1,0
+2026-03-08,Organico,Desktop,11,7,2,1,1
+2026-03-08,Email,Mobile,11,6,2,1,1
+2026-03-08,Email,Desktop,5,3,1,1,1
+2026-03-08,Afiliados,Mobile,9,6,2,1,0
+2026-03-08,Afiliados,Desktop,4,3,1,1,1
+2026-03-09,Google Ads,Mobile,30,19,6,3,1
+2026-03-09,Google Ads,Desktop,14,10,3,2,2
+2026-03-09,Meta Ads,Mobile,31,19,5,2,0
+2026-03-09,Meta Ads,Desktop,16,12,4,3,1
+2026-03-09,Organico,Mobile,23,15,4,2,1
+2026-03-09,Organico,Desktop,10,7,2,1,1
+2026-03-09,Email,Mobile,12,7,2,1,1
+2026-03-09,Email,Desktop,7,5,2,1,1
+2026-03-09,Afiliados,Mobile,10,7,2,1,0
+2026-03-09,Afiliados,Desktop,5,4,1,1,1
+2026-03-10,Google Ads,Mobile,31,19,6,3,1
+2026-03-10,Google Ads,Desktop,12,8,2,1,1
+2026-03-10,Meta Ads,Mobile,42,25,7,3,1
+2026-03-10,Meta Ads,Desktop,21,14,4,3,1
+2026-03-10,Organico,Mobile,30,19,5,2,1
+2026-03-10,Organico,Desktop,15,10,4,3,2
+2026-03-10,Email,Mobile,11,7,2,1,1
+2026-03-10,Email,Desktop,5,4,1,1,1
+2026-03-10,Afiliados,Mobile,10,7,2,1,0
+2026-03-10,Afiliados,Desktop,5,3,1,1,1
+2026-03-11,Google Ads,Mobile,33,19,5,2,1
+2026-03-11,Google Ads,Desktop,14,10,3,2,2
+2026-03-11,Meta Ads,Mobile,30,19,6,3,1
+2026-03-11,Meta Ads,Desktop,15,10,3,2,1
+2026-03-11,Organico,Mobile,25,16,5,2,1
+2026-03-11,Organico,Desktop,12,9,3,2,1
+2026-03-11,Email,Mobile,10,6,2,1,1
+2026-03-11,Email,Desktop,5,3,1,1,1
+2026-03-11,Afiliados,Mobile,12,7,2,1,0
+2026-03-11,Afiliados,Desktop,5,3,1,1,1
+2026-03-12,Google Ads,Mobile,37,25,7,3,1
+2026-03-12,Google Ads,Desktop,16,10,3,2,2
+2026-03-12,Meta Ads,Mobile,34,21,6,3,1
+2026-03-12,Meta Ads,Desktop,14,10,4,2,1
+2026-03-12,Organico,Mobile,24,15,5,2,1
+2026-03-12,Organico,Desktop,11,8,2,1,1
+2026-03-12,Email,Mobile,11,7,2,1,1
+2026-03-12,Email,Desktop,5,4,1,1,1
+2026-03-12,Afiliados,Mobile,9,5,2,1,0
+2026-03-12,Afiliados,Desktop,5,3,1,1,1
+2026-03-13,Google Ads,Mobile,31,18,5,2,1
+2026-03-13,Google Ads,Desktop,13,9,3,2,2
+2026-03-13,Meta Ads,Mobile,32,21,6,3,1
+2026-03-13,Meta Ads,Desktop,15,10,3,2,1
+2026-03-13,Organico,Mobile,23,14,4,2,1
+2026-03-13,Organico,Desktop,12,8,2,1,1
+2026-03-13,Email,Mobile,12,8,2,1,1
+2026-03-13,Email,Desktop,7,5,2,1,1
+2026-03-13,Afiliados,Mobile,10,7,2,1,0
+2026-03-13,Afiliados,Desktop,6,4,1,1,1
+2026-03-14,Google Ads,Mobile,27,16,5,2,1
+2026-03-14,Google Ads,Desktop,14,9,3,2,2
+2026-03-14,Meta Ads,Mobile,31,20,6,2,0
+2026-03-14,Meta Ads,Desktop,15,10,3,2,1
+2026-03-14,Organico,Mobile,22,15,4,2,1
+2026-03-14,Organico,Desktop,12,8,3,2,1
+2026-03-14,Email,Mobile,10,7,2,1,1
+2026-03-14,Email,Desktop,6,4,1,1,1
+2026-03-14,Afiliados,Mobile,9,5,1,0,0
+2026-03-14,Afiliados,Desktop,4,3,1,1,1
+2026-03-15,Google Ads,Mobile,28,19,6,3,1
+2026-03-15,Google Ads,Desktop,15,11,3,2,2
+2026-03-15,Meta Ads,Mobile,34,21,5,2,0
+2026-03-15,Meta Ads,Desktop,16,11,3,2,1
+2026-03-15,Organico,Mobile,20,12,3,1,0
+2026-03-15,Organico,Desktop,8,6,2,1,1
+2026-03-15,Email,Mobile,12,8,2,1,1
+2026-03-15,Email,Desktop,4,3,1,1,1
+2026-03-15,Afiliados,Mobile,7,4,1,0,0
+2026-03-15,Afiliados,Desktop,4,3,1,1,1
+2026-03-16,Google Ads,Mobile,34,21,6,3,1
+2026-03-16,Google Ads,Desktop,14,10,3,2,2
+2026-03-16,Meta Ads,Mobile,31,19,6,3,1
+2026-03-16,Meta Ads,Desktop,15,11,3,2,1
+2026-03-16,Organico,Mobile,23,14,4,2,1
+2026-03-16,Organico,Desktop,12,8,2,1,1
+2026-03-16,Email,Mobile,12,7,2,1,1
+2026-03-16,Email,Desktop,6,4,1,1,1
+2026-03-16,Afiliados,Mobile,8,5,1,0,0
+2026-03-16,Afiliados,Desktop,4,3,1,1,1
+2026-03-17,Google Ads,Mobile,28,16,5,3,1
+2026-03-17,Google Ads,Desktop,12,8,2,1,1
+2026-03-17,Meta Ads,Mobile,35,21,6,3,1
+2026-03-17,Meta Ads,Desktop,15,10,3,2,1
+2026-03-17,Organico,Mobile,26,16,5,2,1
+2026-03-17,Organico,Desktop,10,7,2,1,1
+2026-03-17,Email,Mobile,11,7,2,1,1
+2026-03-17,Email,Desktop,6,4,1,1,1
+2026-03-17,Afiliados,Mobile,12,7,2,1,0
+2026-03-17,Afiliados,Desktop,5,3,1,1,1
+2026-03-18,Google Ads,Mobile,32,19,5,2,1
+2026-03-18,Google Ads,Desktop,17,11,4,2,1
+2026-03-18,Meta Ads,Mobile,41,24,6,3,1
+2026-03-18,Meta Ads,Desktop,18,12,4,3,1
+2026-03-18,Organico,Mobile,22,14,4,2,1
+2026-03-18,Organico,Desktop,11,7,2,1,1
+2026-03-18,Email,Mobile,12,7,2,1,1
+2026-03-18,Email,Desktop,6,4,1,1,1
+2026-03-18,Afiliados,Mobile,11,7,2,1,0
+2026-03-18,Afiliados,Desktop,6,4,1,1,1
+2026-03-19,Google Ads,Mobile,33,20,6,3,1
+2026-03-19,Google Ads,Desktop,13,9,3,2,1
+2026-03-19,Meta Ads,Mobile,34,20,6,3,1
+2026-03-19,Meta Ads,Desktop,14,10,3,2,1
+2026-03-19,Organico,Mobile,24,14,4,2,1
+2026-03-19,Organico,Desktop,13,8,2,1,1
+2026-03-19,Email,Mobile,11,6,2,1,1
+2026-03-19,Email,Desktop,5,3,1,1,1
+2026-03-19,Afiliados,Mobile,9,6,2,1,0
+2026-03-19,Afiliados,Desktop,4,3,1,1,1
+2026-03-20,Google Ads,Mobile,27,17,5,2,1
+2026-03-20,Google Ads,Desktop,13,9,3,2,1
+2026-03-20,Meta Ads,Mobile,42,28,9,5,1
+2026-03-20,Meta Ads,Desktop,17,11,4,2,1
+2026-03-20,Organico,Mobile,26,17,5,2,1
+2026-03-20,Organico,Desktop,10,7,2,1,1
+2026-03-20,Email,Mobile,11,7,2,1,1
+2026-03-20,Email,Desktop,5,3,1,1,1
+2026-03-20,Afiliados,Mobile,10,6,2,1,0
+2026-03-20,Afiliados,Desktop,5,3,1,1,1
+2026-03-21,Google Ads,Mobile,24,15,4,2,1
+2026-03-21,Google Ads,Desktop,12,8,3,2,1
+2026-03-21,Meta Ads,Mobile,33,20,6,3,1
+2026-03-21,Meta Ads,Desktop,13,8,3,2,1
+2026-03-21,Organico,Mobile,21,13,4,2,1
+2026-03-21,Organico,Desktop,9,6,2,1,1
+2026-03-21,Email,Mobile,10,7,2,1,1
+2026-03-21,Email,Desktop,4,3,1,1,1
+2026-03-21,Afiliados,Mobile,8,5,1,0,0
+2026-03-21,Afiliados,Desktop,4,3,1,1,1
+2026-03-22,Google Ads,Mobile,28,17,4,2,1
+2026-03-22,Google Ads,Desktop,13,9,3,2,2
+2026-03-22,Meta Ads,Mobile,32,21,5,2,0
+2026-03-22,Meta Ads,Desktop,15,11,4,3,1
+2026-03-22,Organico,Mobile,21,13,3,1,0
+2026-03-22,Organico,Desktop,9,6,2,1,1
+2026-03-22,Email,Mobile,10,7,2,1,1
+2026-03-22,Email,Desktop,4,3,1,1,1
+2026-03-22,Afiliados,Mobile,9,5,1,0,0
+2026-03-22,Afiliados,Desktop,4,3,1,1,1
+2026-03-23,Google Ads,Mobile,36,21,6,3,1
+2026-03-23,Google Ads,Desktop,16,11,4,2,2
+2026-03-23,Meta Ads,Mobile,29,19,5,2,0
+2026-03-23,Meta Ads,Desktop,16,12,4,3,1
+2026-03-23,Organico,Mobile,26,17,5,2,1
+2026-03-23,Organico,Desktop,13,9,3,2,1
+2026-03-23,Email,Mobile,11,7,2,1,1
+2026-03-23,Email,Desktop,5,3,1,1,1
+2026-03-23,Afiliados,Mobile,10,7,2,1,0
+2026-03-23,Afiliados,Desktop,4,3,1,1,1
+2026-03-24,Google Ads,Mobile,28,16,5,2,1
+2026-03-24,Google Ads,Desktop,15,10,3,2,2
+2026-03-24,Meta Ads,Mobile,40,23,7,4,1
+2026-03-24,Meta Ads,Desktop,19,13,4,3,1
+2026-03-24,Organico,Mobile,24,14,3,1,0
+2026-03-24,Organico,Desktop,12,9,3,2,1
+2026-03-24,Email,Mobile,13,8,2,1,1
+2026-03-24,Email,Desktop,5,3,1,1,1
+2026-03-24,Afiliados,Mobile,11,7,2,1,0
+2026-03-24,Afiliados,Desktop,5,3,1,1,1
+2026-03-25,Google Ads,Mobile,33,22,7,3,1
+2026-03-25,Google Ads,Desktop,18,13,4,3,2
+2026-03-25,Meta Ads,Mobile,34,21,6,3,1
+2026-03-25,Meta Ads,Desktop,17,11,3,2,1
+2026-03-25,Organico,Mobile,26,16,5,2,1
+2026-03-25,Organico,Desktop,13,9,3,2,1
+2026-03-25,Email,Mobile,12,8,2,1,1
+2026-03-25,Email,Desktop,6,4,1,1,1
+2026-03-25,Afiliados,Mobile,11,7,2,1,0
+2026-03-25,Afiliados,Desktop,5,3,1,1,1
+2026-03-26,Google Ads,Mobile,30,19,5,2,1
+2026-03-26,Google Ads,Desktop,15,10,4,2,2
+2026-03-26,Meta Ads,Mobile,32,19,6,3,1
+2026-03-26,Meta Ads,Desktop,15,11,3,2,1
+2026-03-26,Organico,Mobile,23,15,4,2,1
+2026-03-26,Organico,Desktop,11,8,2,1,1
+2026-03-26,Email,Mobile,11,6,2,1,1
+2026-03-26,Email,Desktop,5,3,1,1,1
+2026-03-26,Afiliados,Mobile,10,7,2,1,0
+2026-03-26,Afiliados,Desktop,5,3,1,1,1
+2026-03-27,Google Ads,Mobile,36,22,7,3,1
+2026-03-27,Google Ads,Desktop,16,11,3,2,2
+2026-03-27,Meta Ads,Mobile,38,23,7,4,1
+2026-03-27,Meta Ads,Desktop,15,10,3,2,1
+2026-03-27,Organico,Mobile,25,16,4,2,1
+2026-03-27,Organico,Desktop,11,8,2,1,1
+2026-03-27,Email,Mobile,12,7,2,1,1
+2026-03-27,Email,Desktop,5,4,1,1,1
+2026-03-27,Afiliados,Mobile,11,7,2,1,0
+2026-03-27,Afiliados,Desktop,6,4,1,1,1
+2026-03-28,Google Ads,Mobile,21,14,4,2,1
+2026-03-28,Google Ads,Desktop,11,7,2,1,1
+2026-03-28,Meta Ads,Mobile,26,17,4,2,0
+2026-03-28,Meta Ads,Desktop,13,9,3,2,1
+2026-03-28,Organico,Mobile,26,17,5,2,1
+2026-03-28,Organico,Desktop,12,8,2,1,1
+2026-03-28,Email,Mobile,8,5,2,1,1
+2026-03-28,Email,Desktop,4,3,1,1,1
+2026-03-28,Afiliados,Mobile,7,4,1,0,0
+2026-03-28,Afiliados,Desktop,3,2,1,1,1
+2026-03-29,Google Ads,Mobile,25,15,4,2,1
+2026-03-29,Google Ads,Desktop,11,7,2,1,1
+2026-03-29,Meta Ads,Mobile,27,18,5,2,0
+2026-03-29,Meta Ads,Desktop,14,10,4,2,1
+2026-03-29,Organico,Mobile,25,16,4,2,1
+2026-03-29,Organico,Desktop,13,9,3,2,1
+2026-03-29,Email,Mobile,10,6,2,1,1
+2026-03-29,Email,Desktop,4,3,1,1,1
+2026-03-29,Afiliados,Mobile,10,6,2,1,0
+2026-03-29,Afiliados,Desktop,4,3,1,1,1
+2026-03-30,Google Ads,Mobile,32,18,5,2,1
+2026-03-30,Google Ads,Desktop,16,10,3,2,1
+2026-03-30,Meta Ads,Mobile,43,26,7,3,1
+2026-03-30,Meta Ads,Desktop,17,11,3,2,1
+2026-03-30,Organico,Mobile,28,18,4,2,1
+2026-03-30,Organico,Desktop,14,10,4,3,2
+2026-03-30,Email,Mobile,11,7,2,1,1
+2026-03-30,Email,Desktop,6,4,1,1,1
+2026-03-30,Afiliados,Mobile,11,7,2,1,0
+2026-03-30,Afiliados,Desktop,5,3,1,1,1
+2026-03-31,Google Ads,Mobile,26,17,5,2,1
+2026-03-31,Google Ads,Desktop,13,9,3,2,1
+2026-03-31,Meta Ads,Mobile,32,21,5,2,0
+2026-03-31,Meta Ads,Desktop,17,11,4,3,1
+2026-03-31,Organico,Mobile,32,20,6,3,1
+2026-03-31,Organico,Desktop,13,10,3,2,1
+2026-03-31,Email,Mobile,9,6,2,1,1
+2026-03-31,Email,Desktop,5,3,1,1,1
+2026-03-31,Afiliados,Mobile,10,7,2,1,0
+2026-03-31,Afiliados,Desktop,6,4,1,1,1
+2026-04-01,Google Ads,Mobile,34,22,7,3,1
+2026-04-01,Google Ads,Desktop,19,12,4,3,2
+2026-04-01,Meta Ads,Mobile,34,21,6,3,1
+2026-04-01,Meta Ads,Desktop,14,9,3,2,1
+2026-04-01,Organico,Mobile,32,20,6,3,1
+2026-04-01,Organico,Desktop,14,9,3,2,1
+2026-04-01,Email,Mobile,12,7,2,1,1
+2026-04-01,Email,Desktop,6,4,1,1,1
+2026-04-01,Afiliados,Mobile,11,7,2,1,0
+2026-04-01,Afiliados,Desktop,4,3,1,1,1
+2026-04-02,Google Ads,Mobile,26,17,5,2,1
+2026-04-02,Google Ads,Desktop,14,9,3,2,2
+2026-04-02,Meta Ads,Mobile,34,20,5,2,0
+2026-04-02,Meta Ads,Desktop,15,11,4,2,1
+2026-04-02,Organico,Mobile,29,17,4,2,1
+2026-04-02,Organico,Desktop,14,10,4,3,2
+2026-04-02,Email,Mobile,12,7,2,1,1
+2026-04-02,Email,Desktop,5,3,1,1,1
+2026-04-02,Afiliados,Mobile,9,5,1,0,0
+2026-04-02,Afiliados,Desktop,5,4,1,1,1
+2026-04-03,Google Ads,Mobile,28,19,5,2,1
+2026-04-03,Google Ads,Desktop,14,10,3,2,1
+2026-04-03,Meta Ads,Mobile,40,25,7,3,1
+2026-04-03,Meta Ads,Desktop,19,13,4,3,1
+2026-04-03,Organico,Mobile,31,19,5,2,1
+2026-04-03,Organico,Desktop,13,9,3,2,1
+2026-04-03,Email,Mobile,13,8,2,1,1
+2026-04-03,Email,Desktop,5,3,1,1,1
+2026-04-03,Afiliados,Mobile,10,6,2,1,0
+2026-04-03,Afiliados,Desktop,5,3,1,1,1
+2026-04-04,Google Ads,Mobile,29,19,5,2,1
+2026-04-04,Google Ads,Desktop,12,8,3,2,2
+2026-04-04,Meta Ads,Mobile,31,19,5,2,0
+2026-04-04,Meta Ads,Desktop,16,12,4,2,1
+2026-04-04,Organico,Mobile,26,17,4,2,1
+2026-04-04,Organico,Desktop,13,9,3,2,1
+2026-04-04,Email,Mobile,10,6,2,1,1
+2026-04-04,Email,Desktop,5,3,1,1,1
+2026-04-04,Afiliados,Mobile,8,5,1,1,0
+2026-04-04,Afiliados,Desktop,5,3,1,1,1
+2026-04-05,Google Ads,Mobile,30,18,5,2,1
+2026-04-05,Google Ads,Desktop,15,11,4,2,2
+2026-04-05,Meta Ads,Mobile,30,19,6,3,1
+2026-04-05,Meta Ads,Desktop,15,10,3,2,1
+2026-04-05,Organico,Mobile,25,17,4,2,1
+2026-04-05,Organico,Desktop,13,9,3,2,1
+2026-04-05,Email,Mobile,9,5,2,1,1
+2026-04-05,Email,Desktop,5,3,1,1,1
+2026-04-05,Afiliados,Mobile,8,5,1,0,0
+2026-04-05,Afiliados,Desktop,4,3,1,1,1
+2026-04-06,Google Ads,Mobile,28,18,5,2,1
+2026-04-06,Google Ads,Desktop,12,8,2,1,1
+2026-04-06,Meta Ads,Mobile,42,25,7,3,1
+2026-04-06,Meta Ads,Desktop,21,15,5,3,1
+2026-04-06,Organico,Mobile,25,16,5,2,1
+2026-04-06,Organico,Desktop,13,9,3,2,1
+2026-04-06,Email,Mobile,11,7,2,1,1
+2026-04-06,Email,Desktop,5,4,1,1,1
+2026-04-06,Afiliados,Mobile,9,5,2,1,0
+2026-04-06,Afiliados,Desktop,4,3,1,1,1
+2026-04-07,Google Ads,Mobile,28,16,4,2,1
+2026-04-07,Google Ads,Desktop,14,9,3,2,1
+2026-04-07,Meta Ads,Mobile,39,23,6,3,1
+2026-04-07,Meta Ads,Desktop,16,10,4,2,1
+2026-04-07,Organico,Mobile,22,14,4,2,1
+2026-04-07,Organico,Desktop,12,8,3,2,1
+2026-04-07,Email,Mobile,12,7,2,1,1
+2026-04-07,Email,Desktop,5,4,1,1,1
+2026-04-07,Afiliados,Mobile,10,6,2,1,0
+2026-04-07,Afiliados,Desktop,4,3,1,1,1
+2026-04-08,Google Ads,Mobile,29,17,4,2,1
+2026-04-08,Google Ads,Desktop,15,11,4,2,2
+2026-04-08,Meta Ads,Mobile,31,19,5,2,0
+2026-04-08,Meta Ads,Desktop,17,12,4,2,1
+2026-04-08,Organico,Mobile,26,15,4,2,1
+2026-04-08,Organico,Desktop,14,9,3,2,1
+2026-04-08,Email,Mobile,10,6,2,1,1
+2026-04-08,Email,Desktop,5,4,1,1,1
+2026-04-08,Afiliados,Mobile,12,7,2,1,0
+2026-04-08,Afiliados,Desktop,5,3,1,1,1
+2026-04-09,Google Ads,Mobile,32,19,5,2,1
+2026-04-09,Google Ads,Desktop,15,11,3,2,2
+2026-04-09,Meta Ads,Mobile,39,24,6,2,0
+2026-04-09,Meta Ads,Desktop,15,10,3,2,1
+2026-04-09,Organico,Mobile,31,19,6,3,1
+2026-04-09,Organico,Desktop,13,9,3,2,1
+2026-04-09,Email,Mobile,12,7,2,1,1
+2026-04-09,Email,Desktop,5,3,1,1,1
+2026-04-09,Afiliados,Mobile,12,8,2,1,0
+2026-04-09,Afiliados,Desktop,5,4,1,1,1
+2026-04-10,Google Ads,Mobile,25,16,5,2,1
+2026-04-10,Google Ads,Desktop,14,9,3,2,1
+2026-04-10,Meta Ads,Mobile,34,20,6,3,1
+2026-04-10,Meta Ads,Desktop,14,9,3,2,1
+2026-04-10,Organico,Mobile,32,20,5,2,1
+2026-04-10,Organico,Desktop,15,10,3,2,1
+2026-04-10,Email,Mobile,13,8,2,1,1
+2026-04-10,Email,Desktop,6,4,1,1,1
+2026-04-10,Afiliados,Mobile,8,5,2,1,0
+2026-04-10,Afiliados,Desktop,4,3,1,1,1
+2026-04-11,Google Ads,Mobile,23,15,4,2,1
+2026-04-11,Google Ads,Desktop,13,9,3,2,1
+2026-04-11,Meta Ads,Mobile,26,15,4,2,0
+2026-04-11,Meta Ads,Desktop,13,10,3,2,1
+2026-04-11,Organico,Mobile,20,13,3,1,0
+2026-04-11,Organico,Desktop,9,6,2,1,1
+2026-04-11,Email,Mobile,10,6,2,1,1
+2026-04-11,Email,Desktop,5,4,1,1,1
+2026-04-11,Afiliados,Mobile,8,5,2,1,0
+2026-04-11,Afiliados,Desktop,3,2,1,1,1
+2026-04-12,Google Ads,Mobile,30,17,5,2,1
+2026-04-12,Google Ads,Desktop,12,8,3,2,1
+2026-04-12,Meta Ads,Mobile,35,20,5,2,0
+2026-04-12,Meta Ads,Desktop,15,10,3,2,1
+2026-04-12,Organico,Mobile,25,16,4,2,1
+2026-04-12,Organico,Desktop,11,7,2,1,1
+2026-04-12,Email,Mobile,10,7,2,1,1
+2026-04-12,Email,Desktop,5,3,1,1,1
+2026-04-12,Afiliados,Mobile,10,6,2,1,0
+2026-04-12,Afiliados,Desktop,4,3,1,1,1
+2026-04-13,Google Ads,Mobile,34,21,5,2,1
+2026-04-13,Google Ads,Desktop,17,12,4,2,1
+2026-04-13,Meta Ads,Mobile,35,21,6,2,0
+2026-04-13,Meta Ads,Desktop,14,10,3,2,1
+2026-04-13,Organico,Mobile,25,14,4,2,1
+2026-04-13,Organico,Desktop,12,8,3,2,2
+2026-04-13,Email,Mobile,11,7,2,1,1
+2026-04-13,Email,Desktop,5,4,1,1,1
+2026-04-13,Afiliados,Mobile,9,6,2,1,0
+2026-04-13,Afiliados,Desktop,5,4,1,1,1
+2026-04-14,Google Ads,Mobile,29,19,5,2,1
+2026-04-14,Google Ads,Desktop,12,8,3,2,1
+2026-04-14,Meta Ads,Mobile,40,24,7,3,1
+2026-04-14,Meta Ads,Desktop,19,13,4,2,1
+2026-04-14,Organico,Mobile,29,18,5,2,1
+2026-04-14,Organico,Desktop,15,10,3,2,2
+2026-04-14,Email,Mobile,10,7,2,1,1
+2026-04-14,Email,Desktop,4,3,1,1,1
+2026-04-14,Afiliados,Mobile,9,6,1,0,0
+2026-04-14,Afiliados,Desktop,4,3,1,1,1
+2026-04-15,Google Ads,Mobile,31,21,6,3,1
+2026-04-15,Google Ads,Desktop,15,11,4,3,2
+2026-04-15,Meta Ads,Mobile,36,22,6,3,1
+2026-04-15,Meta Ads,Desktop,14,9,3,2,1
+2026-04-15,Organico,Mobile,28,17,5,2,1
+2026-04-15,Organico,Desktop,15,10,3,2,1
+2026-04-15,Email,Mobile,11,7,2,1,1
+2026-04-15,Email,Desktop,5,3,1,1,1
+2026-04-15,Afiliados,Mobile,10,6,2,1,0
+2026-04-15,Afiliados,Desktop,5,3,1,1,1
+2026-04-16,Google Ads,Mobile,29,17,5,2,1
+2026-04-16,Google Ads,Desktop,11,8,2,1,1
+2026-04-16,Meta Ads,Mobile,32,18,5,2,0
+2026-04-16,Meta Ads,Desktop,16,11,3,2,1
+2026-04-16,Organico,Mobile,26,16,5,2,1
+2026-04-16,Organico,Desktop,10,7,2,1,1
+2026-04-16,Email,Mobile,13,8,2,1,1
+2026-04-16,Email,Desktop,5,3,1,1,1
+2026-04-16,Afiliados,Mobile,11,7,2,1,0
+2026-04-16,Afiliados,Desktop,5,3,1,1,1
+2026-04-17,Google Ads,Mobile,27,18,6,3,1
+2026-04-17,Google Ads,Desktop,12,9,3,2,2
+2026-04-17,Meta Ads,Mobile,34,20,6,3,1
+2026-04-17,Meta Ads,Desktop,15,10,4,2,1
+2026-04-17,Organico,Mobile,28,19,5,3,1
+2026-04-17,Organico,Desktop,13,9,3,2,2
+2026-04-17,Email,Mobile,12,8,2,1,1
+2026-04-17,Email,Desktop,6,4,1,1,1
+2026-04-17,Afiliados,Mobile,10,6,2,1,0
+2026-04-17,Afiliados,Desktop,6,4,1,1,1
+2026-04-18,Google Ads,Mobile,29,17,5,3,1
+2026-04-18,Google Ads,Desktop,14,9,3,2,2
+2026-04-18,Meta Ads,Mobile,27,17,4,2,0
+2026-04-18,Meta Ads,Desktop,15,10,3,2,1
+2026-04-18,Organico,Mobile,22,15,4,2,1
+2026-04-18,Organico,Desktop,11,7,2,1,1
+2026-04-18,Email,Mobile,8,5,1,0,0
+2026-04-18,Email,Desktop,4,3,1,1,1
+2026-04-18,Afiliados,Mobile,9,6,2,1,0
+2026-04-18,Afiliados,Desktop,5,4,1,1,1
+2026-04-19,Google Ads,Mobile,24,14,4,2,1
+2026-04-19,Google Ads,Desktop,11,8,2,1,1
+2026-04-19,Meta Ads,Mobile,37,23,6,3,1
+2026-04-19,Meta Ads,Desktop,15,11,4,3,1
+2026-04-19,Organico,Mobile,23,15,5,2,1
+2026-04-19,Organico,Desktop,12,8,3,2,1
+2026-04-19,Email,Mobile,9,5,1,0,0
+2026-04-19,Email,Desktop,4,3,1,1,1
+2026-04-19,Afiliados,Mobile,8,5,1,0,0
+2026-04-19,Afiliados,Desktop,3,2,1,1,1
+2026-04-20,Google Ads,Mobile,33,22,7,3,1
+2026-04-20,Google Ads,Desktop,15,11,3,2,2
+2026-04-20,Meta Ads,Mobile,37,24,7,3,1
+2026-04-20,Meta Ads,Desktop,17,12,4,2,1
+2026-04-20,Organico,Mobile,29,18,5,3,1
+2026-04-20,Organico,Desktop,13,8,3,2,1
+2026-04-20,Email,Mobile,13,8,2,1,1
+2026-04-20,Email,Desktop,5,3,1,1,1
+2026-04-20,Afiliados,Mobile,9,5,2,1,0
+2026-04-20,Afiliados,Desktop,5,3,1,1,1
+2026-04-21,Google Ads,Mobile,37,23,7,3,1
+2026-04-21,Google Ads,Desktop,15,10,3,2,2
+2026-04-21,Meta Ads,Mobile,42,27,7,3,1
+2026-04-21,Meta Ads,Desktop,19,13,4,3,1
+2026-04-21,Organico,Mobile,25,16,5,3,1
+2026-04-21,Organico,Desktop,11,8,2,1,1
+2026-04-21,Email,Mobile,10,6,2,1,1
+2026-04-21,Email,Desktop,4,3,1,1,1
+2026-04-21,Afiliados,Mobile,10,6,2,1,0
+2026-04-21,Afiliados,Desktop,5,3,1,1,1
+2026-04-22,Google Ads,Mobile,34,21,6,3,1
+2026-04-22,Google Ads,Desktop,14,9,3,2,2
+2026-04-22,Meta Ads,Mobile,31,20,5,2,0
+2026-04-22,Meta Ads,Desktop,14,10,3,2,1
+2026-04-22,Organico,Mobile,30,17,4,2,1
+2026-04-22,Organico,Desktop,15,11,3,2,2
+2026-04-22,Email,Mobile,13,8,2,1,1
+2026-04-22,Email,Desktop,5,3,1,1,1
+2026-04-22,Afiliados,Mobile,10,6,2,1,0
+2026-04-22,Afiliados,Desktop,5,3,1,1,1
+2026-04-23,Google Ads,Mobile,34,19,6,3,1
+2026-04-23,Google Ads,Desktop,14,9,3,2,2
+2026-04-23,Meta Ads,Mobile,37,23,7,3,1
+2026-04-23,Meta Ads,Desktop,20,13,4,3,1
+2026-04-23,Organico,Mobile,29,18,6,3,1
+2026-04-23,Organico,Desktop,15,11,3,2,1
+2026-04-23,Email,Mobile,11,7,2,1,1
+2026-04-23,Email,Desktop,6,4,1,1,1
+2026-04-23,Afiliados,Mobile,10,6,2,1,0
+2026-04-23,Afiliados,Desktop,4,3,1,1,1
+2026-04-24,Google Ads,Mobile,32,20,5,2,1
+2026-04-24,Google Ads,Desktop,16,12,4,2,2
+2026-04-24,Meta Ads,Mobile,46,30,9,4,1
+2026-04-24,Meta Ads,Desktop,18,12,3,2,1
+2026-04-24,Organico,Mobile,27,17,4,2,1
+2026-04-24,Organico,Desktop,11,8,3,2,1
+2026-04-24,Email,Mobile,12,7,2,1,1
+2026-04-24,Email,Desktop,7,5,1,1,1
+2026-04-24,Afiliados,Mobile,10,6,2,1,0
+2026-04-24,Afiliados,Desktop,4,3,1,1,1
+2026-04-25,Google Ads,Mobile,30,18,5,3,1
+2026-04-25,Google Ads,Desktop,12,8,3,2,2
+2026-04-25,Meta Ads,Mobile,27,17,5,2,0
+2026-04-25,Meta Ads,Desktop,13,8,3,2,1
+2026-04-25,Organico,Mobile,23,15,4,2,1
+2026-04-25,Organico,Desktop,9,6,2,1,1
+2026-04-25,Email,Mobile,9,5,1,1,1
+2026-04-25,Email,Desktop,4,3,1,1,1
+2026-04-25,Afiliados,Mobile,8,5,1,1,0
+2026-04-25,Afiliados,Desktop,3,2,1,1,1
+2026-04-26,Google Ads,Mobile,26,15,4,2,1
+2026-04-26,Google Ads,Desktop,12,9,3,2,2
+2026-04-26,Meta Ads,Mobile,36,24,6,3,1
+2026-04-26,Meta Ads,Desktop,15,10,3,2,1
+2026-04-26,Organico,Mobile,21,12,3,1,0
+2026-04-26,Organico,Desktop,9,6,2,1,1
+2026-04-26,Email,Mobile,8,5,1,0,0
+2026-04-26,Email,Desktop,4,3,1,1,1
+2026-04-26,Afiliados,Mobile,8,5,1,0,0
+2026-04-26,Afiliados,Desktop,3,2,1,1,1
+2026-04-27,Google Ads,Mobile,35,22,6,3,1
+2026-04-27,Google Ads,Desktop,18,12,4,3,3
+2026-04-27,Meta Ads,Mobile,32,19,5,2,0
+2026-04-27,Meta Ads,Desktop,15,11,4,3,1
+2026-04-27,Organico,Mobile,25,15,4,2,1
+2026-04-27,Organico,Desktop,11,8,2,1,1
+2026-04-27,Email,Mobile,12,7,2,1,1
+2026-04-27,Email,Desktop,6,4,1,1,1
+2026-04-27,Afiliados,Mobile,11,7,2,1,0
+2026-04-27,Afiliados,Desktop,5,4,1,1,1
+2026-04-28,Google Ads,Mobile,38,23,7,3,1
+2026-04-28,Google Ads,Desktop,16,10,3,2,2
+2026-04-28,Meta Ads,Mobile,42,28,7,3,1
+2026-04-28,Meta Ads,Desktop,17,12,4,3,1
+2026-04-28,Organico,Mobile,30,19,6,3,1
+2026-04-28,Organico,Desktop,14,9,3,2,1
+2026-04-28,Email,Mobile,13,8,2,1,1
+2026-04-28,Email,Desktop,7,5,1,1,1
+2026-04-28,Afiliados,Mobile,10,6,2,1,0
+2026-04-28,Afiliados,Desktop,4,3,1,1,1
+2026-04-29,Google Ads,Mobile,26,17,5,3,1
+2026-04-29,Google Ads,Desktop,13,8,3,2,2
+2026-04-29,Meta Ads,Mobile,30,19,5,2,0
+2026-04-29,Meta Ads,Desktop,16,12,3,2,1
+2026-04-29,Organico,Mobile,27,18,5,3,1
+2026-04-29,Organico,Desktop,13,9,3,2,2
+2026-04-29,Email,Mobile,10,6,2,1,1
+2026-04-29,Email,Desktop,5,3,1,1,1
+2026-04-29,Afiliados,Mobile,11,6,2,1,0
+2026-04-29,Afiliados,Desktop,5,3,1,1,1
+2026-04-30,Google Ads,Mobile,32,21,6,3,1
+2026-04-30,Google Ads,Desktop,14,10,3,2,2
+2026-04-30,Meta Ads,Mobile,34,22,6,3,1
+2026-04-30,Meta Ads,Desktop,15,10,3,2,1
+2026-04-30,Organico,Mobile,21,13,4,2,1
+2026-04-30,Organico,Desktop,12,9,3,2,1
+2026-04-30,Email,Mobile,11,7,2,1,1
+2026-04-30,Email,Desktop,6,4,1,1,1
+2026-04-30,Afiliados,Mobile,10,6,2,1,0
+2026-04-30,Afiliados,Desktop,4,3,1,1,1
+2026-05-01,Google Ads,Mobile,34,20,6,3,1
+2026-05-01,Google Ads,Desktop,17,12,3,2,2
+2026-05-01,Meta Ads,Mobile,37,23,6,3,1
+2026-05-01,Meta Ads,Desktop,17,11,3,2,1
+2026-05-01,Organico,Mobile,36,22,6,2,1
+2026-05-01,Organico,Desktop,16,10,3,2,1
+2026-05-01,Email,Mobile,13,8,2,1,1
+2026-05-01,Email,Desktop,7,5,1,1,1
+2026-05-01,Afiliados,Mobile,11,7,2,1,0
+2026-05-01,Afiliados,Desktop,5,3,1,1,1
+2026-05-02,Google Ads,Mobile,24,15,4,2,1
+2026-05-02,Google Ads,Desktop,12,8,3,2,1
+2026-05-02,Meta Ads,Mobile,32,19,5,2,0
+2026-05-02,Meta Ads,Desktop,18,13,4,3,1
+2026-05-02,Organico,Mobile,26,16,5,2,1
+2026-05-02,Organico,Desktop,10,7,2,1,1
+2026-05-02,Email,Mobile,11,7,2,1,1
+2026-05-02,Email,Desktop,5,3,1,1,1
+2026-05-02,Afiliados,Mobile,8,5,1,0,0
+2026-05-02,Afiliados,Desktop,5,3,1,1,1
+2026-05-03,Google Ads,Mobile,29,17,5,2,1
+2026-05-03,Google Ads,Desktop,16,12,4,2,2
+2026-05-03,Meta Ads,Mobile,36,22,6,3,1
+2026-05-03,Meta Ads,Desktop,20,14,4,2,1
+2026-05-03,Organico,Mobile,21,12,4,2,1
+2026-05-03,Organico,Desktop,12,8,3,2,1
+2026-05-03,Email,Mobile,11,6,2,1,1
+2026-05-03,Email,Desktop,5,3,1,1,1
+2026-05-03,Afiliados,Mobile,9,5,1,0,0
+2026-05-03,Afiliados,Desktop,5,4,1,1,1
+2026-05-04,Google Ads,Mobile,40,25,7,3,1
+2026-05-04,Google Ads,Desktop,21,13,4,3,2
+2026-05-04,Meta Ads,Mobile,34,23,7,3,1
+2026-05-04,Meta Ads,Desktop,16,10,3,2,1
+2026-05-04,Organico,Mobile,35,22,6,3,1
+2026-05-04,Organico,Desktop,15,10,3,2,2
+2026-05-04,Email,Mobile,13,8,2,1,1
+2026-05-04,Email,Desktop,6,4,1,1,1
+2026-05-04,Afiliados,Mobile,10,6,2,1,0
+2026-05-04,Afiliados,Desktop,4,3,1,1,1
+2026-05-05,Google Ads,Mobile,32,18,5,2,1
+2026-05-05,Google Ads,Desktop,17,12,4,2,1
+2026-05-05,Meta Ads,Mobile,45,29,9,4,1
+2026-05-05,Meta Ads,Desktop,22,14,4,2,1
+2026-05-05,Organico,Mobile,35,21,5,2,1
+2026-05-05,Organico,Desktop,17,12,4,3,2
+2026-05-05,Email,Mobile,13,8,2,1,1
+2026-05-05,Email,Desktop,8,6,2,1,1
+2026-05-05,Afiliados,Mobile,13,8,2,1,0
+2026-05-05,Afiliados,Desktop,5,4,1,1,1
+2026-05-06,Google Ads,Mobile,40,23,6,3,1
+2026-05-06,Google Ads,Desktop,18,13,4,3,3
+2026-05-06,Meta Ads,Mobile,39,25,6,3,1
+2026-05-06,Meta Ads,Desktop,18,13,5,4,2
+2026-05-06,Organico,Mobile,35,22,6,2,1
+2026-05-06,Organico,Desktop,14,10,3,2,1
+2026-05-06,Email,Mobile,11,7,2,1,1
+2026-05-06,Email,Desktop,5,4,1,1,1
+2026-05-06,Afiliados,Mobile,11,6,2,1,0
+2026-05-06,Afiliados,Desktop,5,4,1,1,1
+2026-05-07,Google Ads,Mobile,40,23,6,3,1
+2026-05-07,Google Ads,Desktop,18,13,4,2,2
+2026-05-07,Meta Ads,Mobile,40,24,6,3,1
+2026-05-07,Meta Ads,Desktop,17,12,4,3,1
+2026-05-07,Organico,Mobile,26,17,5,2,1
+2026-05-07,Organico,Desktop,12,8,2,1,1
+2026-05-07,Email,Mobile,14,8,2,1,1
+2026-05-07,Email,Desktop,6,4,1,1,1
+2026-05-07,Afiliados,Mobile,11,7,2,1,0
+2026-05-07,Afiliados,Desktop,5,3,1,1,1
+2026-05-08,Google Ads,Mobile,35,23,7,3,1
+2026-05-08,Google Ads,Desktop,15,10,3,2,1
+2026-05-08,Meta Ads,Mobile,35,21,6,3,1
+2026-05-08,Meta Ads,Desktop,20,13,4,3,1
+2026-05-08,Organico,Mobile,34,20,5,3,1
+2026-05-08,Organico,Desktop,17,11,3,2,2
+2026-05-08,Email,Mobile,11,7,2,1,1
+2026-05-08,Email,Desktop,6,4,1,1,1
+2026-05-08,Afiliados,Mobile,12,8,2,1,0
+2026-05-08,Afiliados,Desktop,5,4,1,1,1
+2026-05-09,Google Ads,Mobile,32,20,6,3,1
+2026-05-09,Google Ads,Desktop,18,13,4,3,3
+2026-05-09,Meta Ads,Mobile,39,24,7,3,1
+2026-05-09,Meta Ads,Desktop,15,10,3,2,1
+2026-05-09,Organico,Mobile,23,13,4,2,1
+2026-05-09,Organico,Desktop,11,8,3,2,1
+2026-05-09,Email,Mobile,9,5,1,0,0
+2026-05-09,Email,Desktop,5,3,1,1,1
+2026-05-09,Afiliados,Mobile,8,5,1,0,0
+2026-05-09,Afiliados,Desktop,4,3,1,1,1
+2026-05-10,Google Ads,Mobile,25,16,4,2,1
+2026-05-10,Google Ads,Desktop,11,7,2,1,1
+2026-05-10,Meta Ads,Mobile,31,18,4,2,0
+2026-05-10,Meta Ads,Desktop,13,8,3,2,1
+2026-05-10,Organico,Mobile,28,17,4,2,1
+2026-05-10,Organico,Desktop,12,8,2,1,1
+2026-05-10,Email,Mobile,10,7,2,1,1
+2026-05-10,Email,Desktop,4,3,1,1,1
+2026-05-10,Afiliados,Mobile,9,5,1,0,0
+2026-05-10,Afiliados,Desktop,5,3,1,1,1
+2026-05-11,Google Ads,Mobile,31,19,5,2,1
+2026-05-11,Google Ads,Desktop,14,9,3,2,2
+2026-05-11,Meta Ads,Mobile,44,28,9,4,1
+2026-05-11,Meta Ads,Desktop,19,12,4,3,1
+2026-05-11,Organico,Mobile,28,16,5,2,1
+2026-05-11,Organico,Desktop,14,10,4,2,1
+2026-05-11,Email,Mobile,14,9,3,1,1
+2026-05-11,Email,Desktop,7,5,2,1,1
+2026-05-11,Afiliados,Mobile,13,8,2,1,0
+2026-05-11,Afiliados,Desktop,6,4,1,1,1
+2026-05-12,Google Ads,Mobile,39,25,6,3,1
+2026-05-12,Google Ads,Desktop,17,12,4,2,2
+2026-05-12,Meta Ads,Mobile,42,26,7,3,1
+2026-05-12,Meta Ads,Desktop,17,11,3,2,1
+2026-05-12,Organico,Mobile,24,15,4,2,1
+2026-05-12,Organico,Desktop,13,9,3,2,1
+2026-05-12,Email,Mobile,12,8,2,1,1
+2026-05-12,Email,Desktop,5,4,1,1,1
+2026-05-12,Afiliados,Mobile,11,7,2,1,0
+2026-05-12,Afiliados,Desktop,6,4,1,1,1
+2026-05-13,Google Ads,Mobile,28,17,5,2,1
+2026-05-13,Google Ads,Desktop,15,11,3,2,2
+2026-05-13,Meta Ads,Mobile,37,22,7,3,1
+2026-05-13,Meta Ads,Desktop,20,14,5,4,1
+2026-05-13,Organico,Mobile,32,20,6,3,1
+2026-05-13,Organico,Desktop,16,10,3,2,1
+2026-05-13,Email,Mobile,14,8,2,1,1
+2026-05-13,Email,Desktop,8,6,2,1,1
+2026-05-13,Afiliados,Mobile,12,7,2,1,0
+2026-05-13,Afiliados,Desktop,6,4,1,1,1
+2026-05-14,Google Ads,Mobile,29,19,6,3,1
+2026-05-14,Google Ads,Desktop,14,9,3,2,2
+2026-05-14,Meta Ads,Mobile,36,21,5,2,0
+2026-05-14,Meta Ads,Desktop,20,13,4,2,1
+2026-05-14,Organico,Mobile,24,15,4,2,1
+2026-05-14,Organico,Desktop,13,9,3,2,1
+2026-05-14,Email,Mobile,14,9,3,1,1
+2026-05-14,Email,Desktop,5,3,1,1,1
+2026-05-14,Afiliados,Mobile,12,7,2,1,0
+2026-05-14,Afiliados,Desktop,5,4,1,1,1
+2026-05-15,Google Ads,Mobile,33,20,6,3,1
+2026-05-15,Google Ads,Desktop,14,10,3,2,2
+2026-05-15,Meta Ads,Mobile,41,27,7,4,1
+2026-05-15,Meta Ads,Desktop,22,15,5,3,1
+2026-05-15,Organico,Mobile,25,16,5,2,1
+2026-05-15,Organico,Desktop,13,8,2,1,1
+2026-05-15,Email,Mobile,14,8,2,1,1
+2026-05-15,Email,Desktop,6,4,1,1,1
+2026-05-15,Afiliados,Mobile,11,7,2,1,0
+2026-05-15,Afiliados,Desktop,6,4,1,1,1
+2026-05-16,Google Ads,Mobile,30,20,6,3,1
+2026-05-16,Google Ads,Desktop,13,8,3,2,2
+2026-05-16,Meta Ads,Mobile,40,26,7,3,1
+2026-05-16,Meta Ads,Desktop,18,13,4,3,1
+2026-05-16,Organico,Mobile,23,13,4,2,1
+2026-05-16,Organico,Desktop,10,7,2,1,1
+2026-05-16,Email,Mobile,8,5,1,0,0
+2026-05-16,Email,Desktop,5,4,1,1,1
+2026-05-16,Afiliados,Mobile,10,7,2,1,0
+2026-05-16,Afiliados,Desktop,4,3,1,1,1
+2026-05-17,Google Ads,Mobile,27,17,4,2,1
+2026-05-17,Google Ads,Desktop,12,8,2,1,1
+2026-05-17,Meta Ads,Mobile,32,18,5,2,0
+2026-05-17,Meta Ads,Desktop,18,12,3,2,1
+2026-05-17,Organico,Mobile,22,14,4,2,1
+2026-05-17,Organico,Desktop,9,6,2,1,1
+2026-05-17,Email,Mobile,11,7,2,1,1
+2026-05-17,Email,Desktop,4,3,1,1,1
+2026-05-17,Afiliados,Mobile,9,6,2,1,0
+2026-05-17,Afiliados,Desktop,4,3,1,1,1
+2026-05-18,Google Ads,Mobile,38,25,7,3,1
+2026-05-18,Google Ads,Desktop,19,13,4,3,2
+2026-05-18,Meta Ads,Mobile,37,25,7,3,1
+2026-05-18,Meta Ads,Desktop,16,11,3,2,1
+2026-05-18,Organico,Mobile,29,17,4,2,1
+2026-05-18,Organico,Desktop,11,8,3,2,1
+2026-05-18,Email,Mobile,15,10,3,1,1
+2026-05-18,Email,Desktop,6,4,1,1,1
+2026-05-18,Afiliados,Mobile,10,6,2,1,0
+2026-05-18,Afiliados,Desktop,5,3,1,1,1
+2026-05-19,Google Ads,Mobile,35,22,6,3,1
+2026-05-19,Google Ads,Desktop,19,13,4,3,2
+2026-05-19,Meta Ads,Mobile,38,22,7,3,1
+2026-05-19,Meta Ads,Desktop,15,11,4,2,1
+2026-05-19,Organico,Mobile,36,22,7,4,2
+2026-05-19,Organico,Desktop,14,10,3,2,1
+2026-05-19,Email,Mobile,11,6,2,1,1
+2026-05-19,Email,Desktop,5,4,1,1,1
+2026-05-19,Afiliados,Mobile,11,7,2,1,0
+2026-05-19,Afiliados,Desktop,5,3,1,1,1
+2026-05-20,Google Ads,Mobile,41,26,7,3,1
+2026-05-20,Google Ads,Desktop,18,11,4,3,3
+2026-05-20,Meta Ads,Mobile,50,31,8,4,1
+2026-05-20,Meta Ads,Desktop,20,15,5,3,1
+2026-05-20,Organico,Mobile,26,15,4,2,1
+2026-05-20,Organico,Desktop,14,10,3,2,1
+2026-05-20,Email,Mobile,13,8,2,1,1
+2026-05-20,Email,Desktop,6,4,1,1,1
+2026-05-20,Afiliados,Mobile,13,8,2,1,0
+2026-05-20,Afiliados,Desktop,6,4,1,1,1
+2026-05-21,Google Ads,Mobile,33,19,6,3,1
+2026-05-21,Google Ads,Desktop,15,10,3,2,2
+2026-05-21,Meta Ads,Mobile,41,24,7,3,1
+2026-05-21,Meta Ads,Desktop,21,14,5,3,1
+2026-05-21,Organico,Mobile,31,20,6,3,1
+2026-05-21,Organico,Desktop,14,10,3,2,1
+2026-05-21,Email,Mobile,13,9,2,1,1
+2026-05-21,Email,Desktop,6,4,1,1,1
+2026-05-21,Afiliados,Mobile,12,7,2,1,0
+2026-05-21,Afiliados,Desktop,5,4,1,1,1
+2026-05-22,Google Ads,Mobile,31,20,5,2,1
+2026-05-22,Google Ads,Desktop,15,10,3,2,1
+2026-05-22,Meta Ads,Mobile,39,23,7,3,1
+2026-05-22,Meta Ads,Desktop,19,13,4,3,1
+2026-05-22,Organico,Mobile,25,16,4,2,1
+2026-05-22,Organico,Desktop,12,8,3,2,1
+2026-05-22,Email,Mobile,13,8,2,1,1
+2026-05-22,Email,Desktop,6,4,1,1,1
+2026-05-22,Afiliados,Mobile,13,8,2,1,0
+2026-05-22,Afiliados,Desktop,5,3,1,1,1
+2026-05-23,Google Ads,Mobile,30,18,5,2,1
+2026-05-23,Google Ads,Desktop,14,10,3,2,2
+2026-05-23,Meta Ads,Mobile,34,23,7,4,1
+2026-05-23,Meta Ads,Desktop,17,12,4,2,1
+2026-05-23,Organico,Mobile,25,15,5,2,1
+2026-05-23,Organico,Desktop,12,8,3,2,1
+2026-05-23,Email,Mobile,12,8,2,1,1
+2026-05-23,Email,Desktop,6,4,1,1,1
+2026-05-23,Afiliados,Mobile,9,6,2,1,0
+2026-05-23,Afiliados,Desktop,4,3,1,1,1
+2026-05-24,Google Ads,Mobile,27,16,4,2,1
+2026-05-24,Google Ads,Desktop,15,9,3,2,2
+2026-05-24,Meta Ads,Mobile,32,20,6,3,1
+2026-05-24,Meta Ads,Desktop,12,9,3,2,1
+2026-05-24,Organico,Mobile,26,15,4,2,1
+2026-05-24,Organico,Desktop,13,8,3,2,2
+2026-05-24,Email,Mobile,10,6,2,1,1
+2026-05-24,Email,Desktop,4,3,1,1,1
+2026-05-24,Afiliados,Mobile,10,6,2,1,0
+2026-05-24,Afiliados,Desktop,4,3,1,1,1
+2026-05-25,Google Ads,Mobile,32,19,6,3,1
+2026-05-25,Google Ads,Desktop,15,10,3,2,2
+2026-05-25,Meta Ads,Mobile,47,31,9,4,1
+2026-05-25,Meta Ads,Desktop,22,14,4,3,1
+2026-05-25,Organico,Mobile,27,17,5,2,1
+2026-05-25,Organico,Desktop,11,7,2,1,1
+2026-05-25,Email,Mobile,11,6,2,1,1
+2026-05-25,Email,Desktop,6,4,1,1,1
+2026-05-25,Afiliados,Mobile,12,7,2,1,0
+2026-05-25,Afiliados,Desktop,6,4,1,1,1
+2026-05-26,Google Ads,Mobile,41,26,7,3,1
+2026-05-26,Google Ads,Desktop,19,12,4,3,2
+2026-05-26,Meta Ads,Mobile,43,28,9,4,1
+2026-05-26,Meta Ads,Desktop,17,11,4,3,1
+2026-05-26,Organico,Mobile,29,17,5,3,1
+2026-05-26,Organico,Desktop,13,9,3,2,1
+2026-05-26,Email,Mobile,13,8,2,1,1
+2026-05-26,Email,Desktop,6,4,1,1,1
+2026-05-26,Afiliados,Mobile,13,8,2,1,0
+2026-05-26,Afiliados,Desktop,6,4,1,1,1
+2026-05-27,Google Ads,Mobile,31,19,5,3,1
+2026-05-27,Google Ads,Desktop,17,11,3,2,2
+2026-05-27,Meta Ads,Mobile,41,23,7,3,1
+2026-05-27,Meta Ads,Desktop,17,11,3,2,1
+2026-05-27,Organico,Mobile,26,17,4,2,1
+2026-05-27,Organico,Desktop,11,8,3,2,1
+2026-05-27,Email,Mobile,13,8,2,1,1
+2026-05-27,Email,Desktop,5,3,1,1,1
+2026-05-27,Afiliados,Mobile,13,7,2,1,0
+2026-05-27,Afiliados,Desktop,6,4,1,1,1
+2026-05-28,Google Ads,Mobile,32,19,5,2,1
+2026-05-28,Google Ads,Desktop,16,12,3,2,2
+2026-05-28,Meta Ads,Mobile,36,22,6,3,1
+2026-05-28,Meta Ads,Desktop,17,12,4,2,1
+2026-05-28,Organico,Mobile,28,17,4,2,1
+2026-05-28,Organico,Desktop,15,10,3,2,1
+2026-05-28,Email,Mobile,12,8,2,1,1
+2026-05-28,Email,Desktop,6,4,1,1,1
+2026-05-28,Afiliados,Mobile,13,7,2,1,0
+2026-05-28,Afiliados,Desktop,5,3,1,1,1
+2026-05-29,Google Ads,Mobile,32,21,6,3,1
+2026-05-29,Google Ads,Desktop,13,10,4,2,1
+2026-05-29,Meta Ads,Mobile,36,24,7,3,1
+2026-05-29,Meta Ads,Desktop,15,10,3,2,1
+2026-05-29,Organico,Mobile,25,16,4,2,1
+2026-05-29,Organico,Desktop,13,8,3,2,1
+2026-05-29,Email,Mobile,11,6,2,1,1
+2026-05-29,Email,Desktop,5,4,1,1,1
+2026-05-29,Afiliados,Mobile,10,6,2,1,0
+2026-05-29,Afiliados,Desktop,4,3,1,1,1
+2026-05-30,Google Ads,Mobile,29,18,5,3,1
+2026-05-30,Google Ads,Desktop,14,10,4,2,1
+2026-05-30,Meta Ads,Mobile,30,19,6,3,1
+2026-05-30,Meta Ads,Desktop,12,8,2,1,0
+2026-05-30,Organico,Mobile,24,15,5,2,1
+2026-05-30,Organico,Desktop,11,7,2,1,1
+2026-05-30,Email,Mobile,10,6,2,1,1
+2026-05-30,Email,Desktop,4,3,1,1,1
+2026-05-30,Afiliados,Mobile,8,5,2,1,0
+2026-05-30,Afiliados,Desktop,4,3,1,1,1
+2026-05-31,Google Ads,Mobile,26,17,5,3,1
+2026-05-31,Google Ads,Desktop,12,8,3,2,2
+2026-05-31,Meta Ads,Mobile,42,28,7,3,1
+2026-05-31,Meta Ads,Desktop,17,11,3,2,1
+2026-05-31,Organico,Mobile,22,13,3,1,0
+2026-05-31,Organico,Desktop,11,7,2,1,1
+2026-05-31,Email,Mobile,11,7,2,1,1
+2026-05-31,Email,Desktop,4,3,1,1,1
+2026-05-31,Afiliados,Mobile,11,7,2,1,0
+2026-05-31,Afiliados,Desktop,5,3,1,1,1
+2026-06-01,Google Ads,Mobile,30,20,6,3,1
+2026-06-01,Google Ads,Desktop,14,10,3,2,2
+2026-06-01,Meta Ads,Mobile,38,25,8,4,1
+2026-06-01,Meta Ads,Desktop,16,10,3,2,1
+2026-06-01,Organico,Mobile,32,19,5,2,1
+2026-06-01,Organico,Desktop,14,10,3,2,2
+2026-06-01,Email,Mobile,11,7,2,1,1
+2026-06-01,Email,Desktop,4,3,1,1,1
+2026-06-01,Afiliados,Mobile,12,7,2,1,0
+2026-06-01,Afiliados,Desktop,5,3,1,1,1
+2026-06-02,Google Ads,Mobile,39,26,8,3,1
+2026-06-02,Google Ads,Desktop,15,11,3,2,1
+2026-06-02,Meta Ads,Mobile,43,26,8,4,1
+2026-06-02,Meta Ads,Desktop,18,13,4,2,1
+2026-06-02,Organico,Mobile,29,17,5,2,1
+2026-06-02,Organico,Desktop,15,11,3,2,1
+2026-06-02,Email,Mobile,9,5,1,0,0
+2026-06-02,Email,Desktop,5,3,1,1,1
+2026-06-02,Afiliados,Mobile,11,7,2,1,0
+2026-06-02,Afiliados,Desktop,5,3,1,1,1
+2026-06-03,Google Ads,Mobile,30,18,5,2,1
+2026-06-03,Google Ads,Desktop,13,8,3,2,2
+2026-06-03,Meta Ads,Mobile,39,23,6,3,1
+2026-06-03,Meta Ads,Desktop,16,11,4,2,1
+2026-06-03,Organico,Mobile,29,17,5,2,1
+2026-06-03,Organico,Desktop,15,10,3,2,1
+2026-06-03,Email,Mobile,10,7,2,1,1
+2026-06-03,Email,Desktop,5,3,1,1,1
+2026-06-03,Afiliados,Mobile,9,6,2,1,0
+2026-06-03,Afiliados,Desktop,4,3,1,1,1
+2026-06-04,Google Ads,Mobile,34,22,6,3,1
+2026-06-04,Google Ads,Desktop,15,10,3,2,2
+2026-06-04,Meta Ads,Mobile,38,22,6,3,1
+2026-06-04,Meta Ads,Desktop,17,11,4,3,1
+2026-06-04,Organico,Mobile,28,16,5,2,1
+2026-06-04,Organico,Desktop,12,9,3,2,1
+2026-06-04,Email,Mobile,11,6,2,1,1
+2026-06-04,Email,Desktop,4,3,1,1,1
+2026-06-04,Afiliados,Mobile,8,5,1,0,0
+2026-06-04,Afiliados,Desktop,4,3,1,1,1
+2026-06-05,Google Ads,Mobile,32,21,6,3,1
+2026-06-05,Google Ads,Desktop,17,11,4,2,1
+2026-06-05,Meta Ads,Mobile,44,26,8,4,1
+2026-06-05,Meta Ads,Desktop,18,12,4,2,1
+2026-06-05,Organico,Mobile,22,13,4,2,1
+2026-06-05,Organico,Desktop,12,9,3,2,1
+2026-06-05,Email,Mobile,12,8,2,1,1
+2026-06-05,Email,Desktop,5,4,1,1,1
+2026-06-05,Afiliados,Mobile,11,7,2,1,0
+2026-06-05,Afiliados,Desktop,6,4,1,1,1
+2026-06-06,Google Ads,Mobile,32,19,5,2,1
+2026-06-06,Google Ads,Desktop,13,9,3,2,2
+2026-06-06,Meta Ads,Mobile,25,15,4,2,0
+2026-06-06,Meta Ads,Desktop,13,9,3,2,1
+2026-06-06,Organico,Mobile,25,15,5,2,1
+2026-06-06,Organico,Desktop,13,8,2,1,1
+2026-06-06,Email,Mobile,11,7,2,1,1
+2026-06-06,Email,Desktop,4,3,1,1,1
+2026-06-06,Afiliados,Mobile,9,6,2,1,0
+2026-06-06,Afiliados,Desktop,5,3,1,1,1
+2026-06-07,Google Ads,Mobile,30,20,6,3,1
+2026-06-07,Google Ads,Desktop,12,9,3,2,2
+2026-06-07,Meta Ads,Mobile,32,21,6,3,1
+2026-06-07,Meta Ads,Desktop,13,9,3,2,1
+2026-06-07,Organico,Mobile,23,14,4,2,1
+2026-06-07,Organico,Desktop,12,9,3,2,1
+2026-06-07,Email,Mobile,9,6,2,1,1
+2026-06-07,Email,Desktop,4,3,1,1,1
+2026-06-07,Afiliados,Mobile,9,6,2,1,0
+2026-06-07,Afiliados,Desktop,5,3,1,1,1
+2026-06-08,Google Ads,Mobile,27,16,5,3,1
+2026-06-08,Google Ads,Desktop,14,9,3,2,1
+2026-06-08,Meta Ads,Mobile,39,26,7,3,1
+2026-06-08,Meta Ads,Desktop,19,12,4,3,1
+2026-06-08,Organico,Mobile,27,17,5,3,1
+2026-06-08,Organico,Desktop,15,10,3,2,1
+2026-06-08,Email,Mobile,10,6,2,1,1
+2026-06-08,Email,Desktop,5,3,1,1,1
+2026-06-08,Afiliados,Mobile,10,6,1,0,0
+2026-06-08,Afiliados,Desktop,5,3,1,1,1
+2026-06-09,Google Ads,Mobile,25,15,4,2,1
+2026-06-09,Google Ads,Desktop,13,8,3,2,2
+2026-06-09,Meta Ads,Mobile,45,26,8,3,1
+2026-06-09,Meta Ads,Desktop,18,13,4,3,1
+2026-06-09,Organico,Mobile,28,17,5,2,1
+2026-06-09,Organico,Desktop,16,11,4,3,2
+2026-06-09,Email,Mobile,14,8,2,1,1
+2026-06-09,Email,Desktop,6,4,1,1,1
+2026-06-09,Afiliados,Mobile,10,6,2,1,0
+2026-06-09,Afiliados,Desktop,6,4,1,1,1
+2026-06-10,Google Ads,Mobile,29,17,5,2,1
+2026-06-10,Google Ads,Desktop,14,10,3,2,2
+2026-06-10,Meta Ads,Mobile,33,19,6,2,0
+2026-06-10,Meta Ads,Desktop,17,11,3,2,1
+2026-06-10,Organico,Mobile,29,18,5,3,1
+2026-06-10,Organico,Desktop,14,9,3,2,1
+2026-06-10,Email,Mobile,12,7,2,1,1
+2026-06-10,Email,Desktop,5,4,1,1,1
+2026-06-10,Afiliados,Mobile,8,5,1,0,0
+2026-06-10,Afiliados,Desktop,4,3,1,1,1
+2026-06-11,Google Ads,Mobile,26,17,5,2,1
+2026-06-11,Google Ads,Desktop,13,9,3,2,2
+2026-06-11,Meta Ads,Mobile,41,27,7,3,1
+2026-06-11,Meta Ads,Desktop,16,11,3,2,1
+2026-06-11,Organico,Mobile,25,15,4,2,1
+2026-06-11,Organico,Desktop,12,8,3,2,1
+2026-06-11,Email,Mobile,9,6,2,1,1
+2026-06-11,Email,Desktop,5,3,1,1,1
+2026-06-11,Afiliados,Mobile,10,7,2,1,0
+2026-06-11,Afiliados,Desktop,4,3,1,1,1
+2026-06-12,Google Ads,Mobile,36,21,6,3,1
+2026-06-12,Google Ads,Desktop,15,10,4,2,2
+2026-06-12,Meta Ads,Mobile,36,22,5,2,0
+2026-06-12,Meta Ads,Desktop,19,13,5,3,1
+2026-06-12,Organico,Mobile,28,18,6,3,1
+2026-06-12,Organico,Desktop,12,8,3,2,1
+2026-06-12,Email,Mobile,13,8,2,1,1
+2026-06-12,Email,Desktop,6,4,1,1,1
+2026-06-12,Afiliados,Mobile,11,7,2,1,0
+2026-06-12,Afiliados,Desktop,6,4,1,1,1
+2026-06-13,Google Ads,Mobile,30,19,5,2,1
+2026-06-13,Google Ads,Desktop,14,10,3,2,1
+2026-06-13,Meta Ads,Mobile,34,21,5,2,0
+2026-06-13,Meta Ads,Desktop,18,13,4,3,1
+2026-06-13,Organico,Mobile,23,15,4,2,1
+2026-06-13,Organico,Desktop,12,8,3,2,1
+2026-06-13,Email,Mobile,9,5,1,0,0
+2026-06-13,Email,Desktop,5,3,1,1,1
+2026-06-13,Afiliados,Mobile,9,5,1,0,0
+2026-06-13,Afiliados,Desktop,5,3,1,1,1
+2026-06-14,Google Ads,Mobile,23,14,4,2,1
+2026-06-14,Google Ads,Desktop,11,7,2,1,1
+2026-06-14,Meta Ads,Mobile,25,15,5,2,0
+2026-06-14,Meta Ads,Desktop,14,9,3,2,1
+2026-06-14,Organico,Mobile,20,13,3,1,0
+2026-06-14,Organico,Desktop,11,7,2,1,1
+2026-06-14,Email,Mobile,9,5,2,1,1
+2026-06-14,Email,Desktop,4,3,1,1,1
+2026-06-14,Afiliados,Mobile,7,5,1,0,0
+2026-06-14,Afiliados,Desktop,3,2,1,1,1
+2026-06-15,Google Ads,Mobile,36,23,6,3,1
+2026-06-15,Google Ads,Desktop,19,12,4,3,2
+2026-06-15,Meta Ads,Mobile,31,20,6,3,1
+2026-06-15,Meta Ads,Desktop,16,11,4,2,1
+2026-06-15,Organico,Mobile,26,15,4,2,1
+2026-06-15,Organico,Desktop,10,7,2,1,1
+2026-06-15,Email,Mobile,13,8,2,1,1
+2026-06-15,Email,Desktop,6,4,1,1,1
+2026-06-15,Afiliados,Mobile,9,6,2,1,0
+2026-06-15,Afiliados,Desktop,4,3,1,1,1
+2026-06-16,Google Ads,Mobile,38,22,7,4,2
+2026-06-16,Google Ads,Desktop,16,10,3,2,2
+2026-06-16,Meta Ads,Mobile,36,21,5,2,0
+2026-06-16,Meta Ads,Desktop,19,14,5,4,1
+2026-06-16,Organico,Mobile,28,18,5,2,1
+2026-06-16,Organico,Desktop,16,10,3,2,1
+2026-06-16,Email,Mobile,12,8,2,1,1
+2026-06-16,Email,Desktop,5,3,1,1,1
+2026-06-16,Afiliados,Mobile,10,6,2,1,0
+2026-06-16,Afiliados,Desktop,5,3,1,1,1
+2026-06-17,Google Ads,Mobile,29,17,4,2,1
+2026-06-17,Google Ads,Desktop,16,12,4,3,2
+2026-06-17,Meta Ads,Mobile,35,23,7,3,1
+2026-06-17,Meta Ads,Desktop,16,12,3,2,1
+2026-06-17,Organico,Mobile,23,14,4,2,1
+2026-06-17,Organico,Desktop,12,8,2,1,1
+2026-06-17,Email,Mobile,11,7,2,1,1
+2026-06-17,Email,Desktop,5,3,1,1,1
+2026-06-17,Afiliados,Mobile,11,7,2,1,0
+2026-06-17,Afiliados,Desktop,4,3,1,1,1
+2026-06-18,Google Ads,Mobile,35,21,6,3,1
+2026-06-18,Google Ads,Desktop,15,11,4,2,2
+2026-06-18,Meta Ads,Mobile,40,26,6,3,1
+2026-06-18,Meta Ads,Desktop,17,11,4,2,1
+2026-06-18,Organico,Mobile,25,16,5,2,1
+2026-06-18,Organico,Desktop,11,8,3,2,1
+2026-06-18,Email,Mobile,12,8,2,1,1
+2026-06-18,Email,Desktop,5,3,1,1,1
+2026-06-18,Afiliados,Mobile,12,8,2,1,0
+2026-06-18,Afiliados,Desktop,5,3,1,1,1
+2026-06-19,Google Ads,Mobile,30,19,6,3,1
+2026-06-19,Google Ads,Desktop,13,8,2,1,1
+2026-06-19,Meta Ads,Mobile,41,26,8,3,1
+2026-06-19,Meta Ads,Desktop,19,12,4,2,1
+2026-06-19,Organico,Mobile,26,16,4,2,1
+2026-06-19,Organico,Desktop,13,8,3,2,1
+2026-06-19,Email,Mobile,10,6,2,1,1
+2026-06-19,Email,Desktop,5,4,1,1,1
+2026-06-19,Afiliados,Mobile,9,5,1,0,0
+2026-06-19,Afiliados,Desktop,4,3,1,1,1
+2026-06-20,Google Ads,Mobile,28,18,5,2,1
+2026-06-20,Google Ads,Desktop,12,9,3,2,2
+2026-06-20,Meta Ads,Mobile,34,22,7,3,1
+2026-06-20,Meta Ads,Desktop,14,10,3,2,1
+2026-06-20,Organico,Mobile,23,15,5,2,1
+2026-06-20,Organico,Desktop,9,6,2,1,1
+2026-06-20,Email,Mobile,11,7,2,1,1
+2026-06-20,Email,Desktop,5,3,1,1,1
+2026-06-20,Afiliados,Mobile,9,5,1,0,0
+2026-06-20,Afiliados,Desktop,4,3,1,1,1
+2026-06-21,Google Ads,Mobile,32,19,5,2,1
+2026-06-21,Google Ads,Desktop,13,9,3,2,1
+2026-06-21,Meta Ads,Mobile,26,15,4,2,0
+2026-06-21,Meta Ads,Desktop,13,9,3,2,1
+2026-06-21,Organico,Mobile,22,14,4,2,1
+2026-06-21,Organico,Desktop,12,9,3,2,1
+2026-06-21,Email,Mobile,9,5,1,0,0
+2026-06-21,Email,Desktop,3,2,1,1,1
+2026-06-21,Afiliados,Mobile,9,6,2,1,0
+2026-06-21,Afiliados,Desktop,5,4,1,1,1
+2026-06-22,Google Ads,Mobile,28,17,5,2,1
+2026-06-22,Google Ads,Desktop,16,10,3,2,1
+2026-06-22,Meta Ads,Mobile,38,24,7,3,1
+2026-06-22,Meta Ads,Desktop,20,14,4,2,1
+2026-06-22,Organico,Mobile,30,20,5,3,1
+2026-06-22,Organico,Desktop,13,9,3,2,1
+2026-06-22,Email,Mobile,10,6,2,1,1
+2026-06-22,Email,Desktop,5,3,1,1,1
+2026-06-22,Afiliados,Mobile,11,6,2,1,0
+2026-06-22,Afiliados,Desktop,5,3,1,1,1
+2026-06-23,Google Ads,Mobile,30,18,5,2,1
+2026-06-23,Google Ads,Desktop,15,11,3,2,2
+2026-06-23,Meta Ads,Mobile,40,25,7,3,1
+2026-06-23,Meta Ads,Desktop,19,12,4,2,1
+2026-06-23,Organico,Mobile,22,13,3,1,0
+2026-06-23,Organico,Desktop,11,8,3,2,1
+2026-06-23,Email,Mobile,13,8,2,1,1
+2026-06-23,Email,Desktop,6,4,1,1,1
+2026-06-23,Afiliados,Mobile,9,6,2,1,0
+2026-06-23,Afiliados,Desktop,5,3,1,1,1
+2026-06-24,Google Ads,Mobile,30,19,5,2,1
+2026-06-24,Google Ads,Desktop,14,9,3,2,2
+2026-06-24,Meta Ads,Mobile,41,25,7,3,1
+2026-06-24,Meta Ads,Desktop,16,11,4,3,1
+2026-06-24,Organico,Mobile,26,15,4,2,1
+2026-06-24,Organico,Desktop,12,9,3,2,1
+2026-06-24,Email,Mobile,9,6,2,1,1
+2026-06-24,Email,Desktop,5,3,1,1,1
+2026-06-24,Afiliados,Mobile,11,7,2,1,0
+2026-06-24,Afiliados,Desktop,5,3,1,1,1
+2026-06-25,Google Ads,Mobile,33,21,6,2,1
+2026-06-25,Google Ads,Desktop,14,10,4,3,3
+2026-06-25,Meta Ads,Mobile,42,27,7,3,1
+2026-06-25,Meta Ads,Desktop,18,13,4,2,1
+2026-06-25,Organico,Mobile,22,13,3,1,0
+2026-06-25,Organico,Desktop,12,8,2,1,1
+2026-06-25,Email,Mobile,13,8,2,1,1
+2026-06-25,Email,Desktop,5,4,1,1,1
+2026-06-25,Afiliados,Mobile,11,7,2,1,0
+2026-06-25,Afiliados,Desktop,4,3,1,1,1
+2026-06-26,Google Ads,Mobile,27,17,5,2,1
+2026-06-26,Google Ads,Desktop,13,9,3,2,2
+2026-06-26,Meta Ads,Mobile,35,22,6,3,1
+2026-06-26,Meta Ads,Desktop,15,10,3,2,1
+2026-06-26,Organico,Mobile,24,14,4,2,1
+2026-06-26,Organico,Desktop,12,8,3,2,1
+2026-06-26,Email,Mobile,12,8,2,1,1
+2026-06-26,Email,Desktop,5,3,1,1,1
+2026-06-26,Afiliados,Mobile,9,5,1,0,0
+2026-06-26,Afiliados,Desktop,5,3,1,1,1
+2026-06-27,Google Ads,Mobile,22,13,4,2,1
+2026-06-27,Google Ads,Desktop,12,8,2,1,1
+2026-06-27,Meta Ads,Mobile,27,17,4,2,0
+2026-06-27,Meta Ads,Desktop,12,8,3,2,1
+2026-06-27,Organico,Mobile,24,15,4,2,1
+2026-06-27,Organico,Desktop,12,8,3,2,1
+2026-06-27,Email,Mobile,12,8,2,1,1
+2026-06-27,Email,Desktop,5,3,1,1,1
+2026-06-27,Afiliados,Mobile,9,6,2,1,0
+2026-06-27,Afiliados,Desktop,4,3,1,1,1
+2026-06-28,Google Ads,Mobile,27,16,4,2,1
+2026-06-28,Google Ads,Desktop,13,10,3,2,1
+2026-06-28,Meta Ads,Mobile,29,19,6,3,1
+2026-06-28,Meta Ads,Desktop,16,11,4,2,1
+2026-06-28,Organico,Mobile,20,13,4,2,1
+2026-06-28,Organico,Desktop,9,6,2,1,1
+2026-06-28,Email,Mobile,10,6,2,1,1
+2026-06-28,Email,Desktop,5,3,1,1,1
+2026-06-28,Afiliados,Mobile,8,5,1,0,0
+2026-06-28,Afiliados,Desktop,4,3,1,1,1
+2026-06-29,Google Ads,Mobile,34,21,5,2,1
+2026-06-29,Google Ads,Desktop,14,10,3,2,2
+2026-06-29,Meta Ads,Mobile,40,26,7,3,1
+2026-06-29,Meta Ads,Desktop,20,13,4,3,1
+2026-06-29,Organico,Mobile,31,20,6,2,1
+2026-06-29,Organico,Desktop,16,11,4,3,2
+2026-06-29,Email,Mobile,11,7,2,1,1
+2026-06-29,Email,Desktop,5,3,1,1,1
+2026-06-29,Afiliados,Mobile,12,7,2,1,0
+2026-06-29,Afiliados,Desktop,5,3,1,1,1
+2026-06-30,Google Ads,Mobile,32,20,5,2,1
+2026-06-30,Google Ads,Desktop,16,11,3,2,1
+2026-06-30,Meta Ads,Mobile,38,23,6,3,1
+2026-06-30,Meta Ads,Desktop,15,10,3,2,1
+2026-06-30,Organico,Mobile,29,17,4,2,1
+2026-06-30,Organico,Desktop,15,9,3,2,1
+2026-06-30,Email,Mobile,12,7,2,1,1
+2026-06-30,Email,Desktop,6,4,1,1,1
+2026-06-30,Afiliados,Mobile,10,7,2,1,0
+2026-06-30,Afiliados,Desktop,5,3,1,1,1
